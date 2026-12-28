@@ -7,6 +7,7 @@ import { SoulForge } from "./soul-forge.mjs";
 import { limitOf, queueChoice } from "./features.mjs";
 import { renderFollowUps } from "./followups.mjs";
 import { createWeapon } from "./create.mjs";
+import { addImportButton } from "./importer.mjs";
 import { isOwnPicture, pictureStage, playVoice, refreshArt, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
@@ -365,7 +366,7 @@ export function registerHooks() {
     foundry.utils.setProperty(changes, `flags.${ID}.forge.images.${pictureStage(item)}`, changes.img);
   });
   Hooks.on("createItem", async (item, options, userId) => {
-    if ( (userId !== game.user.id) || !item.actor ) return;
+    if ( (userId !== game.user.id) || !item.actor || options.bnsImport ) return;
     if ( forgeOf(item) && (item.type === "weapon") ) await syncWeapons(item.actor);
     queueChoice(item);
     if ( (item.type === "race") && item.actor.system.attributes?.reiryoku ) await refill(item.actor);
@@ -376,6 +377,8 @@ export function registerHooks() {
     if ( !(result?.longRest ?? (result?.type === "long")) || !actor.isOwner ) return;
     for ( const i of actor.items ) if ( i.getFlag(ID, "earlyUsed") ) await i.unsetFlag(ID, "earlyUsed");
   });
+  // Finished characters from a file
+  Hooks.on("renderActorDirectory", addImportButton);
   // Own blades: a button above the list of items
   Hooks.on("renderItemDirectory", (app, element) => {
     const html = element instanceof HTMLElement ? element : element?.[0];
@@ -388,6 +391,8 @@ export function registerHooks() {
     button.addEventListener("click", () => createWeapon());
     actions.append(button);
   });
+  // The lists were drawn before these buttons existed
+  for ( const list of [ui.actors, ui.items] ) if ( list?.rendered ) list.render();
   Hooks.on("combatStart", async combat => {
     if ( !isLeader() ) return;
     for ( const c of combat.combatants ) if ( c.actor?.system.attributes?.release ) await c.actor.update({ "system.attributes.release.heat": 0 });

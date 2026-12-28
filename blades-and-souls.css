@@ -15898,7 +15898,8 @@ document-embed.spells ul li {
 .dnd5e2.sheet.item.bns-sheet {
   --dnd5e-item-header-image: none;
 }
-.header-actions .bns-new-blade {
+.header-actions .bns-new-blade,
+.header-actions .bns-import {
   flex: 1;
 }
 .bns-open-forge {

@@ -3394,6 +3394,19 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
   /* -------------------------------------------- */
 
+  /**
+   * Blades and Souls: "Import Data" builds characters and NPCs step by step and shows what did not work.
+   * @inheritDoc
+   */
+  async importFromJSON(json) {
+    if ( !["character", "npc"].includes(this.type) ) return super.importFromJSON(json);
+    const { importWithReport } = await import("../../bleach/importer.mjs");
+    const result = await importWithReport(json, { actor: this });
+    return result?.actor ?? this;
+  }
+
+  /* -------------------------------------------- */
+
   /** @inheritDoc */
   async _onUpdate(data, options, userId) {
     super._onUpdate(data, options, userId);
