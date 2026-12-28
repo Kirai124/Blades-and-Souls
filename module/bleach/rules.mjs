@@ -179,4 +179,15 @@ export function sensingRange(tier) {
 }
 
 /** Which Bond Rank a character starts with at a higher Tier. */
+/** Training Checks on free days (Chapter 11). */
+export function trainingDC(tier) { return 12 + Math.max(1, num(tier)); }
+export function trainingMarks(total, tier, { natural=0, master=false }={}) {
+  const margin = num(total) - trainingDC(tier);
+  const marks = natural === 20 ? 3 : margin >= 5 ? 2 : margin >= 0 ? 1 : 0;
+  return marks ? marks + (master ? 1 : 0) : 0;
+}
+
+/** Highest Rank of a Technique a character can learn and use. */
+export function highestRank(tier) { return clamp(num(tier), 1, 6); }
+
 export function startingBond(tier) { return tier >= 6 ? 4 : tier >= 4 ? 3 : tier >= 2 ? 2 : 1; }

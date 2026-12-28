@@ -8,6 +8,7 @@ import * as Trait from "../../documents/actor/trait.mjs";
 import {
   BLEACH_ACTIONS, onRenderBleach, releasesContext, soulContext, techniquesContext, worldContext
 } from "../../bleach/sheet.mjs";
+import { trainingContext } from "../../bleach/training.mjs";
 
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
 
@@ -95,6 +96,11 @@ export default class CharacterActorSheet extends BaseActorSheet {
       template: "systems/blades-and-souls/templates/bleach/world.hbs",
       scrollable: [""]
     },
+    training: {
+      container: { classes: ["tab-body"], id: "tabs" },
+      template: "systems/blades-and-souls/templates/bleach/training.hbs",
+      scrollable: [""]
+    },
     effects: {
       container: { classes: ["tab-body"], id: "tabs" },
       template: "systems/blades-and-souls/templates/actors/tabs/actor-effects.hbs",
@@ -145,6 +151,7 @@ export default class CharacterActorSheet extends BaseActorSheet {
     { tab: "inventory", label: "DND5E.Inventory" },
     { tab: "effects", label: "DND5E.EFFECT.Tab" },
     { tab: "soul", label: "BNS.InnerWorld" },
+    { tab: "training", label: "BNS.Training" },
     { tab: "biography", label: "DND5E.Biography" },
     { tab: "bastion", label: "DND5E.Bastion.Label", condition: this.hasBastion },
     { tab: "specialTraits", label: "BNS.Special" }
@@ -223,6 +230,7 @@ export default class CharacterActorSheet extends BaseActorSheet {
       case "sidebar": return this._prepareSidebarContext(context, options);
       case "specialTraits": return this._prepareSpecialTraitsContext(context, options);
       case "techniques": return techniquesContext(this, context);
+      case "training": return trainingContext(this, context);
       default: return context;
     }
   }

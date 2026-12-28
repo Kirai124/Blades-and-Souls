@@ -5,6 +5,7 @@ import {
 import { syncWeapons } from "./forge-sync.mjs";
 import { commandCheck, setHunger } from "./workflows.mjs";
 import { warn } from "./chat.mjs";
+import { currentPicture, defaultPicture, isOwnPicture, pickFile, playVoice, showPicture } from "./media.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 const STAGE_LABEL = { sealed: "Sealed", first: "First Release", second: "Second Release", final: "Final Release", blade: "Blade", overlay: "Overlay" };
@@ -36,7 +37,8 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     actions: {
       step: SoulForge.#onStep, stage: SoulForge.#onStage, filter: SoulForge.#onFilter, form: SoulForge.#onForm, set: SoulForge.#onSet,
       pick: SoulForge.#onPick, effect: SoulForge.#onEffect, flaw: SoulForge.#onFlaw, number: SoulForge.#onNumber, command: SoulForge.#onCommand,
-      done: SoulForge.#onDone
+      picture: SoulForge.#onPicture, clearPicture: SoulForge.#onClearPicture, showPicture: SoulForge.#onShowPicture,
+      voice: SoulForge.#onVoice, clearVoice: SoulForge.#onClearVoice, playVoice: SoulForge.#onPlayVoice, done: SoulForge.#onDone
     }
   };
 
@@ -112,11 +114,11 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
       race: [race?.label ?? "Race", extras.join(", ") || "—"],
       effects: ["Effects", `${count()} chosen`],
       flaws: ["Flaws", flaws ? `${flaws} chosen` : "None"],
-      name: ["Name and command", f.names?.first || "—"],
+      name: this.kind === "spirit" ? ["Name, picture, voice", f.names?.first || "—"] : [this.kind === "sealed" ? "Picture and voice" : "Voice", this.#mediaCount(f)],
       will: ["Will and Hunger", `Loyalty ${f.loyalty ?? 0} · Hunger ${f.hunger ?? 0}`],
       evolutions: ["Evolutions", `${(f.evolutions ?? []).length} chosen`]
     };
-    const list = { spirit: ["form", "aspect", "nature", "effects", "flaws", "race", "name"], sealed: ["form", "aspect", "effects", "flaws", "will", "evolutions"], overlay: ["aspect", "effects"] }[this.kind];
+    const list = { spirit: ["form", "aspect", "nature", "effects", "flaws", "race", "name"], sealed: ["form", "aspect", "effects", "flaws", "will", "evolutions", "name"], overlay: ["aspect", "effects", "name"] }[this.kind];
     return list.map(id => ({ id, label: steps[id][0], value: steps[id][1], on: this.step === id }));
   }
 
@@ -190,7 +192,11 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     if ( step === "flaws" ) context.flaws = FORGE.flaws.map(x => ({ ...x, on: (f.flaws?.[stage] ?? []).includes(x.id) }));
     if ( step === "race" ) context.sections = this.#raceSections(f);
     if ( step === "name" ) {
-      context.names = ["first", "second", "final"].map(s => ({ id: s, label: race.releases[s], name: f.names?.[s] ?? "", look: f.looks?.[s] ?? "", first: s === "first", on: s === stage }));
+      const media = id => ({ picture: isOwnPicture(f.images?.[id]) ? f.images[id] : "", voice: f.voices?.[id] ?? "", voiceName: decodeURIComponent((f.voices?.[id] ?? "").split("/").pop()) });
+      context.sealedPicture = this.kind === "overlay" ? null : { picture: isOwnPicture(f.images?.sealed || this.item.img) ? (f.images?.sealed || this.item.img) : "" };
+      context.names = spirit ? ["first", "second", "final"].map(s => ({
+        id: s, label: race.releases[s], name: f.names?.[s] ?? "", look: f.looks?.[s] ?? "", first: s === "first", words: true, pictures: true, ...media(s)
+      })) : this.kind === "sealed" ? [{ id: "blade", label: "Unsealed", pictures: true, ...media("blade") }] : [{ id: "overlay", label: "When it awakens", ...media("overlay") }];
     }
     if ( this.kind === "sealed" ) {
       const t = Math.clamp(f.bladeTier ?? 1, 1, 7);
@@ -303,6 +309,36 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     return this.save({ [key]: Math.max(0, value) });
   }
   static #onCommand() { if ( this.actor ) return commandCheck(this.actor, this.item); }
+  /** A picture for the sealed weapon or one of its Releases. The item always shows the current form. */
+  static #onPicture(event, target) {
+    const { id } = target.dataset;
+    return pickFile("image", this.forge.images?.[id], src => this.#savePicture(id, src));
+  }
+  async #savePicture(id, src) {
+    const changes = { [`images.${id}`]: src };
+    if ( (id !== "sealed") && !this.forge.images?.sealed ) changes["images.sealed"] = this.item.img;
+    await this.save(changes);
+    const picture = currentPicture(this.item);
+    if ( picture && (this.item.img !== picture) ) await this.item.update({ img: picture }, { bnsSync: true });
+  }
+  static #onClearPicture(event, target) {
+    const { id } = target.dataset;
+    return this.#savePicture(id, id === "sealed" ? defaultPicture(this.item) : "");
+  }
+  static #onShowPicture(event, target) { return showPicture(target.getAttribute("src"), this.item.name); }
+  static #onVoice(event, target) {
+    const { id } = target.dataset;
+    return pickFile("audio", this.forge.voices?.[id], src => this.save({ [`voices.${id}`]: src }));
+  }
+  static #onClearVoice(event, target) { return this.save({ [`voices.${target.dataset.id}`]: "" }); }
+  static async #onPlayVoice(event, target) {
+    if ( !(await playVoice(this.forge.voices?.[target.dataset.id])) ) warn(game.i18n.localize("BNS.VoiceFailed"));
+  }
+  #mediaCount(f) {
+    const n = [...Object.values(f.images ?? {}).filter(isOwnPicture), ...Object.values(f.voices ?? {}).filter(Boolean)].length;
+    return n ? `${n} added` : "None";
+  }
+
   static #onDone() { return this.close(); }
 }
 

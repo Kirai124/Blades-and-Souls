@@ -53,6 +53,14 @@
     {{/unless}}
 </section>
 
+{{#if bnsDice.length}}
+<div class="bns-dice">
+    {{#each bnsDice}}
+    <p>{{#each dice}}<i class="{{#if max}}max{{/if}} {{#if min}}min{{/if}} {{#if off}}off{{/if}}" data-tooltip="d{{faces}}">{{value}}</i>{{/each}}{{#if flat}}<em>{{flat}}</em>{{/if}}<b>= {{total}}</b><small>{{formula}}</small></p>
+    {{/each}}
+</div>
+{{/if}}
+
 {{#if showTray}}
 <damage-application class="dnd5e2"></damage-application>
 {{/if}}

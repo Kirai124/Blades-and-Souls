@@ -1,7 +1,7 @@
 <section class="tab {{tab.cssClass}} bns-releases" data-tab="{{tab.id}}" data-group="{{tab.group}}">
   {{#if bns.weapon}}
   <div class="bns-weapon">
-    <img src="{{bns.weapon.img}}" alt="">
+    <img src="{{bns.weapon.img}}" alt="{{bns.weapon.name}}" class="{{#if weaponPicture}}own{{/if}}" data-action="bnsShow">
     <div><h3>{{bns.weapon.name}}</h3><p>{{#if aspect}}{{aspect.name}}{{/if}}{{#if nature}} · {{nature.name}}{{/if}}{{#if despair}} · {{despair.name}}{{/if}}</p>{{#if aspect}}<small>{{aspect.gift}}</small>{{/if}}</div>
     <dl><dt>{{localize "BNS.Signature"}}</dt><dd>{{#if bns.signature}}{{bns.signature}} · {{bns.signatureCost}} R{{else}}Tier 2{{/if}}</dd></dl>
     <button type="button" class="go" data-action="bnsForge"><i class="fa-solid fa-fire" inert></i> Soul Forge</button>
@@ -9,13 +9,15 @@
   {{else}}<p class="bns-empty">{{localize "BNS.NoSpiritWeaponHint"}}</p>{{/if}}
   {{#if automated}}<p class="bns-auto"><i class="fa-solid fa-gears" inert></i> {{localize "BNS.WorksNow"}}: {{automated}}</p>{{/if}}
 
+  {{#if noRelease}}<p class="bns-empty">{{noRelease}}</p>{{/if}}
   {{#each stages}}
   <article class="bns-stage {{#if active}}active{{/if}} {{#if running}}running{{/if}} {{#if off}}off{{/if}}">
     <header>
-      <div><small>{{label}}</small><h3>{{title}}</h3>{{#if command}}<q>{{command}}</q>{{/if}}</div>
+      <div><small>{{label}}</small><h3>{{title}}</h3>{{#if command}}<q>{{command}}</q>{{/if}}{{#if voice}} <i class="fa-solid fa-volume-high" data-tooltip="BNS.VoiceLine"></i>{{/if}}</div>
       <ul class="facts"><li><b>{{cost}}</b> Stamina</li><li><b>{{upkeep}}</b> {{localize "BNS.Upkeep"}}</li><li><b>{{spent}}/{{points}}</b> {{localize "BNS.SoulPoints"}}</li></ul>
       <button type="button" class="{{#if active}}on{{else}}go{{/if}}" data-action="bnsRelease" data-stage="{{stage}}">{{#if active}}{{localize "BNS.EndRelease"}}{{else}}{{localize "BNS.ReleaseNow"}}{{/if}}</button>
     </header>
+    {{#if img}}<img class="bns-look" src="{{img}}" alt="{{title}}" data-action="bnsShow">{{/if}}
     {{#if problems.length}}<p class="problem">{{#each problems}}{{#unless @first}} · {{/unless}}{{this}}{{/each}}</p>{{/if}}
     <div class="bns-seg">{{#each controls}}<a data-action="bnsControl" data-stage="{{../id}}" data-n="{{n}}" class="{{#if on}}on{{/if}}">{{label}}</a>{{/each}}</div>
     {{#each extras}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
@@ -55,4 +57,5 @@
     {{#each evolutions}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
   </article>
   {{/with}}
+  {{#if asleep}}<p class="bns-asleep"><a data-action="bnsAsleep"><i class="fa-solid fa-moon" inert></i> GM: {{#if asleep.open}}hide what still sleeps{{else}}{{asleep.count}} still asleep, show{{/if}}</a></p>{{/if}}
 </section>

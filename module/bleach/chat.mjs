@@ -8,7 +8,7 @@ export const warn = text => ui.notifications?.warn(text);
 
 /** Post one of the black cards of the system. */
 export async function postCard(actor, {
-  title, kicker="", chips=[], body="", icon="", buttons=[], item=null, flags={}, big=false, whisper=null, open=true
+  title, kicker="", chips=[], body="", icon="", buttons=[], item=null, flags={}, big=false, whisper=null, open=true, picture=""
 }={}) {
   const race = raceOf(actor);
   const src = icon || item?.img || (RACES[race] ? `systems/${ID}/assets/races/${RACES[race].icon}.webp` : actor.img);
@@ -19,6 +19,7 @@ export async function postCard(actor, {
   const content = `
   <div class="bns-card ${big ? "big" : ""}" data-race="${race || "none"}">
     <header><img src="${src}" alt=""><div><h3>${esc(title)}</h3>${kicker ? `<span>${esc(kicker)}</span>` : ""}</div></header>
+    ${picture ? `<img class="bns-pic" src="${esc(picture)}" alt="${esc(title)}">` : ""}
     ${chips.length ? `<ul class="chips">${chips.filter(Boolean).map(c => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
     ${body ? `<details ${open ? "open" : ""}><summary>${game.i18n.localize("BNS.Details")}</summary><div class="text">${body}</div></details>` : ""}
     ${buttons.length ? `<footer>${buttons.map(button).join("")}</footer>` : ""}
@@ -88,4 +89,18 @@ function readForm(form) {
     else out[el.name] = ["number", "range"].includes(el.type) ? Number(el.value) : el.value;
   }
   return out;
+}
+
+/** The single dice of a list of rolls, ready to be shown. */
+export function diceOf(rolls) {
+  return Array.from(rolls ?? []).map(roll => {
+    const dice = (roll.dice ?? []).flatMap(term => term.results.map(r => ({
+      faces: term.faces, value: r.result, max: r.result === term.faces, min: r.result === 1, off: r.active === false || !!r.discarded
+    })));
+    const flat = roll.total - dice.reduce((sum, d) => sum + (d.off ? 0 : d.value), 0);
+    return { dice, flat: flat ? sign(flat) : "", total: roll.total, formula: roll.formula };
+  }).filter(r => r.dice.length);
+}
+export function diceText(rolls) {
+  return diceOf(rolls).map(r => `${r.dice.filter(d => !d.off).map(d => d.value).join(" + ")}${r.flat ? ` ${r.flat.replace(/^([+−])/, "$1 ")}` : ""} = ${r.total}`).join(", ");
 }

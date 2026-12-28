@@ -1,6 +1,7 @@
 import * as R from "./rules.mjs";
 import { activeEffects, DATA, forgeOf, ID } from "./state.mjs";
 import { currentForm } from "./schema.mjs";
+import { currentPicture } from "./media.mjs";
 
 /** The weapon values that belong to a form, with all die steps and extra dice of the current state. */
 export function weaponValues(item, actor=item.actor) {
@@ -43,6 +44,8 @@ export function weaponUpdate(item, actor=item.actor) {
     update["system.damage.versatile.number"] = v.versatile.number;
     update["system.damage.versatile.denomination"] = v.versatile.faces;
   }
+  const picture = currentPicture(item, actor);
+  if ( picture ) update.img = picture;
   const activity = item.system.activities?.find?.(a => a.type === "attack");
   if ( activity ) {
     const p = `system.activities.${activity.id}.attack`;

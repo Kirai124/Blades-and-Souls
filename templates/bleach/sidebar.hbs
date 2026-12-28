@@ -34,13 +34,14 @@
 
     <div class="bns-line"><a data-action="bnsResolve">{{localize "BNS.Resolve"}}</a><span class="bns-pips gold" data-path="system.attributes.resolve.value">{{#each bns.resolve.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
     <div class="bns-line"><span>{{bns.bond.race}}: {{bns.bond.name}}</span><span class="bns-pips" data-path="system.attributes.soul.bond">{{#each bns.bond.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
+    <div class="bns-line"><span>{{localize "BNS.HighestRank"}}</span><b class="bns-rank">{{bns.topRank}}</b></div>
     {{#with bns.pool}}<div class="bns-line pool"><span>{{label}}</span><span><button type="button" data-action="bnsPool" data-delta="-1">−</button><input type="text" name="system.attributes.soul.pool" data-dtype="Number" value="{{value}}"> / {{max}}<button type="button" data-action="bnsPool" data-delta="1">+</button></span></div>{{/with}}
 
     <div class="bns-switch">
       <small>{{localize "BNS.Release"}}</small>
-      {{#each bns.stages}}<button type="button" data-action="bnsRelease" data-stage="{{stage}}" class="{{#if on}}on{{/if}} {{#if off}}off{{/if}}"><span>{{label}}</span>{{#if sub}}<em>{{sub}}</em>{{/if}}</button>{{/each}}
+      {{#each bns.stages}}<button type="button" data-action="bnsRelease" data-stage="{{stage}}" class="{{#if on}}on{{/if}}"><span>{{label}}</span>{{#if sub}}<em>{{sub}}</em>{{/if}}</button>{{/each}}
       {{#if bns.blade}}<button type="button" data-action="bnsBlade" class="blade {{#if bns.release.blade}}on{{/if}}"><span>{{bns.blade.name}}</span><em>{{#if bns.release.blade}}{{bns.release.blade}}{{else}}{{localize "BNS.SealedBlade"}}{{/if}}</em></button>{{/if}}
-      {{#if bns.soul}}<button type="button" data-action="bnsOverlay" class="over {{#if bns.release.overlay}}on{{/if}}"><span>{{bns.overlay.name}}</span><em>{{#if bns.release.overlay}}{{bns.release.overlay}}{{else}}Overlay{{/if}}</em></button>{{/if}}
+      {{#if bns.awake}}<button type="button" data-action="bnsOverlay" class="over {{#if bns.release.overlay}}on{{/if}}"><span>{{bns.overlay.name}}</span><em>{{#if bns.release.overlay}}{{bns.release.overlay}}{{else}}Overlay{{/if}}</em></button>{{/if}}
       <p>{{#if bns.release.stage}}{{bns.release.rounds}} {{localize "BNS.RoundsLeft"}}{{else}}Rising Heat {{bns.heat}}{{/if}}{{#if bns.signature}} · {{bns.signature}} / {{bns.signatureCost}} R{{/if}}</p>
     </div>
 

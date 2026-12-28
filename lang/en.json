@@ -7325,5 +7325,21 @@
   "TYPES.Item.technique": "Technique",
   "TYPES.Item.techniquePl": "Techniques",
   "TYPES.Item.subrace": "Sleeping Soul",
-  "TYPES.Item.subracePl": "Sleeping Souls"
+  "TYPES.Item.subracePl": "Sleeping Souls",
+  "BNS.HighestRank": "Highest Rank",
+  "BNS.HighestRankHint": "The highest Rank of a Technique you can learn and use is your Base Tier, up to Rank 6.",
+  "BNS.RankLocked": "You can use this Rank from Tier {tier} on.",
+  "BNS.RankLockedGM": "Usable from Tier {tier} on. Click to allow it anyway, for example for the Boon Ahead of Time.",
+  "BNS.RankTooHigh": "{name} is Rank {rank}. Your Reiatsu Tier is still too low for it.",
+  "BNS.FirstReleaseAt": "Your {name} still sleeps. It can awaken from Tier {tier} on.",
+  "BNS.ChangePicture": "Change picture",
+  "BNS.RemovePicture": "Remove picture",
+  "BNS.AddPictureWorld": "Add a picture of your Inner World",
+  "BNS.YouAndSpirit": "You and it",
+  "BNS.VoiceLine": "Has a voice line",
+  "BNS.VoiceFailed": "This voice line could not be played.",
+  "BNS.SettingVoice": "Play voice lines",
+  "BNS.SettingVoiceHint": "Plays the voice line of a Release when somebody uses it. The volume follows the Interface slider.",
+  "BNS.HitDieMax": "Full",
+  "BNS.HitDieHint": "Nobody rolls for Hit Points: every level gives the maximum of the Hit Die."
 }

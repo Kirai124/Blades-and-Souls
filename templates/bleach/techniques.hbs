@@ -2,6 +2,7 @@
   <div class="bns-tools">
     <input type="search" placeholder="{{localize 'BNS.SearchTechniques'}}" value="{{technique.search}}">
     <span class="bns-chips">{{#each chips}}<a data-action="bnsFilter" data-id="{{id}}" class="{{#if on}}on{{/if}}">{{label}}</a>{{/each}}</span>
+    <span class="bns-top" data-tooltip="BNS.HighestRankHint">{{localize "BNS.HighestRank"}} <b>{{bns.topRank}}</b></span>
     <span class="bns-dc">{{localize "BNS.Attack"}} <b>{{bns.attack}}</b> · DC <b>{{bns.dc}}</b></span>
   </div>
   {{#if bns.charging}}<p class="bns-banner"><i class="fa-solid fa-battery-half" inert></i> {{localize "BNS.ChargingNow"}}: <b>{{bns.charging}}</b></p>{{/if}}
@@ -10,13 +11,13 @@
     <header><h3>{{label}}</h3><span>{{localize "BNS.Stars"}}</span><span>{{localize "BNS.Time"}}</span><span>{{localize "BNS.Range"}}</span><span>{{localize "BNS.Damage"}}</span><span>{{localize "BNS.Cost"}}</span><span></span></header>
     <ul>
       {{#each items}}
-      <li class="bns-tech item draggable {{#if charging}}charging{{/if}}" data-item-id="{{id}}" data-uuid="{{uuid}}" data-time="{{activation}}" data-name="{{search}}">
+      <li class="bns-tech item draggable {{#if charging}}charging{{/if}} {{#if locked}}locked{{/if}}" data-item-id="{{id}}" data-uuid="{{uuid}}" data-time="{{activation}}" data-name="{{search}}">
         <span class="rk r{{rank}}">{{rank}}</span>
         <a class="nm" data-action="bnsOpen"><b>{{name}}</b><small>{{sub}}</small></a>
         <span class="st">{{#each stars}}<a data-action="bnsStar" data-star="{{i}}" data-tooltip="{{tip}}" class="{{#if on}}on{{/if}}">★</a>{{/each}}</span>
         <span class="c">{{time}}</span><span class="c">{{range}}</span><span class="c d">{{dice}}</span><span class="cost">{{price}}</span>
-        {{#if @root.editable}}<span class="ed"><a data-action="showDocument" data-item-id="{{id}}" aria-label="{{localize 'DND5E.ItemEdit'}}"><i class="fas fa-pen" inert></i></a><a data-action="deleteDocument" data-item-id="{{id}}" aria-label="{{localize 'DND5E.ItemDelete'}}"><i class="fas fa-trash" inert></i></a></span>
-        {{else}}<button type="button" data-action="bnsUse">{{#if charging}}{{localize "BNS.ReleaseCharge"}}{{else}}{{localize "BNS.Use"}}{{/if}}</button>{{/if}}
+        <span class="act">{{#if locked}}<a class="lock" data-action="bnsUnlock" data-tooltip="{{lockTip}}" aria-label="{{lockTip}}"><i class="fa-solid fa-lock" inert></i></a>{{else}}<button type="button" data-action="bnsUse">{{#if charging}}{{localize "BNS.ReleaseCharge"}}{{else}}{{localize "BNS.Use"}}{{/if}}</button>{{/if}}
+        {{#if @root.editable}}<span class="ed"><a data-action="showDocument" data-item-id="{{id}}" aria-label="{{localize 'DND5E.ItemEdit'}}"><i class="fas fa-pen" inert></i></a><a data-action="deleteDocument" data-item-id="{{id}}" aria-label="{{localize 'DND5E.ItemDelete'}}"><i class="fas fa-trash" inert></i></a></span>{{/if}}</span>
         {{#if open}}<div class="more">{{{text}}}{{#if unique}}<p><b>★</b> {{unique}}</p>{{/if}}<a data-action="showDocument" data-item-id="{{id}}">{{localize "BNS.OpenSheet"}}</a></div>{{/if}}
       </li>
       {{/each}}

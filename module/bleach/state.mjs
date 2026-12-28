@@ -190,6 +190,13 @@ export function collectBonuses(actor) {
   if ( hasFeature(actor, "first-to-move") ) b.initiative += 5;
   if ( hasFeature(actor, "duelists-eye") ) b.clash += 2;
   if ( hasFeature(actor, "sharper-signature") ) b.signatureExtra += base >= 5 ? 2 : 1;
+  // Training Boons
+  const modOf = id => Math.floor(((abilities?.[id]?.value ?? 10) - 10) / 2);
+  const main = Object.values(actor.classes ?? {}).sort((a, b) => b.system.levels - a.system.levels)[0];
+  b.hp += countFeature(actor, "boon-body") * Math.max(1, (Number(String(main?.system.hd?.denomination ?? "d8").slice(1)) || 8) + modOf("con"));
+  b.reiryoku += countFeature(actor, "boon-soul") * Math.max(1, (main?.system.classValue ?? 3) + modOf(attributes.soul?.spirit));
+  b.stamina += 2 * countFeature(actor, "boon-breath");
+  b.speed += 5 * countFeature(actor, "boon-step");
   for ( const item of actor.items ?? [] ) {
     const flags = item.flags?.[ID] ?? {};
     if ( flags.reduction && item.system.equipped ) b.armorReduction = Math.max(b.armorReduction, flags.reduction);

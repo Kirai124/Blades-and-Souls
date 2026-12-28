@@ -1,4 +1,8 @@
 <section class="tab {{tab.cssClass}} bns-world" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  {{#if world.img}}
+  <figure class="bns-scene"><img src="{{world.img}}" alt="{{localize 'BNS.InnerWorld'}}" data-action="bnsShow">
+    <figcaption><button type="button" data-action="bnsPicture" data-path="flags.blades-and-souls.world.img">{{localize "BNS.ChangePicture"}}</button><button type="button" data-action="bnsClear" data-path="flags.blades-and-souls.world.img" aria-label="{{localize 'BNS.RemovePicture'}}"><i class="fa-solid fa-xmark" inert></i></button></figcaption></figure>
+  {{else}}<button type="button" class="bns-addpic" data-action="bnsPicture" data-path="flags.blades-and-souls.world.img"><i class="fa-solid fa-image" inert></i> {{localize "BNS.AddPictureWorld"}}</button>{{/if}}
   <div class="reason"><label>{{world.reason.label}}</label><textarea name="{{world.reason.name}}" rows="2">{{world.reason.value}}</textarea></div>
   <div class="cols">
     <div><h3>{{localize "BNS.InnerWorld"}}</h3>{{#each world.place}}{{> "dnd5e.bns-field" this}}{{/each}}</div>
@@ -9,7 +13,7 @@
       <div class="bns-line"><span>{{localize "BNS.BondRank"}}</span><span class="bns-pips big" data-path="system.attributes.soul.bond">{{#each bns.bond.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
       <div class="bns-line"><span>{{localize "BNS.BondMarks"}}</span><span class="bns-pips big gold" data-path="system.attributes.soul.marks">{{#each bns.bond.marks}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
       <div class="bns-line"><span>{{localize "BNS.Strained"}}</span><button type="button" data-action="bnsStrained" class="{{#if bns.bond.strained}}on{{/if}}">{{#if bns.bond.strained}}{{localize "BNS.Yes"}}{{else}}{{localize "BNS.No"}}{{/if}}</button></div>
-      {{#each world.opposites}}{{> "dnd5e.bns-field" this}}{{/each}}</div>
-    <div><h3>{{localize "BNS.Training"}}</h3>{{> "dnd5e.bns-field" world.training.marks}}{{> "dnd5e.bns-field" world.training.boons}}{{> "dnd5e.bns-field" world.training.notes}}</div>
+    </div>
+    <div><h3>{{localize "BNS.YouAndSpirit"}}</h3>{{#each world.opposites}}{{> "dnd5e.bns-field" this}}{{/each}}</div>
   </div>
 </section>

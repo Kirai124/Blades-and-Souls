@@ -94,12 +94,33 @@
 
       {{#if is.name}}
         <div class="fg-form">
-          <label class="wide">Name of the sealed weapon<input type="text" data-field="x" data-item="name" value="{{itemName}}"></label>
+          {{#unless is.overlay}}<label class="wide">Name of the sealed weapon<input type="text" data-field="x" data-item="name" value="{{itemName}}"></label>{{/unless}}
+          {{#if sealedPicture}}
+          <div class="fg-media wide">
+            {{#if sealedPicture.picture}}<img src="{{sealedPicture.picture}}" alt="" data-action="showPicture">{{else}}<span class="empty"><i class="fa-solid fa-image" inert></i></span>{{/if}}
+            <div><b>Picture while sealed</b><small>Shown in the inventory and in the chat.</small>
+              <span><button type="button" data-action="picture" data-id="sealed">{{#if sealedPicture.picture}}Change{{else}}Choose{{/if}}</button>{{#if sealedPicture.picture}}<button type="button" data-action="clearPicture" data-id="sealed">Remove</button>{{/if}}</span></div>
+          </div>
+          {{/if}}
           {{#each names}}
           <h4 class="wide">{{label}}</h4>
+          {{#if words}}
           <label class="{{#unless first}}wide{{/unless}}">Name<input type="text" data-field="names.{{id}}" value="{{name}}"></label>
           {{#if first}}<label>Command<input type="text" data-field="command" value="{{@root.forge.command}}" placeholder="Arrive, ..."></label>{{/if}}
           <label class="wide">Look: how does it change, what happens to the air, what does your enemy hear?<textarea rows="3" data-field="looks.{{id}}">{{look}}</textarea></label>
+          {{/if}}
+          {{#if pictures}}
+          <div class="fg-media">
+            {{#if picture}}<img src="{{picture}}" alt="" data-action="showPicture">{{else}}<span class="empty"><i class="fa-solid fa-image" inert></i></span>{{/if}}
+            <div><b>Picture</b><small>The weapon changes to it when you release it.</small>
+              <span><button type="button" data-action="picture" data-id="{{id}}">{{#if picture}}Change{{else}}Choose{{/if}}</button>{{#if picture}}<button type="button" data-action="clearPicture" data-id="{{id}}">Remove</button>{{/if}}</span></div>
+          </div>
+          {{/if}}
+          <div class="fg-media">
+            <span class="empty {{#if voice}}full{{/if}}"><i class="fa-solid fa-volume-high" inert></i></span>
+            <div><b>Voice line</b><small>{{#if voice}}{{voiceName}}{{else}}MP3, OGG or WAV. Everybody hears it with the release screen.{{/if}}</small>
+              <span><button type="button" data-action="voice" data-id="{{id}}">{{#if voice}}Change{{else}}Choose{{/if}}</button>{{#if voice}}<button type="button" data-action="playVoice" data-id="{{id}}"><i class="fa-solid fa-play" inert></i> Listen</button><button type="button" data-action="clearVoice" data-id="{{id}}">Remove</button>{{/if}}</span></div>
+          </div>
           {{/each}}
         </div>
       {{/if}}

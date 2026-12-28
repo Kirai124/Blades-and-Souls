@@ -70,3 +70,16 @@ test("forge data is complete", () => {
   const names = new Set(f.effects.map(e => e.name));
   for ( const a of f.aspects ) for ( const n of a.affinity ) assert.ok(names.has(n), `${a.name}: ${n}`);
 });
+test("training on free days", () => {
+  assert.equal(R.trainingDC(1), 13);
+  assert.equal(R.trainingDC(4), 16);
+  assert.equal(R.trainingMarks(12, 1), 0);
+  assert.equal(R.trainingMarks(13, 1), 1);
+  assert.equal(R.trainingMarks(18, 1), 2);
+  assert.equal(R.trainingMarks(18, 1, { master: true }), 3);
+  assert.equal(R.trainingMarks(12, 1, { master: true }), 0, "a master only helps on a success");
+  assert.equal(R.trainingMarks(22, 7, { natural: 20 }), 3);
+});
+test("highest Rank of a Technique follows the Base Tier", () => {
+  assert.deepEqual([0, 1, 3, 6, 8].map(R.highestRank), [1, 1, 3, 6, 6]);
+});

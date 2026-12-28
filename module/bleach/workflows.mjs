@@ -4,8 +4,9 @@ import {
   raceOf, sleepingSoul
 } from "./state.mjs";
 import { useOf } from "./effects.mjs";
-import { ask, d20, damagesOf, esc, natural, postCard, postDamage, sign, targetUuids, warn } from "./chat.mjs";
+import { ask, d20, damagesOf, diceText, esc, natural, postCard, postDamage, sign, targetUuids, warn } from "./chat.mjs";
 import { syncWeapons } from "./forge-sync.mjs";
+import { currentPicture, isOwnPicture } from "./media.mjs";
 
 const A = actor => actor.system.attributes;
 
@@ -103,8 +104,17 @@ export function techniqueStats(actor, item) {
 }
 
 export function maxRank(actor, item) {
-  const tier = Math.min(6, Math.max(1, A(actor).tier?.base ?? 1));
-  return Math.max(item?.system.rank ?? 1, tier);
+  return Math.max(item?.system.rank ?? 1, R.highestRank(A(actor).tier?.base ?? 1));
+}
+
+/** Is the Rank of this Technique still too high? The GM can allow a single one (Boon: Ahead of Time). */
+export function isLocked(actor, item) {
+  return (item.system.rank > R.highestRank(A(actor).tier?.base ?? 1)) && !item.getFlag(ID, "early");
+}
+/** Picture of the weapon for the chat, if somebody has chosen one. */
+function pictureOf(item) {
+  const src = item ? currentPicture(item) : "";
+  return isOwnPicture(src) ? src : "";
 }
 
 const isKido = item => ["hado", "bakudo", "healing"].includes(item.system.list);
@@ -114,6 +124,7 @@ export async function useTechnique(item, config={}) {
   const actor = item.actor;
   const s = item.system;
   if ( actor.statuses.has("drained") ) return warn(game.i18n.localize("BNS.DrainedBlocks"));
+  if ( isLocked(actor, item) && !game.user.isGM ) return warn(game.i18n.format("BNS.RankTooHigh", { name: item.name, rank: s.rank }));
   const stats = techniqueStats(actor, item);
   const charging = actor.getFlag(ID, "charging");
   const releasing = charging?.itemId === item.id;
@@ -445,8 +456,9 @@ export async function activateRelease(actor, stage) {
     title: info.name || info.label, kicker: info.command ? `“${info.command}”` : info.label, big: true,
     icon: `systems/${ID}/assets/races/${RACES[race].icon}.webp`,
     chips: [info.label, `Tier ${tier} · ${R.TIER_NAMES[tier]}`, cost ? `${cost} Stamina` : "", ...lines],
+    picture: pictureOf(weapon),
     body: `${forge.looks?.[info.id] ? `<p>${esc(forge.looks[info.id])}</p>` : ""}${names.length ? `<p>${names.map(esc).join(" · ")}</p>` : ""}`,
-    flags: { releaseFx: { name: info.name || info.label, command: info.command, race, stage } }
+    flags: { releaseFx: { name: info.name || info.label, command: info.command, race, stage, voice: forge.voices?.[info.id] || "" } }
   });
 }
 
@@ -496,7 +508,7 @@ export async function toggleOverlay(actor) {
   await actor.update({ "system.attributes.release.overlay": rounds, "system.attributes.release.usedOverlay": a.release.usedOverlay + 1 });
   return postCard(actor, {
     title: data.name, item: soul, big: true, kicker: soul.name, chips: ["2 Stamina", `${rounds} ${game.i18n.localize("BNS.Rounds")}`, `Tier ${A(actor).tier.current}`],
-    body: `<p>${data.text}</p>`, flags: { releaseFx: { name: data.name, command: "", race: soul.system.parentRace, stage: 2 } }
+    body: `<p>${data.text}</p>`, flags: { releaseFx: { name: data.name, command: "", race: soul.system.parentRace, stage: 2, voice: forgeOf(soul)?.voices?.overlay || "" } }
   });
 }
 
@@ -545,6 +557,7 @@ export async function toggleBlade(actor) {
   const f = forgeOf(item);
   if ( a.release.blade > 0 ) {
     await actor.update({ "system.attributes.release.blade": 0 });
+    await syncWeapons(actor);
     return postCard(actor, { title: game.i18n.format("BNS.BladeSealed", { name: item.name }), item });
   }
   const limit = f.evolutions?.includes("deep-breath") ? 2 : 1;
@@ -567,8 +580,8 @@ export async function toggleBlade(actor) {
   await setHunger(item, (f.hunger ?? 0) + 1);
   const names = (f.effects?.blade ?? []).map(id => DATA.effects.get(id)?.name).filter(Boolean);
   return postCard(actor, {
-    title: item.name, item, big: true, kicker: game.i18n.localize("BNS.Unsealed"), chips: ["2 Stamina", "10 rounds", `Tier ${A(actor).tier.current}`, `Hunger ${forgeOf(item).hunger}`],
-    body: names.length ? `<p>${names.join(" · ")}</p>` : "", flags: { releaseFx: { name: f.hollowName || item.name, command: "", race: "blade", stage: 2 } }
+    title: item.name, item, big: true, picture: pictureOf(item), kicker: game.i18n.localize("BNS.Unsealed"), chips: ["2 Stamina", "10 rounds", `Tier ${A(actor).tier.current}`, `Hunger ${forgeOf(item).hunger}`],
+    body: names.length ? `<p>${names.join(" · ")}</p>` : "", flags: { releaseFx: { name: f.hollowName || item.name, command: "", race: "blade", stage: 2, voice: f.voices?.blade || "" } }
   });
 }
 
@@ -900,9 +913,11 @@ export async function onCardAction(message, el) {
       if ( evade ) await t.actor.unsetFlag(ID, "evade");
       const multiplier = evade ? (ok ? 0 : 0.5) : ok ? (d.half === "1" ? 0.5 : 0) : 1;
       const before = t.actor.system.attributes.hp.value + (t.actor.system.attributes.hp.temp ?? 0);
-      if ( multiplier ) for ( const m of damage ) await t.actor.applyDamage(damagesOf(m), { originatingMessage: m, multiplier });
+      const report = [];
+      if ( multiplier ) for ( const m of damage ) await t.actor.applyDamage(damagesOf(m), { originatingMessage: m, multiplier, bnsReport: report });
       const lost = before - t.actor.system.attributes.hp.value - (t.actor.system.attributes.hp.temp ?? 0);
-      lines.push(`<li><b>${esc(t.name)}</b>: ${game.i18n.localize(ok ? "BNS.SaveMade" : "BNS.SaveFailed")}${damage.length ? `, ${lost} HP` : ""}</li>`);
+      lines.push(`<li><b>${esc(t.name)}</b>: ${game.i18n.localize(ok ? "BNS.SaveMade" : "BNS.SaveFailed")}${damage.length ? `, <b>−${lost} HP</b>` : ""}
+        ${damage.length && multiplier ? `<small>${damage.map(m => esc(diceText(m.rolls))).join(" · ")}${multiplier !== 1 ? ` · ×${multiplier}` : ""}${report.length ? ` · ${report.map(esc).join(" · ")}` : ""}</small>` : ""}</li>`);
     }
     return ChatMessage.create({
       speaker: message.speaker, whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id),

@@ -105,12 +105,8 @@ export default class HitPointsAdvancement extends Advancement {
    * @returns {number|null}       Hit points for level or null if none have been taken.
    */
   static valueForLevel(data, hitDieValue, level) {
-    const value = data[level];
-    if ( !value ) return null;
-
-    if ( value === "max" ) return hitDieValue;
-    if ( value === "avg" ) return (hitDieValue / 2) + 1;
-    return value;
+    // Blades and Souls: nobody rolls for Hit Points, every level gives the maximum of the Hit Die.
+    return data[level] ? hitDieValue : null;
   }
 
   /* -------------------------------------------- */
@@ -167,9 +163,7 @@ export default class HitPointsAdvancement extends Advancement {
 
   /** @inheritDoc */
   async apply(level, data, options={}) {
-    if ( options.initial ) {
-      data[level] = "max";
-    }
+    data = { ...data, [level]: "max" };
 
     let value = this.constructor.valueForLevel(data, this.hitDieValue, level);
     if ( value === undefined ) return;
@@ -200,11 +194,12 @@ export default class HitPointsAdvancement extends Advancement {
   /** @inheritDoc */
   async reverse(level, options={}) {
     let value = this.valueForLevel(level);
-    if ( value === undefined ) return;
+    if ( value === null ) return;
+    const first = (level === 1) && this.item.isOriginalClass ? this.hitDieValue : 0;
     const source = { [level]: this.value[level] };
     this.updateSource({ [`value.${level}`]: _del });
     this.actor.updateSource({
-      "system.attributes.hp.value": this.actor.system.attributes.hp.value - this.#getApplicableValue(value)
+      "system.attributes.hp.value": this.actor.system.attributes.hp.value - this.#getApplicableValue(value) - first
     });
     return source;
   }

@@ -1,0 +1,38 @@
+<section class="tab {{tab.cssClass}} bns-training" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  {{#with training}}
+  <div class="tr-top">
+    <div class="tr-box"><small>Free days</small>
+      <div class="num"><button type="button" data-action="bnsDays" data-delta="-1" aria-label="One day less">−</button><input type="number" name="flags.blades-and-souls.training.days" value="{{days}}" min="0" step="1"><button type="button" data-action="bnsDays" data-delta="1" aria-label="One day more">+</button></div>
+      <p>{{spent}} spent so far</p>
+      {{#if isGM}}<button type="button" class="wide" data-action="bnsGiveDays"><i class="fa-solid fa-calendar-plus" inert></i> Give days</button>{{/if}}</div>
+    <div class="tr-box"><small>Training Marks</small>
+      <div class="bns-pips big">{{#each marks}}<a data-action="bnsTrainMark" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</div>
+      <p>6 Marks become a Boon. {{taken}} of {{perTier}} at Tier {{tier}}{{#if full}}: only a Training Arc brings you further{{/if}}</p></div>
+    <div class="tr-box"><small>Training Boons</small>
+      <div class="num"><button type="button" data-action="bnsBoons" data-delta="-1" aria-label="One Boon less">−</button><b>{{boons}}</b><button type="button" data-action="bnsBoons" data-delta="1" aria-label="One Boon more">+</button></div>
+      <button type="button" class="wide {{#if boons}}go{{/if}}" data-action="bnsSpendBoon"><i class="fa-solid fa-star" inert></i> Spend a Boon</button></div>
+  </div>
+
+  <h3>Spend a free day</h3>
+  <div class="tr-acts">{{#each activities}}<button type="button" data-action="bnsActivity" data-id="{{id}}"><i class="{{icon}}" inert></i><span><b>{{label}}</b><small>{{text}}</small></span></button>{{/each}}</div>
+  {{#if advantage}}<p class="bns-banner"><i class="fa-solid fa-angles-up" inert></i> Your last Training Check failed: the next one has advantage.</p>{{/if}}
+
+  <h3 class="line"><span>Goals</span><button type="button" data-action="bnsAddGoal"><i class="fa-solid fa-plus" inert></i> New goal</button></h3>
+  {{#each goals}}
+  <article class="tr-goal {{#if done}}done{{/if}}">
+    <header><input type="text" name="{{path}}.name" value="{{name}}" aria-label="Goal">
+      <span class="num"><button type="button" data-action="bnsGoal" data-id="{{id}}" data-delta="-1" aria-label="Less">−</button><input type="number" name="{{path}}.value" value="{{value}}" min="0" step="1" aria-label="Progress"> / <input type="number" name="{{path}}.max" value="{{max}}" min="1" step="1" aria-label="Needed"><button type="button" data-action="bnsGoal" data-id="{{id}}" data-delta="1" aria-label="More">+</button></span>
+      <select name="{{path}}.by" aria-label="Counts"><option value="days" {{#if by.days}}selected{{/if}}>Days</option><option value="marks" {{#if by.marks}}selected{{/if}}>Marks</option></select>
+      <button type="button" data-action="bnsActivity" data-id="train" data-goal="{{id}}">Train</button>
+      <a data-action="bnsRemoveGoal" data-id="{{id}}" aria-label="Remove goal"><i class="fas fa-trash" inert></i></a></header>
+    <div class="bar"><i style="width: {{pct}}%"></i></div>
+    <textarea name="{{path}}.note" rows="1" placeholder="Notes: who teaches you, what is still missing">{{note}}</textarea>
+  </article>
+  {{else}}<p class="bns-empty">No goals yet. A goal can be anything: your Bankai, a new Technique, a wound that has to heal.</p>{{/each}}
+
+  <div class="cols">
+    <div><h3>Notes</h3><textarea name="{{notes.name}}" rows="5" placeholder="Training Arcs, masters and Trials">{{notes.value}}</textarea>{{#if old}}<p class="old">Old notes: {{old}}</p>{{/if}}</div>
+    <div><h3>Last days</h3><ol class="tr-log">{{#each log}}<li><b>Day {{day}}</b> {{text}}</li>{{else}}<li>Nothing yet.</li>{{/each}}</ol></div>
+  </div>
+  {{/with}}
+</section>

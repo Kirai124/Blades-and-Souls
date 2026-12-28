@@ -1,3 +1,4 @@
+import { diceOf } from "../../bleach/chat.mjs";
 import aggregateDamageRolls from "../../dice/aggregate-damage-rolls.mjs";
 import RollMessageData from "./roll-message-data.mjs";
 
@@ -110,6 +111,8 @@ export default class DamageMessageData extends RollMessageData {
       showTray: game.user.isGM && !isPrivate,
       total: rolls.reduce((total, roll) => total + Math.max(0, roll.total), 0)
     };
+
+    if ( !isPrivate ) context.bnsDice = diceOf(this.parent.rolls);
 
     const item = this.parent.getAssociatedItem();
     if ( !isPrivate && item ) context.header = {

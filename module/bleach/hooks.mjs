@@ -4,6 +4,7 @@ import { endRelease, gain, markTurn, onCardAction, setHunger, spend, turnState }
 import { syncWeapons } from "./forge-sync.mjs";
 import { postCard } from "./chat.mjs";
 import { SoulForge } from "./soul-forge.mjs";
+import { isOwnPicture, pictureStage, playVoice, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
 
@@ -99,6 +100,7 @@ function onCalculate(target, damages, options) {
   }
   damages.amount = Math.floor(damages.reduce((s, d) => ["temphp", "maximum"].includes(d.type) ? s : s + d.value, 0));
   options.bnsNotes = notes;
+  if ( Array.isArray(options.bnsReport) ) options.bnsReport.push(...notes);
 }
 
 async function onApplied(target, amount, options) {
@@ -252,24 +254,30 @@ export async function endTurn(actor) {
 /*  The moment of a Release                     */
 /* -------------------------------------------- */
 
-function releaseFx(fx) {
+async function releaseFx(fx) {
+  // The voice line starts first, so the screen can stay as long as it speaks
+  const wait = ms => new Promise(resolve => setTimeout(() => resolve(null), ms));
+  const sound = fx.voice && game.settings.get(ID, "voiceLines") ? await Promise.race([playVoice(fx.voice), wait(2000)]) : null;
   if ( !game.settings.get(ID, "releaseFx") || document.querySelector(".bns-fx") ) return;
+  const length = Number.isFinite(sound?.duration) ? Math.clamp(sound.duration + 0.6, 2.8, 20) : 2.8;
   const el = document.createElement("div");
   el.className = "bns-fx";
   el.dataset.race = fx.race;
+  el.style.setProperty("--length", `${length}s`);
   el.dataset.stage = fx.stage;
   const icon = RACES[fx.race]?.icon;
   el.innerHTML = `<div class="slash"></div>${icon ? `<img src="systems/${ID}/assets/races/${icon}.webp" alt="">` : ""}<div class="words"><em></em><strong></strong></div>`;
   el.querySelector("em").textContent = fx.command ?? "";
   el.querySelector("strong").textContent = fx.name ?? "";
   document.body.append(el);
-  setTimeout(() => el.remove(), 2800);
+  setTimeout(() => el.remove(), length * 1000);
 }
 
 /* -------------------------------------------- */
 
 export function registerSettings() {
   game.settings.register(ID, "releaseFx", { name: "BNS.SettingFx", hint: "BNS.SettingFxHint", scope: "client", config: true, type: Boolean, default: true });
+  game.settings.register(ID, "voiceLines", { name: "BNS.SettingVoice", hint: "BNS.SettingVoiceHint", scope: "client", config: true, type: Boolean, default: true });
   game.settings.register(ID, "autoTurns", { name: "BNS.SettingTurns", hint: "BNS.SettingTurnsHint", scope: "world", config: true, type: Boolean, default: true });
 }
 
@@ -289,6 +297,15 @@ export function registerHooks() {
   Hooks.on("dnd5e.rollDamage", onRolledDamage);
 
   Hooks.on("renderChatMessageHTML", (message, html) => {
+    html.querySelectorAll(".bns-pic").forEach(el => el.addEventListener("click", () => showPicture(el.getAttribute("src"), el.alt)));
+    // A weapon with its own picture shows it large when it is sent to the chat
+    const item = message.type === "item" ? message.getAssociatedItem?.() : null;
+    if ( forgeOf(item) && isOwnPicture(item.img) && !html.querySelector(".bns-pic") ) {
+      const img = document.createElement("img");
+      Object.assign(img, { className: "bns-pic", src: item.img, alt: item.name });
+      img.addEventListener("click", () => showPicture(item.img, item.name));
+      html.querySelector(".card-header")?.after(img);
+    }
     if ( !message.getFlag(ID, "card") ) return;
     html.querySelectorAll("[data-bns]").forEach(el => el.addEventListener("click", async event => {
       event.preventDefault();
@@ -314,6 +331,11 @@ export function registerHooks() {
         if ( empty && actor.system.attributes.release.stage ) await endRelease(actor, { reason: "Drained" });
       }
     }
+  });
+  // A picture chosen on the item sheet belongs to the current form
+  Hooks.on("preUpdateItem", (item, changes, options) => {
+    if ( options.bnsSync || !changes.img || !forgeOf(item)?.images || foundry.utils.hasProperty(changes, `flags.${ID}.forge.images`) ) return;
+    foundry.utils.setProperty(changes, `flags.${ID}.forge.images.${pictureStage(item)}`, changes.img);
   });
   Hooks.on("createItem", async (item, options, userId) => {
     if ( (userId !== game.user.id) || !item.actor ) return;

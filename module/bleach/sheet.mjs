@@ -6,11 +6,21 @@ import { useOf } from "./effects.mjs";
 import * as W from "./workflows.mjs";
 import { openForge, SoulForge } from "./soul-forge.mjs";
 import { sign } from "./chat.mjs";
+import * as TR from "./training.mjs";
+import { isOwnPicture, pickFile, showPicture } from "./media.mjs";
 
 const T = `systems/${ID}/templates/bleach/`;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
 const pips = (max, value) => Array.fromRange(max, 1).map(n => ({ n, on: n <= value }));
 const label = k => game.i18n.localize(k);
+
+/** A Release appears as soon as the Base Tier allows it, or when the character has already used it. */
+export function stageKnown(actor, stage) {
+  const { tier, release } = actor.system.attributes;
+  const id = R.STAGES[stage];
+  const late = (stage === 1) && (forgeOf(findForge(actor, "spirit"))?.special === "late-riser") ? 1 : 0;
+  return (tier.base >= R.STAGE_NEEDS[id].tier + late) || (release.stage >= stage) || !!release.done?.[id];
+}
 
 /** The values every part of the sheet needs. */
 export function soulContext(actor) {
@@ -25,8 +35,8 @@ export function soulContext(actor) {
   const soul = sleepingSoul(actor);
   const stages = [{ stage: 0, label: label("BNS.Sealed"), on: !r.stage && !(r.blade > 0) }];
   for ( const [i, id] of [[1, "first"], [2, "second"], [3, "final"]] ) {
-    const off = a.tier.base < R.STAGE_NEEDS[id].tier;
-    stages.push({ stage: i, label: forge?.names?.[id] || names[id], sub: off ? `Tier ${R.STAGE_NEEDS[id].tier}` : names[id], on: r.stage === i, off });
+    if ( !stageKnown(actor, i) ) continue; // A Release that still sleeps does not appear
+    stages.push({ stage: i, label: forge?.names?.[id] || names[id], sub: names[id], on: r.stage === i });
   }
   return {
     race, raceLabel: info?.label ?? "", raceIcon: info ? `systems/${ID}/assets/races/${info.icon}.webp` : `systems/${ID}/assets/icons/soul.svg`,
@@ -34,7 +44,7 @@ export function soulContext(actor) {
     reiryoku: a.reiryoku, stamina: a.stamina, resolve: { ...a.resolve, pips: pips(Math.max(a.resolve.effectiveMax, a.resolve.value), a.resolve.value) },
     dc: a.soul.dc, attack: sign(a.soul.attack ?? 0), spirit: CONFIG.DND5E.abilities[a.soul.spirit]?.label ?? "",
     signature: a.soul.signature, signatureCost: a.soul.signatureCost, bond: { name: BOND_NAMES[a.soul.bond], race: info?.bond ?? "Bond", pips: pips(5, a.soul.bond), marks: pips(3, a.soul.marks), strained: a.soul.strained },
-    release: r, stages, weapon, forge, blade, sealed: forgeOf(blade), soul, overlay: soul ? DATA.overlays.get(soul.system.parentRace) : null,
+    release: r, stages, weapon, forge, blade, sealed: forgeOf(blade), soul, awake: !!soul?.system.awakened, topRank: R.highestRank(a.tier.base), overlay: soul ? DATA.overlays.get(soul.system.parentRace) : null,
     breath: { value: Math.max(0, a.soul.breathMax - a.soul.breath), max: a.soul.breathMax }, pool: a.soul.poolData, step: info?.step ?? "High-Speed Step",
     held: a.tier.held, upkeep: r.stage ? R.releaseUpkeep(R.STAGES[r.stage], r.control[R.STAGES[r.stage]], r.turns + 1) : 0,
     charging: actor.items.get(actor.getFlag(ID, "charging")?.itemId)?.name ?? "", hidden: actor.getFlag(ID, "hidden"),
@@ -61,13 +71,14 @@ export async function techniquesContext(sheet, context) {
       sub: [s.attack ? `Attack ${sign(stats.attack)}` : "", s.save && dice ? `${CONFIG.DND5E.abilities[s.save]?.label} DC ${stats.dc}` : s.save ? CONFIG.DND5E.abilities[s.save]?.label : "",
         s.conditions.map(W.conditionLabel).join(", "), s.duration !== "Instant" ? s.duration : "", s.chargeable ? "chargeable" : "", s.forbidden ? "forbidden" : ""].filter(Boolean).join(" · "),
       stars: [0, 1, 2].map(i => ({ i, on: i < s.stars.length, tip: s.stars[i] ? label(`BNS.Star.${s.stars[i]}`) : label("BNS.TakeStar") })), open,
+      locked: W.isLocked(actor, item), lockTip: game.i18n.format(game.user.isGM ? "BNS.RankLockedGM" : "BNS.RankLocked", { tier: s.rank }), early: item.getFlag(ID, "early"),
       charging: actor.getFlag(ID, "charging")?.itemId === item.id, search: item.name.toLowerCase(),
       text: open ? await TextEditor.enrichHTML(s.description.value ?? "", { relativeTo: item, secrets: actor.isOwner }) : "", unique: s.unique
     });
   }
   context.groups = Object.values(groups).sort((a, b) => a.order - b.order);
   context.bns = soulContext(actor);
-  context.known = { value: items.filter(i => i.system.identifier !== "cero").length, max: Math.max(2, 1 + (actor.system.attributes.soul.mod ?? 0)) + Math.max(0, (actor.system.details.level ?? 1) - 1) };
+  context.known = { value: items.filter(i => i.system.identifier !== "cero").length, max: Math.max(2, 1 + (actor.system.attributes.soul.mod ?? 0)) + Math.max(0, (actor.system.details.level ?? 1) - 1) + TR.boonTechniques(actor) };
   context.technique = sheet._bnsTechnique ?? { filter: "all", search: "" };
   context.chips = [["all", "All"], ["action", "Action"], ["bonus", "Bonus"], ["reaction", "Reaction"], ["hit", "On hit"]].map(([id, l]) => ({ id, label: l, on: context.technique.filter === id }));
   context.maneuvers = [
@@ -90,13 +101,19 @@ export function releasesContext(sheet, context) {
     return { id, itemId: item?.id, name: e.name, size: e.size, text: e.text, running, cost: u.cost ? Math.ceil(s.signatureCost * u.cost) : 0, roll: !!(u.sig || u.dice || u.flat || u.save || u.clash || u.drain) };
   };
   const unique = ids => [...new Set(ids ?? [])];
-  context.stages = [1, 2, 3].map(stage => {
+  // What still sleeps stays hidden. The GM can look at it to plan or to wake it early.
+  const asleep = [1, 2, 3].filter(stage => !stageKnown(actor, stage));
+  const peek = game.user.isGM && !!sheet._bnsAsleep;
+  const hiddenOverlay = !!s.soul && !s.awake;
+  context.asleep = game.user.isGM && (asleep.length || hiddenOverlay) ? { open: peek, count: asleep.length + (hiddenOverlay ? 1 : 0) } : null;
+  context.noRelease = asleep.length === 3 ? game.i18n.format("BNS.FirstReleaseAt", { name: s.race ? RACES[s.race].releases.first : "Release", tier: R.STAGE_NEEDS.first.tier }) : "";
+  context.stages = [1, 2, 3].filter(stage => peek || !asleep.includes(stage)).map(stage => {
     const info = W.releaseInfo(actor, stage);
     const f = s.forge ?? {};
     const running = active.some(e => e.stage === info.id);
     const shapes = info.race === "quincy" ? (f.schriften ?? []).map(x => DATA.schriften.get(x)) : (f.shapes ?? []).map(x => DATA[RACES[info.race].shapeKey]?.get(x));
     return {
-      ...info, running, off: actor.system.attributes.tier.base < R.STAGE_NEEDS[info.id].tier, title: info.name || info.label, look: f.looks?.[info.id],
+      ...info, running, img: isOwnPicture(f.images?.[info.id]) ? f.images[info.id] : "", voice: !!f.voices?.[info.id], off: actor.system.attributes.tier.base < R.STAGE_NEEDS[info.id].tier, title: info.name || info.label, look: f.looks?.[info.id],
       controls: CONTROL_NAMES.map((l, n) => ({ n, label: l, on: info.control === n })), effects: unique(f.effects?.[info.id]).map(id => row(id, s.weapon, running)).filter(Boolean),
       flaws: (f.flaws?.[info.id] ?? []).map(x => DATA.flaws.get(x)).filter(Boolean),
       extras: stage === 1 ? (f.kinds ?? []).map(k => DATA.fullbringKinds.get(k)).filter(Boolean) : stage === 2 ? shapes.slice(0, 1).filter(Boolean) : shapes.slice(1, 2).filter(Boolean)
@@ -107,7 +124,8 @@ export function releasesContext(sheet, context) {
   context.arrowheads = (s.forge?.arrowheads ?? []).map(x => DATA.arrowheads.get(x)).filter(Boolean);
   context.arrowCost = 2 * Math.max(1, s.tier.current);
   context.despair = DATA.despairs.get(s.forge?.despair);
-  if ( s.soul ) context.overlayData = {
+  context.weaponPicture = isOwnPicture(s.weapon?.img);
+  if ( s.soul && (s.awake || peek) ) context.overlayData = {
     name: s.overlay?.name, text: s.overlay?.text, awakened: s.soul.system.awakened, id: s.soul.id, itemName: s.soul.name, running: s.release.overlay > 0, left: s.release.overlay,
     points: R.overlayPoints(s.tier.base), effects: unique(forgeOf(s.soul)?.effects?.overlay).map(id => row(id, s.soul, s.release.overlay > 0)).filter(Boolean)
   };
@@ -136,8 +154,7 @@ export function worldContext(sheet, context) {
     place: [field("place", "The place", 2), field("sky", "The sky"), field("wrong", "What is wrong with it?", 2), field("change", "What does it look like now?", 3)],
     spirit: [field("spiritName", race === "quincy" ? "The silence" : race === "hollow" ? "The complete Hollow" : race === "fullbringer" ? "The person in the memory" : "The spirit"),
       field("looks", "It looks like", 2), field("voice", "It speaks like"), field("loves", "It loves"), field("wish", "It wants", 2)],
-    opposites: [field("agree", "One thing you agree on", 2), field("fight", "One thing you will always fight about", 2)],
-    training: { marks: field("trainingMarks", "Training Marks"), boons: field("boons", "Boons"), notes: field("training", "Training Arcs, masters and Trials", 3) }
+    opposites: [field("agree", "One thing you agree on", 2), field("fight", "One thing you will always fight about", 2)]
   };
   return context;
 }
@@ -211,6 +228,25 @@ export const BLEACH_ACTIONS = {
     return actor.setFlag(ID, "arterie", true);
   }),
   bnsSave: own(function(event, target, actor) { return actor.rollSavingThrow({ ability: target.dataset.key, event }); }),
+  bnsAsleep(event, target) { this._bnsAsleep = !this._bnsAsleep; this.render({ parts: ["releases"] }); },
+  bnsUnlock: own(function(event, target) {
+    const item = itemOf(this, target);
+    if ( !item ) return;
+    if ( !game.user.isGM ) return ui.notifications.info(game.i18n.format("BNS.RankLocked", { tier: item.system.rank }));
+    return item.setFlag(ID, "early", !item.getFlag(ID, "early"));
+  }),
+  bnsPicture: own(function(event, target, actor) { const path = target.dataset.path; return pickFile("image", foundry.utils.getProperty(actor, path), src => actor.update({ [path]: src })); }),
+  bnsClear: own(function(event, target, actor) { return actor.update({ [target.dataset.path]: "" }); }),
+  bnsShow(event, target) { return showPicture(target.getAttribute("src"), target.alt); },
+  bnsDays: own(function(event, target, actor) { return TR.changeDays(actor, Number(target.dataset.delta)); }),
+  bnsGiveDays: own(function(event, target, actor) { return TR.giveDays(actor); }),
+  bnsActivity: own(function(event, target, actor) { return TR.doActivity(actor, target.dataset.id, target.dataset.goal); }),
+  bnsTrainMark: own(function(event, target, actor) { return TR.setMarks(actor, Number(target.dataset.n)); }),
+  bnsBoons: own(function(event, target, actor) { return TR.changeBoons(actor, Number(target.dataset.delta)); }),
+  bnsSpendBoon: own(function(event, target, actor) { return TR.spendBoon(actor); }),
+  bnsAddGoal: own(function(event, target, actor) { return TR.addGoal(actor); }),
+  bnsGoal: own(function(event, target, actor) { return TR.changeGoal(actor, target.dataset.id, Number(target.dataset.delta)); }),
+  bnsRemoveGoal: own(function(event, target, actor) { return TR.removeGoal(actor, target.dataset.id); }),
   bnsReset: own(async function(event, target, actor) {
     const a = actor.system.attributes;
     return actor.update({ "system.attributes.reiryoku.value": a.reiryoku.effectiveMax, "system.attributes.stamina.value": a.stamina.effectiveMax, "system.attributes.resolve.value": a.resolve.effectiveMax });

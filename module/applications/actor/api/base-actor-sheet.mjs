@@ -1037,7 +1037,10 @@ export default class BaseActorSheet extends PrimarySheetMixin(
       element.insertAdjacentHTML("beforeend", '<span class="max"></span>');
       element.querySelector(".max").append(attunement.max);
     }
-    this.element.querySelector('[data-application-part="inventory"] .middle').append(element);
+    // Drawing only one tab again must not add a second field, two fields with one name break every update
+    const middle = this.element.querySelector('[data-application-part="inventory"] .middle');
+    middle?.querySelectorAll(":scope > .attunement").forEach(e => e.remove());
+    middle?.append(element);
   }
 
   /* -------------------------------------------- */
@@ -1055,8 +1058,9 @@ export default class BaseActorSheet extends PrimarySheetMixin(
     button.dataset.action = "addDocument";
     button.insertAdjacentHTML("beforeend", '<i class="fa-solid fa-plus" inert></i>');
     const bottom = this.element.querySelector('[data-application-part="inventory"] .bottom');
-    bottom.classList.add("with-child");
-    bottom.append(button);
+    bottom?.classList.add("with-child");
+    bottom?.querySelectorAll(":scope > .create-child").forEach(e => e.remove());
+    bottom?.append(button);
   }
 
   /* -------------------------------------------- */
