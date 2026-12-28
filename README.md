@@ -3,17 +3,15 @@
 Ein Bleach-System für Foundry VTT auf Basis von D&D 5e. Fanprojekt, nicht offiziell.
 Regeln und Zahlen kommen aus dem Spielerhandbuch „Blades and Souls“.
 
-**Foundry:** Version 14 · **Stand:** 0.1.0 (erste Testversion)
+**Foundry:** Version 14 · **Stand:** 0.1.1 (Testversion)
 
 ## Installieren
 
 Foundry → *Game Systems* → *Install System* → unten bei *Manifest URL* einfügen:
 
 ```
-https://raw.githubusercontent.com/Kirai124/1/main/system.json
+https://raw.githubusercontent.com/Kirai124/Blades-and-Souls/main/system.json
 ```
-
-> Wird das Repo umbenannt, müssen `url`, `manifest` und `download` in `system.json` angepasst werden.
 
 ## Ersten Charakter bauen
 

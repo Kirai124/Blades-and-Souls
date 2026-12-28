@@ -19,7 +19,7 @@
     {{#if problems.length}}<p class="problem">{{#each problems}}{{#unless @first}} · {{/unless}}{{this}}{{/each}}</p>{{/if}}
     <div class="bns-seg">{{#each controls}}<a data-action="bnsControl" data-stage="{{../id}}" data-n="{{n}}" class="{{#if on}}on{{/if}}">{{label}}</a>{{/each}}</div>
     {{#each extras}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
-    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+    <ul class="bns-effects">{{#each effects}}{{> "dnd5e.bns-effect" this}}{{/each}}</ul>
     {{#each flaws}}<p class="flaw"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
   </article>
   {{/each}}
@@ -36,7 +36,7 @@
       {{#if awakened}}<button type="button" class="go" data-action="bnsOverlay">{{#if running}}{{localize "BNS.EndRelease"}}{{else}}{{localize "BNS.Use"}}{{/if}}</button>{{else}}<button type="button" class="go" data-action="bnsAwaken">{{localize "BNS.Awaken"}}</button>{{/if}}
     </header>
     <p class="extra">{{{text}}}</p>
-    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+    <ul class="bns-effects">{{#each effects}}{{> "dnd5e.bns-effect" this}}{{/each}}</ul>
   </article>
   {{/with}}
 
@@ -51,7 +51,7 @@
       <span>Hunger <span class="bns-pips">{{#each hunger}}<i class="{{#if on}}on{{/if}}"></i>{{/each}}</span></span>
       <button type="button" data-action="bnsCommand">Command Check</button><button type="button" data-action="bnsBite">Bite</button></div>
     {{#if wish}}<p class="extra"><b>Wish.</b> {{wish}}</p>{{/if}}{{#if never}}<p class="extra"><b>Never.</b> {{never}}</p>{{/if}}
-    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+    <ul class="bns-effects">{{#each effects}}{{> "dnd5e.bns-effect" this}}{{/each}}</ul>
     {{#each evolutions}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
   </article>
   {{/with}}

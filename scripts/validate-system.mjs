@@ -72,6 +72,31 @@ for ( const [file, text] of sources ) {
   }
 }
 
+// Handlebars partials: Foundry only knows the names from preloadHandlebarsTemplates and the "templates" of a sheet part
+const utilsText = read("module/utils.mjs");
+const preload = utilsText.slice(utilsText.indexOf("function preloadHandlebarsTemplates"), utilsText.indexOf("const paths = {};"));
+const partialNames = new Set();
+for ( const [, file] of preload.matchAll(/"(systems\/blades-and-souls\/[^"]+\.hbs)"/g) ) {
+  if ( !fs.existsSync(path.join(ROOT, file.replace(`systems/${SYSTEM_ID}/`, ""))) ) failures.push(`Missing preloaded partial: ${file}`);
+  const name = `dnd5e.${path.basename(file, ".hbs")}`;
+  if ( partialNames.has(name) ) failures.push(`Two preloaded partials share the name ${name}`);
+  partialNames.add(name);
+  partialNames.add(file.replace(".hbs", ".html"));
+}
+const moduleText = walk(path.join(ROOT, "module")).filter(f => f.endsWith(".mjs")).map(f => fs.readFileSync(f, "utf8")).join("\n");
+for ( const [, file] of moduleText.replace(preload, "").matchAll(/"(systems\/blades-and-souls\/[^"{]+\.hbs)"/g) ) {
+  if ( !fs.existsSync(path.join(ROOT, file.replace(`systems/${SYSTEM_ID}/`, ""))) ) failures.push(`Missing template: ${file}`);
+  partialNames.add(file);
+}
+for ( const file of walk(path.join(ROOT, "templates")).filter(f => f.endsWith(".hbs")) ) {
+  const text = fs.readFileSync(file, "utf8");
+  const inline = new Set([...text.matchAll(/\{\{#\*inline\s+["']([^"']+)["']/g)].map(m => m[1]));
+  for ( const [, name] of text.matchAll(/\{\{#?>\s*["']?([\w./@-]+)["']?/g) ) {
+    if ( /^(@|\.|templates\/)/.test(name) || inline.has(name) ) continue; // Runtime, inline and Foundry core partials
+    if ( name.includes("templates/bleach/") || !partialNames.has(name) ) failures.push(`Unknown partial ${name} in ${path.relative(ROOT, file)}`);
+  }
+}
+
 // Language keys of this system
 const lang = JSON.parse(read("lang/en.json"));
 const keyFiles = [...walk(path.join(ROOT, "module")), ...walk(path.join(ROOT, "templates"))];

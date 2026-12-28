@@ -2,7 +2,7 @@
   "id": "blades-and-souls",
   "title": "Blades and Souls",
   "description": "A Bleach-inspired system on a D&D 5e basis: Zanpakuto, Releases, Reiatsu Tiers and Sealed Blades. Fan project.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -486,9 +486,9 @@
       ]
     }
   ],
-  "url": "https://github.com/Kirai124/1",
-  "manifest": "https://raw.githubusercontent.com/Kirai124/1/main/system.json",
-  "download": "https://github.com/Kirai124/1/archive/refs/heads/main.zip",
+  "url": "https://github.com/Kirai124/Blades-and-Souls",
+  "manifest": "https://raw.githubusercontent.com/Kirai124/Blades-and-Souls/main/system.json",
+  "download": "https://github.com/Kirai124/Blades-and-Souls/archive/refs/heads/main.zip",
   "license": "LICENSE.txt",
   "background": "systems/blades-and-souls/assets/banner.webp",
   "grid": {

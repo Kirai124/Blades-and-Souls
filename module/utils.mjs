@@ -995,9 +995,9 @@ export async function preloadHandlebarsTemplates() {
     "systems/blades-and-souls/templates/actors/tabs/npc-biography.hbs",
 
     // Blades and Souls Partials
-    "systems/blades-and-souls/templates/bleach/effect.hbs",
-    "systems/blades-and-souls/templates/bleach/favorites.hbs",
-    "systems/blades-and-souls/templates/bleach/field.hbs",
+    "systems/blades-and-souls/templates/bleach/bns-effect.hbs",
+    "systems/blades-and-souls/templates/bleach/bns-favorites.hbs",
+    "systems/blades-and-souls/templates/bleach/bns-field.hbs",
 
     // Chat Message Partials
     "systems/blades-and-souls/templates/chat/parts/card-activities.hbs",
