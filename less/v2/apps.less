@@ -1030,22 +1030,23 @@
     }
 
     img {
-      opacity: .9;
+      opacity: .5;
       position: absolute;
-      bottom: calc(50% + 30px);
+      top: 50%;
       left: 50%;
-      width: 170px;
-      height: 170px;
+      width: 300px;
+      height: 300px;
       max-width: none;
       object-fit: contain;
-      translate: -50% 0;
+      translate: -50% -50%;
       border: none;
     }
 
     figcaption {
       color: var(--color-text-light-0);
       font-size: var(--font-size-46);
-      text-shadow: 2px 2px 2px var(--color-shadow-dark);
+      text-shadow: -2px 0 #19d3d0, 2px 0 #e01b2c, 0 0 6px #000, 0 0 14px #000, 0 0 28px #000;
+      z-index: 1;
       font-family: var(--dnd5e-font-modesto);
       font-weight: bold;
       letter-spacing: 2px;

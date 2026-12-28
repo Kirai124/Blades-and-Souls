@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "@prof",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>From level 2, a copy of you stays behind whenever you use High-Speed Step. The next attack against you before your next turn hits the copy instead of you.</p>\n<p>You can create a number of Afterimages equal to your Proficiency Bonus per short rest. You decide each time whether you leave one.</p>",
    "chat": ""

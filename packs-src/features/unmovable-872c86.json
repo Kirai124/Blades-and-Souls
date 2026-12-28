@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per long rest, for 1 minute, you ignore the first 5 damage per Tier of every attack and Technique.</p>",
    "chat": ""

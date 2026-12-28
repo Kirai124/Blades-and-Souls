@@ -1,4 +1,3 @@
-import CompendiumBrowser from "../compendium-browser.mjs";
 import AdvancementFlow from "./advancement-flow-v2.mjs";
 
 /**
@@ -173,14 +172,8 @@ export default class AbilityScoreImprovementFlow extends AdvancementFlow {
    * @param {HTMLElement} target  Button that was clicked.
    */
   static async #browseCompendium(event, target) {
-    const filters = {
-      locked: {
-        additional: { category: { feat: 1 } },
-        arbitrary: [{ k: "system.prerequisites.level", o: "lte", v: this.advancement.actor.system.details.level }],
-        types: new Set(["feat"])
-      }
-    };
-    const result = await CompendiumBrowser.selectOne({ filters, tab: "feats" }, this.manager?._detachOptions());
+    // Blades and Souls: only Feats this character can take, with their text.
+    const result = (await dnd5e.bleach.features.pickFeat(this.advancement.actor))?.uuid;
     if ( !result ) return;
 
     // TODO: Remove this unnecessary check when https://github.com/foundryvtt/dnd5e/issues/5139 is implemented
@@ -251,7 +244,8 @@ export default class AbilityScoreImprovementFlow extends AdvancementFlow {
     const assignments = Object.keys(CONFIG.DND5E.abilities).reduce((obj, key) => {
       const value = formData.object[`abilities.${key}`];
       if ( (value === undefined) || this.advancement.configuration.locked.has(key) ) return obj;
-      const abilityMax = Math.max(abilities[key]?.max ?? 20, this.advancement.configuration.max ?? -Infinity);
+      // Blades and Souls: the maximum grows with the Reiatsu Tier and is calculated, not stored.
+      const abilityMax = Math.max(this.advancement.actor.system.abilities[key]?.max ?? 20, this.advancement.configuration.max ?? -Infinity);
       const current = abilities[key]?.value ?? 0;
       const initial = current - (this.advancement.value.assignments?.[key] ?? 0);
       if ( initial > abilityMax ) return obj;

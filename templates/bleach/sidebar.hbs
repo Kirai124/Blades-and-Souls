@@ -7,8 +7,8 @@
       {{else}}<img src="{{src}}" alt="{{@root.actor.name}}" {{#if @root.editable}}data-action="{{action}}"{{else}}data-action="showArtwork"{{/if}} {{#if (and @root.editable path)}}data-edit="{{path}}" data-type="{{type}}"{{/if}}>{{/if}}
       {{/with}}
       <div class="bns-ac">
-        {{#if editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="armorClass" aria-label="{{localize 'DND5E.ARMORCLASS.Action.Configure'}}"><small>AC</small><b><i class="fas fa-cog" inert></i></b></button>
-        {{else}}<div data-attribution="attributes.ac" data-attribution-caption="DND5E.ArmorClass" data-tooltip-direction="DOWN"><small>AC</small><b>{{system.attributes.ac.value}}</b></div>{{/if}}
+        {{#if editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="armorClass" aria-label="{{localize 'DND5E.ARMORCLASS.Action.Configure'}}"><small>Armor Class</small><b><i class="fas fa-cog" inert></i></b></button>
+        {{else}}<div data-attribution="attributes.ac" data-attribution-caption="DND5E.ArmorClass" data-tooltip-direction="DOWN"><small>Armor Class</small><b>{{system.attributes.ac.value}}</b></div>{{/if}}
       </div>
     </div>
     <div class="bns-trio">

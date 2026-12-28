@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>From level 15, once per long rest, when you drop to 0 Hit Points, you stand back up with a quarter of your maximum Hit Points and full Momentum.</p>",
    "chat": ""

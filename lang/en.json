@@ -7341,5 +7341,6 @@
   "BNS.SettingVoice": "Play voice lines",
   "BNS.SettingVoiceHint": "Plays the voice line of a Release when somebody uses it. The volume follows the Interface slider.",
   "BNS.HitDieMax": "Full",
-  "BNS.HitDieHint": "Nobody rolls for Hit Points: every level gives the maximum of the Hit Die."
+  "BNS.HitDieHint": "Nobody rolls for Hit Points: every level gives the maximum of the Hit Die.",
+  "BNS.SetTier": "Set the Reiatsu Tier (GM)"
 }

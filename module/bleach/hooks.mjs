@@ -1,9 +1,12 @@
 import * as R from "./rules.mjs";
-import { activeEffects, findForge, forgeOf, hasFeature, ID, RACES, raceOf } from "./state.mjs";
-import { endRelease, gain, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
+import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, RACES, raceOf } from "./state.mjs";
+import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
 import { syncWeapons } from "./forge-sync.mjs";
 import { postCard } from "./chat.mjs";
 import { SoulForge } from "./soul-forge.mjs";
+import { limitOf, queueChoice } from "./features.mjs";
+import { renderFollowUps } from "./followups.mjs";
+import { createWeapon } from "./create.mjs";
 import { isOwnPicture, pictureStage, playVoice, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
@@ -89,6 +92,8 @@ function onCalculate(target, damages, options) {
       if ( reduce > hierro ) notes.push(`−${reduce - hierro}`);
     }
   }
+  // Antibody: half damage from one Hollow Technique
+  if ( meta.technique && hasFeature(target, "antibody") && (raceOf(attacker) === "hollow") && combatFree(target, "antibody") ) { scale(0.5); notes.push("Antibody"); options.bnsAntibody = true; }
   // Guard
   if ( target.getFlag(ID, "guard") && (weapon || meta.technique) ) { scale(pierce ? 0.75 : 0.5); notes.push("Guard"); }
 
@@ -114,6 +119,17 @@ async function onApplied(target, amount, options) {
     const old = (target.getFlag(ID, "hitBy") ?? []).filter(h => (h.combat === c.id) && (h.uuid !== attacker.uuid));
     await target.setFlag(ID, "hitBy", [...old, { uuid: attacker.uuid, combat: c.id, side, time: time(c) }]);
   }
+  // Resistance against Hollow Techniques, once per combat
+  if ( options.bnsAntibody && c?.started ) await markCombat(target, "antibody");
+  // Feats that catch a fall
+  if ( target.system.attributes.hp.value <= 0 ) {
+    const saves = target.items.filter(i => ["one-more-round", "brawler-refuse-to-fall", "last-spark"].includes(i.system.identifier));
+    const ready = saves.filter(i => { const l = limitOf(i); return !l || (l.spent < l.max); });
+    if ( ready.length ) await postCard(target, {
+      title: "Not yet", chips: ready.map(i => i.name), flags: { targets: [target.uuid] },
+      buttons: ready.map(i => ({ bns: "feature", icon: "fa-solid fa-heart-pulse", label: i.name, uuid: i.uuid }))
+    });
+  }
   // Hunger of a Hollow
   const hp = target.system.attributes.hp;
   if ( (raceOf(target) === "hollow") && c?.started && (hp.value > 0) && (hp.value < hp.max / 4) && (target.getFlag(ID, "hungerCombat") !== c.id)
@@ -136,11 +152,10 @@ const isWeaponAttack = subject => (subject?.type === "attack") && (subject.item?
 function onPreAttack(config) {
   const actor = config.subject?.actor;
   if ( !actor?.bleach || !isWeaponAttack(config.subject) ) return;
-  const forge = forgeOf(config.subject.item);
   const roll = config.rolls?.[0];
   if ( !roll ) return;
-  const bonus = forge?.kind === "spirit" ? actor.bleach.attack : 0;
-  if ( bonus ) { roll.parts ??= []; roll.parts.push("@soulAttack"); roll.data = { ...(roll.data ?? {}), soulAttack: bonus }; }
+  // All In: accuracy for power. The numbers of the weapon itself are part of its attack (soulAttackBonus).
+  if ( actor.getFlag(ID, "allIn") ) { roll.parts ??= []; roll.parts.push("@allIn"); roll.data = { ...(roll.data ?? {}), allIn: -(actor.system.attributes.prof ?? 0) }; }
 }
 
 function onPreDamage(config, dialog, message) {
@@ -211,7 +226,7 @@ export async function startTurn(actor, combat) {
       await actor.update({ [`${p}rounds`]: rounds });
       if ( upkeep ) lines.push(`${game.i18n.localize("BNS.Upkeep")}: ${upkeep} Stamina`);
       const forge = forgeOf(findForge(actor, "spirit"));
-      const hungry = R.STAGES.slice(1, r.stage + 1).some(s => forge?.flaws?.[s]?.includes("hungry"));
+      const hungry = R.STAGES.slice(1, r.stage + 1).some(s => flawsOf(actor, forge, s).includes("hungry"));
       if ( hungry ) { const n = 2 * a.tier.current; await actor.update({ "system.attributes.hp.value": Math.max(0, a.hp.value - n) }); lines.push(`Hungry: −${n} HP`); }
     }
   }
@@ -297,6 +312,7 @@ export function registerHooks() {
   Hooks.on("dnd5e.rollDamage", onRolledDamage);
 
   Hooks.on("renderChatMessageHTML", (message, html) => {
+    renderFollowUps(message, html);
     html.querySelectorAll(".bns-pic").forEach(el => el.addEventListener("click", () => showPicture(el.getAttribute("src"), el.alt)));
     // A weapon with its own picture shows it large when it is sent to the chat
     const item = message.type === "item" ? message.getAssociatedItem?.() : null;
@@ -318,6 +334,7 @@ export function registerHooks() {
   Hooks.on("createChatMessage", message => {
     const fx = message.getFlag(ID, "releaseFx");
     if ( fx ) releaseFx(fx);
+    if ( message.getFlag(ID, "technique") && isLeader() ) collectLight(message);
   });
 
   // Drained follows the Reiryoku, weapons follow the state of their owner
@@ -334,14 +351,35 @@ export function registerHooks() {
   });
   // A picture chosen on the item sheet belongs to the current form
   Hooks.on("preUpdateItem", (item, changes, options) => {
+    // An own text for a self-made blade is kept
+    if ( !options.bnsSync && forgeOf(item)?.auto && foundry.utils.hasProperty(changes, "system.description.value")
+      && (changes.system.description.value !== item.system.description.value) ) foundry.utils.setProperty(changes, `flags.${ID}.forge.auto`, false);
     if ( options.bnsSync || !changes.img || !forgeOf(item)?.images || foundry.utils.hasProperty(changes, `flags.${ID}.forge.images`) ) return;
     foundry.utils.setProperty(changes, `flags.${ID}.forge.images.${pictureStage(item)}`, changes.img);
   });
   Hooks.on("createItem", async (item, options, userId) => {
     if ( (userId !== game.user.id) || !item.actor ) return;
     if ( forgeOf(item) && (item.type === "weapon") ) await syncWeapons(item.actor);
+    queueChoice(item);
     if ( (item.type === "race") && item.actor.system.attributes?.reiryoku ) await refill(item.actor);
     if ( (item.type === "class") && item.actor.system.attributes?.reiryoku ) await refill(item.actor);
+  });
+  // Techniques learned ahead of time come back with a long rest
+  Hooks.on("dnd5e.restCompleted", async (actor, result) => {
+    if ( !(result?.longRest ?? (result?.type === "long")) || !actor.isOwner ) return;
+    for ( const i of actor.items ) if ( i.getFlag(ID, "earlyUsed") ) await i.unsetFlag(ID, "earlyUsed");
+  });
+  // Own blades: a button above the list of items
+  Hooks.on("renderItemDirectory", (app, element) => {
+    const html = element instanceof HTMLElement ? element : element?.[0];
+    const actions = html?.querySelector(".header-actions");
+    if ( !actions || actions.querySelector(".bns-new-blade") || !Item.implementation.canUserCreate(game.user) ) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "bns-new-blade";
+    button.innerHTML = '<i class="fa-solid fa-khanda" inert></i> <span>New blade</span>';
+    button.addEventListener("click", () => createWeapon());
+    actions.append(button);
   });
   Hooks.on("combatStart", async combat => {
     if ( !isLeader() ) return;
@@ -352,11 +390,26 @@ export function registerHooks() {
     for ( const c of combat.combatants ) {
       const actor = c.actor;
       if ( !actor?.system.attributes?.release ) continue;
-      const flags = Object.fromEntries(["turn", "guard", "evade", "arterie", "hitBy", "resolveTurns", "steadyBreath"].filter(f => actor.getFlag(ID, f) !== undefined).map(f => [`flags.${ID}.${f}`, _del]));
+      const flags = Object.fromEntries(["turn", "combatUsed", "allIn", "guard", "evade", "arterie", "hitBy", "resolveTurns", "steadyBreath"].filter(f => actor.getFlag(ID, f) !== undefined).map(f => [`flags.${ID}.${f}`, _del]));
       const pool = actor.system.attributes.soul.poolData;
       await actor.update({ "system.attributes.release.heat": 0, "system.attributes.release.firstTime": false, ...(pool && !pool.refills ? { "system.attributes.soul.pool": 0 } : {}), ...flags });
     }
   });
+}
+
+/** Collector of Light: a Technique cast nearby gives Reiryoku back, once per round. */
+async function collectLight(message) {
+  const caster = canvas?.tokens?.get(message.speaker?.token);
+  const rank = message.getFlag(ID, "rank") ?? 0;
+  if ( !caster || !rank ) return;
+  const round = game.combat?.started ? `${game.combat.id}.${game.combat.round}` : "";
+  for ( const t of canvas.tokens.placeables ) {
+    if ( !t.actor || (t === caster) || !hasFeature(t.actor, "collector-of-light") || (round && (t.actor.getFlag(ID, "lightRound") === round)) ) continue;
+    if ( canvas.grid.measurePath([caster.center, t.center]).distance > 60 ) continue;
+    if ( round ) await t.actor.setFlag(ID, "lightRound", round);
+    const got = await gain(t.actor, "reiryoku", rank);
+    if ( got ) await postCard(t.actor, { title: "Collector of Light", chips: [`+${got} Reiryoku`] });
+  }
 }
 
 /** Fresh characters start with full resources. */

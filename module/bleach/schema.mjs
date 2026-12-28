@@ -1,6 +1,6 @@
 import AdvantageModeField from "../data/fields/advantage-mode-field.mjs";
 import * as R from "./rules.mjs";
-import { activeStage, classPool, collectBonuses, ID } from "./state.mjs";
+import { activeStage, applyFeatureScores, classPool, collectBonuses, hasFeature, ID } from "./state.mjs";
 
 const { BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
 const int = (label, o={}) => new NumberField({ required: true, nullable: false, integer: true, min: 0, initial: 0, label, ...o });
@@ -71,7 +71,7 @@ export function prepareTier(system) {
   const actor = system.parent;
   const { tier, release, soul } = system.attributes;
   const level = effectiveLevel(system);
-  tier.base = tier.value ?? R.baseTier(level);
+  tier.base = tier.value ?? (hasFeature(actor, "beyond-the-scale") ? 8 : R.baseTier(level));
   const blade = Array.from(actor.items ?? []).find(i => i.flags?.[ID]?.forge?.kind === "sealed" && (release.blade > 0))?.flags[ID].forge;
   const raised = (release.stage >= 2) || ((release.overlay > 0) && (tier.base >= 4))
     || (blade && (blade.bladeTier >= 4) && (blade.loyalty >= 4));
@@ -82,8 +82,13 @@ export function prepareTier(system) {
   system.attributes.spellcasting ||= soul.spirit;
   const max = R.abilityMaximum(tier.base);
   for ( const a of Object.values(system.abilities) ) if ( !Number.isFinite(a.max) ) a.max = max;
+  applyFeatureScores(system);
   if ( system.skills?.rea && (system._source.skills?.rea?.ability ?? "wis") === "wis" ) system.skills.rea.ability = soul.spirit;
   actor.bleach = collectBonuses(actor);
+  if ( actor.bleach.initiativeAdvantage ) AdvantageModeField.setMode(system, "attributes.init.roll.mode", 1);
+  if ( actor.bleach.concentrationAdvantage && system.attributes.concentration ) AdvantageModeField.setMode(system, "attributes.concentration.roll.mode", 1);
+  if ( hasFeature(actor, "blind-fighter") && system.attributes.senses?.ranges ) system.attributes.senses.ranges.blindsight = Math.max(system.attributes.senses.ranges.blindsight ?? 0, 30);
+  if ( hasFeature(actor, "mutation-many-eyes") && system.attributes.senses?.ranges ) system.attributes.senses.ranges.darkvision = Math.max(system.attributes.senses.ranges.darkvision ?? 0, 60);
   if ( actor.bleach.dexSaveAdvantage ) AdvantageModeField.setMode(system, "abilities.dex.save.roll.mode", 1);
 }
 
@@ -137,7 +142,7 @@ export function prepareSoul(system) {
   a.soul.dc = 8 + prof + spirit + b.dc + (focus ? 1 : 0);
   a.soul.attack = prof + spirit;
   a.soul.mod = spirit;
-  a.soul.breathMax = prof + ((a.soul.race || raceItem(actor)) === "quincy" ? 2 : 0);
+  a.soul.breathMax = prof + ((a.soul.race || raceItem(actor)) === "quincy" ? 2 : 0) + b.breath;
   if ( a.spell ) { a.spell.dc = a.soul.dc; a.spell.attack = a.soul.attack; }
 
   // Signature
@@ -170,7 +175,9 @@ export function prepareSoul(system) {
     if ( (tier >= 2) && !actor.statuses?.has("drained") ) {
       speeds.fly = Math.max(speeds.fly ?? 0, b.flyDouble ? walk * 2 : walk);
       a.movement.hover = true;
+      if ( b.flyBonus ) speeds.fly += b.flyBonus;
     }
+    else if ( b.flyBonus ) speeds.fly = Math.max(speeds.fly ?? 0, walk);
   }
 
   // Resistances

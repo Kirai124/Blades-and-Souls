@@ -1,6 +1,6 @@
 {
   "name": "blades-and-souls",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Blades and Souls - Foundry VTT system",
   "scripts": {
     "build:css": "lessc less/blades-and-souls.less blades-and-souls.css",

@@ -1,7 +1,16 @@
 import * as R from "./rules.mjs";
-import { activeEffects, DATA, forgeOf, ID } from "./state.mjs";
+import { activeEffects, choiceFor, DATA, forgeOf, hasFeature, ID } from "./state.mjs";
 import { currentForm } from "./schema.mjs";
 import { currentPicture } from "./media.mjs";
+
+/** Everything of Blades and Souls that is added to attack rolls with this weapon. */
+export function soulAttackBonus(item, actor=item.actor) {
+  const forge = forgeOf(item);
+  let bonus = forge?.kind === "spirit" ? (actor?.bleach?.attack ?? 0) : 0;
+  const form = forge ? currentForm(item, actor) : "";
+  if ( form && (choiceFor(actor, "weapon-devotion")?.form === form) ) bonus += 1;
+  return bonus;
+}
 
 /** The weapon values that belong to a form, with all die steps and extra dice of the current state. */
 export function weaponValues(item, actor=item.actor) {
@@ -23,10 +32,12 @@ export function weaponValues(item, actor=item.actor) {
   if ( form.versatile ) props.add("ver");
   const reach = form.ranged ? null : form.range + (own ? (b?.reach ?? 0) : (long ? 10 : 0));
   if ( reach > 5 ) props.add("rch");
-  const range = form.ranged ? form.range * (long ? 2 : 1) : null;
+  const range = form.ranged ? Math.floor(form.range * (long ? 2 : 1) * (b?.rangeHalf ? 1.5 : 1)) : null;
   const versatile = form.versatile ? { ...R.stepDice(1, 10, steps) } : null;
   const ability = form.ranged && actor
-    ? ((actor.system.abilities[actor.system.attributes.soul.spirit]?.mod ?? 0) > actor.system.abilities.dex.mod ? actor.system.attributes.soul.spirit : "dex") : "";
+    ? ((actor.system.abilities[actor.system.attributes.soul.spirit]?.mod ?? 0) > actor.system.abilities.dex.mod ? actor.system.attributes.soul.spirit : "dex")
+    : actor && ["spirit-caster-school-of-the-drawn-blade-battle-scholar", "medic-calling-of-the-battle-surgeon-scalpel"].some(f => hasFeature(actor, f))
+      && ((actor.system.abilities[actor.system.attributes.soul.spirit]?.mod ?? 0) > Math.max(actor.system.abilities.str.mod, actor.system.abilities.dex.mod)) ? actor.system.attributes.soul.spirit : "";
   return { form, number, faces, versatile, properties: Array.from(props), reach, range, ability };
 }
 

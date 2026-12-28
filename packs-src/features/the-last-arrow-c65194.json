@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>At level 20, once per long rest, you spend your Action and all your remaining Reiryoku. One shot hits a marked target anywhere in the same world. It deals 1d10 damage for every 5 Reiryoku you spent, up to 40d10, and cannot be stopped by a Reaction.</p>",
    "chat": ""

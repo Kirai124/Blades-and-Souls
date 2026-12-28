@@ -1,5 +1,5 @@
 import * as R from "./rules.mjs";
-import { countFeature, findForge, forgeOf, ID } from "./state.mjs";
+import { findForge, forgeOf, ID } from "./state.mjs";
 import { ask, d20, esc, natural, postCard, sign, warn } from "./chat.mjs";
 import { setHunger } from "./workflows.mjs";
 
@@ -28,7 +28,7 @@ export function trainingOf(actor) {
 }
 const tierOf = actor => Math.max(1, actor.system.attributes.tier?.base ?? 1);
 const update = (actor, changes) => actor.update(Object.fromEntries(Object.entries(changes).map(([k, v]) => [`${PATH}.${k}`, v])));
-const line = (t, text) => [{ day: t.spent, text }, ...(Array.isArray(t.log) ? t.log : [])].slice(0, 40);
+const line = (t, text) => [{ day: t.spent, text }, ...(Array.isArray(t.log) ? t.log : [])].slice(0, 300);
 
 /** The Training tab. */
 export function trainingContext(sheet, context) {
@@ -46,7 +46,7 @@ export function trainingContext(sheet, context) {
       const value = Math.max(0, Number(g.value) || 0);
       return { id, path: `${PATH}.goals.${id}`, name: g.name ?? "", note: g.note ?? "", value, max, pct: Math.min(100, Math.round((value / max) * 100)), done: value >= max, by: { days: g.by !== "marks", marks: g.by === "marks" } };
     }),
-    log: (Array.isArray(t.log) ? t.log : []).slice(0, 12),
+    log: (Array.isArray(t.log) ? t.log : []).slice(0, 300),
     // Notes from before this tab existed
     notes: { name: `flags.${ID}.world.training`, value: notes.training ?? "" }, old: [notes.trainingMarks && `Training Marks: ${notes.trainingMarks}`, notes.boons && `Boons: ${notes.boons}`].filter(Boolean).join(" · ")
   };
@@ -244,10 +244,18 @@ export async function spendBoon(actor) {
   if ( !doc ) return;
   const cost = doc.getFlag(ID, "cost");
   const name = doc.name.replace(/^Boon: /, "");
-  await actor.createEmbeddedDocuments("Item", [game.items.fromCompendium(doc)]);
+  // The log first: some Boons ask a question as soon as they are on the sheet
   await update(actor, { boons: t.boons - cost, [`once.${doc.system.identifier}-${tier}`]: true, log: line(t, `Boon: ${name}`) });
-  return postCard(actor, { title: `Training Boon: ${name}`, item: doc, body: doc.system.description.value });
+  await postCard(actor, { title: `Training Boon: ${name}`, item: doc, body: doc.system.description.value });
+  await actor.createEmbeddedDocuments("Item", [game.items.fromCompendium(doc)]);
 }
 
-/** Techniques learned through Boons do not count against the normal number. */
-export const boonTechniques = actor => countFeature(actor, "boon-technique") + countFeature(actor, "boon-ahead-of-time");
+/** A Boon has been used up: the log remembers what became of it. */
+export async function finishBoon(actor, name, what) {
+  const t = trainingOf(actor);
+  const log = Array.isArray(t.log) ? t.log : [];
+  const entry = log.find(l => l.text === `Boon: ${name}`);
+  if ( entry ) entry.text = `Boon: ${name} → ${what}`;
+  else log.unshift({ day: t.spent, text: `Boon: ${name} → ${what}` });
+  return update(actor, { log });
+}

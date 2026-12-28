@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>If two Ambushes hit the same marked target, the second one scores a critical hit. This can happen once per short rest.</p>",
    "chat": ""

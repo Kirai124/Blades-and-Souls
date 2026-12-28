@@ -81,10 +81,7 @@ export default class AbilityScoreImprovementAdvancement extends Advancement {
    * @type {boolean}
    */
   get isEpicBoon() {
-    return (this.level >= AbilityScoreImprovementAdvancement.EPIC_BOON_LEVEL)
-      && (this.item.type === "class")
-      && (this.item.system.source?.rules ? (this.item.system.source.rules === "2024")
-        : (dnd5e.settings.rulesVersion === "modern"));
+    return false; // Blades and Souls has Transcendent Feats from the GM instead.
   }
 
   /* -------------------------------------------- */

@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per long rest, for 1 minute, allies in your circle cannot drop below 1 Hit Point. The effect ends for everyone if you leave the fight or fall.</p>",
    "chat": ""

@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per long rest, one dose has the effect of <strong>two</strong> different mixtures at the same time and lasts twice as long.</p>",
    "chat": ""

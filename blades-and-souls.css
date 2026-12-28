@@ -3290,21 +3290,22 @@ prose-mirror button.toggle:disabled {
   animation: pulsate 3s infinite ease-in-out;
 }
 .dnd5e2#pause img {
-  opacity: 0.9;
+  opacity: 0.5;
   position: absolute;
-  bottom: calc(50% + 30px);
+  top: 50%;
   left: 50%;
-  width: 170px;
-  height: 170px;
+  width: 300px;
+  height: 300px;
   max-width: none;
   object-fit: contain;
-  translate: -50% 0;
+  translate: -50% -50%;
   border: none;
 }
 .dnd5e2#pause figcaption {
   color: var(--color-text-light-0);
   font-size: var(--font-size-46);
-  text-shadow: 2px 2px 2px var(--color-shadow-dark);
+  text-shadow: -2px 0 #19d3d0, 2px 0 #e01b2c, 0 0 6px #000, 0 0 14px #000, 0 0 28px #000;
+  z-index: 1;
   font-family: var(--dnd5e-font-modesto);
   font-weight: bold;
   letter-spacing: 2px;
@@ -15897,6 +15898,9 @@ document-embed.spells ul li {
 .dnd5e2.sheet.item.bns-sheet {
   --dnd5e-item-header-image: none;
 }
+.header-actions .bns-new-blade {
+  flex: 1;
+}
 .bns-open-forge {
   appearance: none;
   width: auto;
@@ -15938,11 +15942,16 @@ document-embed.spells ul li {
 .bns-open-forge.go:hover {
   filter: brightness(1.15);
 }
+.bns-open-forge.quiet {
+  background: none;
+  border-color: var(--bns-line-2);
+  color: var(--bns-dim);
+}
 .dnd5e2.sheet.actor.bns-sheet:not(.minimized)::before {
   content: "";
   position: absolute;
   inset: 0 0 auto 0;
-  height: 416px;
+  height: 452px;
   pointer-events: none;
   z-index: 0;
   border-radius: 4px 4px 0 0;
@@ -15950,7 +15959,7 @@ document-embed.spells ul li {
   mask-image: linear-gradient(#000 36%, rgba(0, 0, 0, 0.45) 64%, transparent 90%);
 }
 .dnd5e2.sheet.actor.character.bns-sheet {
-  --dnd5e-sheet-sidebar-width: 240px;
+  --dnd5e-sheet-sidebar-width: 256px;
   --dnd5e-character-background-content: none;
   /* Header */
   /* Abilities */
@@ -15961,8 +15970,8 @@ document-embed.spells ul li {
   /* Tabs */
 }
 .dnd5e2.sheet.actor.character.bns-sheet:not(.minimized, .minimizing, .maximizing) {
-  min-width: 940px;
-  min-height: 620px;
+  min-width: 980px;
+  min-height: 640px;
 }
 .dnd5e2.sheet.actor.character.bns-sheet:not(.minimized) .window-content::before {
   content: none;
@@ -15992,17 +16001,42 @@ document-embed.spells ul li {
   flex: none;
   display: flex;
   align-items: flex-end;
-  gap: 14px;
-  min-height: 148px;
+  gap: 20px;
+  min-height: 172px;
   height: auto;
-  padding: 0 24px 12px 24px;
+  padding: 0 28px 20px 28px;
   background: none;
   border: 0;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-who {
   flex: 1;
   min-width: 0;
-  padding-bottom: 6px;
+  padding-bottom: 2px;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-facts li {
+  margin: 0;
+  padding: 5px 13px 6px;
+  background: rgba(12, 11, 14, 0.84);
+  border-left: 3px solid var(--bns-line-2);
+  font: 700 14px/1.2 "Roboto", sans-serif;
+  color: #fff;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-facts li.main {
+  border-left-color: var(--ac);
+  font-size: 16px;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-facts small {
+  display: block;
+  font: 400 11px/1.2 "Roboto", sans-serif;
+  color: #b9b0a8;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .sheet-header.bns-head .bns-name {
   width: 100%;
@@ -16117,8 +16151,8 @@ document-embed.spells ul li {
   text-align: right;
   background: rgba(12, 11, 14, 0.86);
   border-right: 4px solid var(--ac);
-  padding: 8px 14px 8px 40px;
-  min-width: 128px;
+  padding: 12px 18px 12px 46px;
+  min-width: 146px;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-tier small,
 .dnd5e2.sheet.actor.character.bns-sheet .bns-tier > span {
@@ -16144,9 +16178,16 @@ document-embed.spells ul li {
 .dnd5e2.sheet.actor.character.bns-sheet .bns-tier em.low {
   color: #a59d95;
 }
+.dnd5e2.sheet.actor.character.bns-sheet .bns-tier small a {
+  margin-left: 4px;
+  color: #e4b54a;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .bns-tier small a:hover {
+  color: #ffe09a;
+}
 .dnd5e2.sheet.actor.character.bns-sheet .bns-tier .bns-hold {
   position: absolute;
-  left: 8px;
+  left: 10px;
   top: 50%;
   transform: translateY(-50%);
   display: grid;
@@ -16195,7 +16236,7 @@ document-embed.spells ul li {
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
-  margin: 0 20px;
+  margin: 0 28px 10px;
   background: rgba(16, 14, 18, 0.9);
   border: 1px solid var(--bns-line);
 }
@@ -16204,7 +16245,7 @@ document-embed.spells ul li {
   width: auto;
   height: auto;
   margin: 0;
-  padding: 7px 4px 6px;
+  padding: 12px 6px 11px;
   text-align: center;
   background: none;
   border: 0;
@@ -16226,8 +16267,11 @@ document-embed.spells ul li {
   color: var(--bns-dim);
   text-transform: uppercase;
 }
+.dnd5e2.sheet.actor.character.bns-sheet .bns-abilities .ability-score .val {
+  margin: 4px 0;
+}
 .dnd5e2.sheet.actor.character.bns-sheet .bns-abilities .ability-score .val b {
-  font: 800 27px/1.1 var(--bns-display);
+  font: 800 29px/1.1 var(--bns-display);
   color: #fff;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-abilities .ability-score .val em {
@@ -16288,8 +16332,8 @@ document-embed.spells ul li {
   inset: 0 0 18px 0;
   display: grid;
   grid-template-columns: var(--dnd5e-sheet-sidebar-width) minmax(0, 1fr);
-  gap: 18px;
-  padding: 14px 20px 20px;
+  gap: 26px;
+  padding: 18px 28px 24px;
   overflow: hidden auto;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .sheet-body .sidebar {
@@ -16368,35 +16412,48 @@ document-embed.spells ul li {
 .dnd5e2.sheet.actor.character.bns-sheet .bns-ac {
   position: absolute;
   z-index: 2;
+  left: 0;
   right: 0;
   bottom: 0;
-  min-width: 54px;
-  padding: 4px 12px 6px;
-  background: var(--ac);
+  padding: 46px 14px 8px;
+  background: linear-gradient(transparent, rgba(8, 7, 10, 0.92) 78%);
   color: #fff;
-  text-align: center;
+  text-align: right;
+  pointer-events: none;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .bns-ac > * {
+  pointer-events: auto;
+}
+.dnd5e2.sheet.actor.character.bns-sheet .bns-ac > div,
+.dnd5e2.sheet.actor.character.bns-sheet .bns-ac > button {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  width: 100%;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-ac small {
-  display: block;
-  font: 700 11px "Roboto", sans-serif;
+  margin-bottom: 6px;
+  font: 600 12px "Roboto", sans-serif;
+  color: #d3ccc3;
+  text-shadow: 0 1px 4px #000;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-ac b {
-  display: block;
-  font: 800 30px/1 var(--bns-display);
+  font: 800 58px/0.9 var(--bns-display);
+  color: var(--bns-bone);
+  text-shadow: -2px 0 #19d3d0, 2px 0 #e01b2c, 0 4px 14px #000;
 }
-.dnd5e2.sheet.actor.character.bns-sheet .bns-ac button {
-  color: #fff;
-  width: auto;
+.dnd5e2.sheet.actor.character.bns-sheet .bns-ac b i {
+  font-size: 26px;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-trio {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  margin: 8px 0 10px;
+  margin: 12px 0 16px;
   background: #17141a;
   text-align: center;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-trio > div {
-  padding: 6px 2px;
+  padding: 10px 2px;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-trio b {
   display: block;
@@ -16411,7 +16468,7 @@ document-embed.spells ul li {
   width: 100%;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-bar {
-  margin-bottom: 8px;
+  margin-bottom: 13px;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-bar label {
   display: flex;
@@ -16492,8 +16549,8 @@ document-embed.spells ul li {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 28px;
-  font: 600 12px "Roboto", sans-serif;
+  min-height: 32px;
+  font: 600 12.5px "Roboto", sans-serif;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-line > a:hover {
   color: var(--ac2);
@@ -16554,8 +16611,8 @@ document-embed.spells ul li {
   color: #fff;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-switch {
-  margin-top: 6px;
-  padding: 9px;
+  margin-top: 12px;
+  padding: 12px;
   background: #17141a;
   border-left: 3px solid var(--ac);
 }
@@ -16586,8 +16643,8 @@ document-embed.spells ul li {
   align-items: baseline;
   gap: 6px;
   width: 100%;
-  margin: 0 0 2px;
-  padding: 6px 9px;
+  margin: 0 0 4px;
+  padding: 8px 11px;
   border: 0;
   background: #29242c;
   color: #cfc7bf;
@@ -16643,8 +16700,8 @@ document-embed.spells ul li {
 .dnd5e2.sheet.actor.character.bns-sheet .bns-acts {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 5px;
-  margin: 9px 0;
+  gap: 7px;
+  margin: 14px 0;
 }
 .dnd5e2.sheet.actor.character.bns-sheet .bns-acts button {
   appearance: none;
@@ -16663,7 +16720,7 @@ document-embed.spells ul li {
   text-shadow: none;
   text-transform: none;
   white-space: nowrap;
-  padding: 7px 3px;
+  padding: 8px 3px;
   overflow: hidden;
   text-overflow: ellipsis;
 }
@@ -16797,7 +16854,7 @@ document-embed.spells ul li {
 }
 .dnd5e2.sheet.actor.character.bns-sheet nav.tabs.bns-nav {
   position: sticky;
-  top: -14px;
+  top: -18px;
   left: auto;
   right: auto;
   z-index: 5;
@@ -16808,7 +16865,7 @@ document-embed.spells ul li {
   gap: 0;
   width: auto;
   height: auto;
-  margin: -4px 0 10px;
+  margin: -6px 0 18px;
   padding: 0;
   background: linear-gradient(rgba(12, 11, 14, 0.94), rgba(12, 11, 14, 0.82));
   border: 0;
@@ -16818,7 +16875,7 @@ document-embed.spells ul li {
   width: auto;
   height: auto;
   margin: 0;
-  padding: 8px 8px 9px;
+  padding: 9px 9px 11px;
   border: 0;
   border-radius: 0;
   box-shadow: none;
@@ -16936,6 +16993,7 @@ document-embed.spells ul li {
 /* ---------------------------------- */
 .bns-sheet {
   /* Releases */
+  /* Open decisions */
   /* Training */
   /* Inner World */
 }
@@ -16943,7 +17001,7 @@ document-embed.spells ul li {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 10px;
+  margin-bottom: 16px;
 }
 .bns-sheet .bns-tools input[type=search] {
   height: auto;
@@ -17009,7 +17067,7 @@ document-embed.spells ul li {
   color: var(--bns-dim);
 }
 .bns-sheet .bns-group {
-  margin-bottom: 12px;
+  margin-bottom: 20px;
 }
 .bns-sheet .bns-group > header {
   display: grid;
@@ -17038,9 +17096,9 @@ document-embed.spells ul li {
   display: grid;
   grid-template-columns: 28px 1fr 58px 58px 82px 66px 38px 62px;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   margin: 0;
-  padding: 6px 8px 6px 4px;
+  padding: 9px 8px 9px 6px;
   border-bottom: 1px solid #242027;
   background: none;
 }
@@ -17423,8 +17481,8 @@ document-embed.spells ul li {
 }
 .bns-sheet .bns-stage {
   position: relative;
-  margin: 0 0 12px;
-  padding: 10px 12px 10px 14px;
+  margin: 0 0 18px;
+  padding: 14px 16px 14px 18px;
   background: #131116;
   border: 1px solid var(--bns-line);
   border-left: 3px solid var(--bns-line-2);
@@ -17710,6 +17768,61 @@ document-embed.spells ul li {
   color: var(--bns-dim);
   text-transform: capitalize;
 }
+.bns-sheet .bns-open {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  background: #2a2211;
+  border-left: 3px solid #e4b54a;
+}
+.bns-sheet .bns-open span {
+  margin-right: 6px;
+  font: 700 13px "Roboto", sans-serif;
+  color: #ffe09a;
+}
+.bns-sheet .bns-open button {
+  appearance: none;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  line-height: 1.2;
+  font: 600 12px "Roboto", Arial, sans-serif;
+  color: var(--bns-text);
+  background: #2a242d;
+  border: 1px solid var(--bns-line-2);
+  border-radius: 0;
+  padding: 7px 9px;
+  cursor: pointer;
+  box-shadow: none;
+  text-shadow: none;
+  text-transform: none;
+  white-space: nowrap;
+  height: 28px;
+  padding: 0 12px;
+  background: #e4b54a !important;
+  border-color: #ffe09a;
+  color: #17141a !important;
+}
+.bns-sheet .bns-open button:hover {
+  border-color: var(--ac2);
+  background: #362e39;
+}
+.bns-sheet .bns-open button:focus-visible {
+  outline: 2px solid var(--ac2);
+  outline-offset: 1px;
+}
+.bns-sheet .bns-open button.go,
+.bns-sheet .bns-open button.on {
+  background: var(--ac);
+  border-color: var(--ac2);
+  color: #fff;
+}
+.bns-sheet .bns-open button.go:hover {
+  filter: brightness(1.15);
+}
 .bns-sheet .bns-training h3 {
   margin: 16px 0 7px;
   padding-bottom: 3px;
@@ -17976,7 +18089,9 @@ document-embed.spells ul li {
 .bns-sheet .bns-training .tr-log {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 0 6px 0 0;
+  max-height: 330px;
+  overflow-y: auto;
   font-size: 12.5px;
 }
 .bns-sheet .bns-training .tr-log li {
@@ -18965,6 +19080,51 @@ document-embed.spells ul li {
 .application.bns-dialog .bns-form p {
   margin: 0 0 8px;
 }
+.application.bns-dialog .bns-find {
+  height: auto;
+  background: #17141a;
+  color: #fff;
+  border: 1px solid var(--bns-line);
+  border-radius: 0;
+  padding: 6px 8px;
+  font: 13px "Roboto", Arial, sans-serif;
+  box-shadow: none;
+  outline: none;
+  width: 100%;
+  margin-bottom: 8px;
+}
+.application.bns-dialog .bns-find:focus {
+  border-color: var(--ac2);
+}
+.application.bns-dialog .bns-find::placeholder {
+  color: #a0979a;
+}
+.application.bns-dialog .bns-list {
+  max-height: 440px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+.application.bns-dialog .bns-list h4 {
+  margin: 12px 0 3px;
+  border: 0;
+  border-bottom: 1px solid var(--ac, #d3202f);
+  font: 800 16px var(--bns-display);
+  color: #fff;
+}
+.application.bns-dialog .bns-list .option[hidden] {
+  display: none;
+}
+.application.bns-dialog .bns-list .option em {
+  font-style: normal;
+  font-size: 12px;
+  color: #f0bd4c;
+}
+.application.bns-dialog .bns-list .option small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #b9b0a8;
+}
 .application.bns-dialog .lead {
   color: var(--bns-dim);
 }
@@ -19097,7 +19257,8 @@ document-embed.spells ul li {
   margin-bottom: 8px;
 }
 .application.bns-dialog .wide select,
-.application.bns-dialog .wide textarea {
+.application.bns-dialog .wide textarea,
+.application.bns-dialog .wide input[type=text] {
   height: auto;
   background: #17141a;
   color: #fff;
@@ -19111,11 +19272,13 @@ document-embed.spells ul li {
   margin-top: 3px;
 }
 .application.bns-dialog .wide select:focus,
-.application.bns-dialog .wide textarea:focus {
+.application.bns-dialog .wide textarea:focus,
+.application.bns-dialog .wide input[type=text]:focus {
   border-color: var(--ac2);
 }
 .application.bns-dialog .wide select::placeholder,
-.application.bns-dialog .wide textarea::placeholder {
+.application.bns-dialog .wide textarea::placeholder,
+.application.bns-dialog .wide input[type=text]::placeholder {
   color: #a0979a;
 }
 .application.bns-dialog .grid2 {
@@ -19387,6 +19550,86 @@ document-embed.spells ul li {
 .bns-card .versus > i {
   font-size: 22px;
   color: var(--ac);
+}
+.bns-follow {
+  margin: 6px 0 2px;
+  padding: 7px 9px 9px;
+  background: #0c0b0e;
+  border-left: 3px solid #d3202f;
+  color: #ece7df;
+  font: 12.5px/1.3 "Roboto", sans-serif;
+}
+.bns-follow summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #fff;
+}
+.bns-follow div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 7px;
+}
+.bns-follow small {
+  flex-basis: 100%;
+  font-size: 11px;
+  color: #aaa29a;
+}
+.bns-follow button {
+  appearance: none;
+  min-height: 0;
+  font: 600 12px "Roboto", Arial, sans-serif;
+  color: var(--bns-text);
+  background: #2a242d;
+  border: 1px solid var(--bns-line-2);
+  border-radius: 0;
+  padding: 7px 9px;
+  cursor: pointer;
+  box-shadow: none;
+  text-shadow: none;
+  text-transform: none;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: auto;
+  height: auto;
+  min-height: 26px;
+  padding: 4px 9px;
+  line-height: 1.2;
+  white-space: normal;
+  text-align: left;
+}
+.bns-follow button:hover {
+  border-color: var(--ac2);
+  background: #362e39;
+}
+.bns-follow button:focus-visible {
+  outline: 2px solid var(--ac2);
+  outline-offset: 1px;
+}
+.bns-follow button.go,
+.bns-follow button.on {
+  background: var(--ac);
+  border-color: var(--ac2);
+  color: #fff;
+}
+.bns-follow button.go:hover {
+  filter: brightness(1.15);
+}
+.bns-follow button i {
+  color: #ff5a5f;
+}
+.bns-follow button b {
+  font-weight: 600;
+}
+.bns-follow button em {
+  font-style: normal;
+  font-weight: 400;
+  color: #aaa29a;
+}
+.bns-follow button.off {
+  opacity: 0.5;
 }
 .bns-pic {
   display: block;

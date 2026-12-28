@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "3",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<ul><li>You can use <strong>The Voice in the Blade</strong> three times per long rest. Before Tier 2, you can feel the opinion of your sword, but not its words.</li><li>When you gain a Bond Mark, you also regain 1 Resolve.</li></ul>",
    "chat": ""

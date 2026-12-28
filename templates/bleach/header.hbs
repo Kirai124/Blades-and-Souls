@@ -3,7 +3,7 @@
   <div class="bns-who">
     {{#if editable}}<input type="text" name="name" class="bns-name" value="{{actor._source.name}}">
     {{else}}<h1 class="bns-name">{{actor.name}}</h1>{{/if}}
-    <p>{{#each bnsLine}}{{#unless @first}}<b>/</b>{{/unless}}<span>{{this}}</span>{{/each}}</p>
+    <ul class="bns-facts">{{#each bnsLine}}<li class="{{#if main}}main{{/if}}"><small>{{label}}</small>{{text}}</li>{{/each}}</ul>
   </div>
   <div class="bns-rest">
     {{#if showRests}}{{#each CONFIG.restTypes}}<button type="button" class="{{@key}}-rest" data-action="rest" data-type="{{@key}}" data-tooltip aria-label="{{localize label}}"><i class="{{icon}}" inert></i></button>{{/each}}{{/if}}
@@ -13,7 +13,7 @@
       <i style="--pct: {{pct}}%"></i></div>{{/with}}{{/if}}
   </div>
   <div class="bns-tier" data-tooltip="{{bns.tier.name}}">
-    <small>{{localize "BNS.ReiatsuTier"}}</small>
+    <small>{{localize "BNS.ReiatsuTier"}}{{#if isGM}} <a data-action="bnsTier" data-tooltip="BNS.SetTier" aria-label="{{localize 'BNS.SetTier'}}"><i class="fa-solid fa-crown" inert></i></a>{{/if}}</small>
     <strong>{{bns.tier.base}}{{#if (or bns.raised bns.lowered)}}<i>▸</i><em class="{{#if bns.lowered}}low{{/if}}">{{bns.tier.current}}</em>{{/if}}</strong>
     <span>{{bns.tier.name}}</span>
     <div class="bns-hold">

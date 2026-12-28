@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per short rest, you speak two incantations as one. You cast two Kido with a <strong>single Action</strong>. You pay for both, and one of them must have a Rank of 3 or lower.</p>",
    "chat": ""

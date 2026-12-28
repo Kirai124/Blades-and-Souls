@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>From level 15, once per long rest, you touch a creature that died within the last minute. If its soul has not been destroyed, it returns with a quarter of its Hit Points.</p>",
    "chat": ""

@@ -2,9 +2,10 @@ import * as R from "./rules.mjs";
 import {
   aspectOf, BOND_NAMES, DATA, FORGE, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES, raceOf, sleepingSoul
 } from "./state.mjs";
-import { syncWeapons } from "./forge-sync.mjs";
+import { syncWeapons, weaponUpdate } from "./forge-sync.mjs";
 import { commandCheck, setHunger } from "./workflows.mjs";
 import { warn } from "./chat.mjs";
+import { bladeText } from "./create.mjs";
 import { currentPicture, defaultPicture, isOwnPicture, pickFile, playVoice, showPicture } from "./media.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -66,7 +67,13 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     const update = { [`flags.${ID}.forge.kind`]: this.kind };
     for ( const [k, v] of Object.entries(changes) ) update[`flags.${ID}.forge.${k}`] = v;
     await this.item.update(update);
+    // A self-made blade describes itself until somebody writes an own text
+    if ( this.forge.auto ) {
+      const value = bladeText(this.forge);
+      if ( value !== this.item.system.description.value ) await this.item.update({ "system.description.value": value }, { bnsSync: true });
+    }
     if ( this.actor ) await syncWeapons(this.actor);
+    else if ( this.item.type === "weapon" ) await this.item.update(weaponUpdate(this.item, null), { bnsSync: true });
   }
 
   _onFirstRender(context, options) {
@@ -225,7 +232,7 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     ];
     if ( race === "quincy" ) return [
       make("schriften", "Schrift", FORGE.schriften.map(s => ({ ...s, name: `${s.letter} · ${s.name}${s.own ? " *" : ""}` })), final ? 2 : 1, "Carved into your soul with the Second Release."),
-      make("arrowheads", "Arrowheads", FORGE.arrowheads, 12, `Two at Tier 1 and one more at each new Tier: ${1 + Math.max(1, this.tier)}. Each costs ${2 * Math.max(1, this.tier)} Reiryoku.`),
+      make("arrowheads", "Arrowheads", FORGE.arrowheads, 12, `Two at Tier 1 and one more at each new Tier: ${1 + Math.max(1, this.tier) + (hasFeature(this.actor, "arrow-school") ? 2 : 0)}. Each costs ${2 * Math.max(1, this.tier)} Reiryoku.`),
       make("tradition", "Tradition", FORGE.traditions, 1, "From Tier 2 on."), text("oath", "Oath: I will never ... / I will always ...", f.oath), text("secondForms", "More forms of your arsenal", f.secondForms)
     ];
     if ( race === "hollow" ) return [

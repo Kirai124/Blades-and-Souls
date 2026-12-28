@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per long rest, as a Bonus Action, your Zanpakuto spirit steps out of your Inner World and fights beside you for 1 minute. It cannot be damaged. On each of your turns, it moves up to 30 feet and makes one attack with the values of your Zanpakuto. It vanishes if you fall unconscious.</p>\n<p><em>You are ready for your <strong>final form</strong>.</em></p>",
    "chat": ""

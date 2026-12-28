@@ -70,8 +70,12 @@ export async function d20(bonus, { mode=0, flavor="", actor=null, post=true }={}
 }
 export function natural(roll) { return roll.dice[0]?.total ?? 0; }
 
-export async function ask({ title, content, buttons, width=440, icon="fa-solid fa-burst" }) {
+export async function ask({ title, content, buttons, width=440, icon="fa-solid fa-burst", onReady=null }) {
   return foundry.applications.api.DialogV2.wait({
+    ...(onReady ? { render: (event, dialog) => {
+      const el = dialog?.element ?? event?.target?.element ?? Array.from(document.querySelectorAll(".bns-dialog")).at(-1);
+      if ( el ) onReady(el);
+    } } : {}),
     rejectClose: false, classes: ["bns-dialog"], position: { width }, window: { title, icon },
     content: `<div class="bns-form">${content}</div>`,
     buttons: buttons.map((b, i) => ({

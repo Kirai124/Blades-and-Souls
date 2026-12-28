@@ -1,3 +1,4 @@
+import { soulAttackBonus } from "../../bleach/forge-sync.mjs";
 import simplifyRollFormula from "../../dice/simplify-roll-formula.mjs";
 import { convertLength, formatLength, formatNumber, simplifyBonus } from "../../utils.mjs";
 import FormulaField from "../fields/formula-field.mjs";
@@ -289,6 +290,7 @@ export default class BaseAttackActivityData extends BaseActivityData {
       mod: rollData.roll.ability ? rollData.mod : null,
       prof: weapon.prof?.term,
       bonus: this.attack.bonus,
+      soulAttack: this.actor ? soulAttackBonus(this.item) || null : null,
       weaponMagic: weapon.magicAvailable ? weapon.magicalBonus : null,
       ammoMagic: ammo?.magicAvailable ? ammo.magicalBonus : null,
       ruleBonus: bonus,

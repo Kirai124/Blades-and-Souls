@@ -13,6 +13,7 @@ import PhysicalItemTemplate from "../data/item/templates/physical-item.mjs";
 import PropertyField from "../data/shared/property-field.mjs";
 import { formatIdentifier, staticID } from "../utils.mjs";
 import { useBurst, useRestore, useTechnique } from "../bleach/workflows.mjs";
+import { isOwnFeature, useFeature } from "../bleach/features.mjs";
 import Scaling from "./scaling.mjs";
 import Proficiency from "./actor/proficiency.mjs";
 import SelectChoices from "./actor/select-choices.mjs";
@@ -745,6 +746,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
     const soulFlags = this.flags["blades-and-souls"] ?? {};
     if ( this.actor && soulFlags.restore ) return useRestore(this);
     if ( this.actor && soulFlags.burst ) return useBurst(this);
+    if ( this.actor && isOwnFeature(this) && !this.system.activities?.size ) return useFeature(this);
 
     let event = config.event;
     const activities = this.system.activities?.filter(a => a.canUse);

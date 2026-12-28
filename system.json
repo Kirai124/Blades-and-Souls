@@ -2,7 +2,7 @@
   "id": "blades-and-souls",
   "title": "Blades and Souls",
   "description": "A Bleach-inspired system on a D&D 5e basis: Zanpakuto, Releases, Reiatsu Tiers and Sealed Blades. Fan project.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"

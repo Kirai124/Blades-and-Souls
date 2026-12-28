@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>At level 20, once per long rest, you announce a single weapon attack as your Action. It hits, it is a critical hit, and nothing can reduce its damage. You deal four additional weapon dice.</p>",
    "chat": ""

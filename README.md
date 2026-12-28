@@ -3,7 +3,7 @@
 Ein Bleach-System für Foundry VTT auf Basis von D&D 5e. Fanprojekt, nicht offiziell.
 Regeln und Zahlen kommen aus dem Spielerhandbuch „Blades and Souls“.
 
-**Foundry:** Version 14 · **Stand:** 0.2.0 (Testversion)
+**Foundry:** Version 14 · **Stand:** 0.3.0 (Testversion)
 
 ## Installieren
 
@@ -33,6 +33,9 @@ https://raw.githubusercontent.com/Kirai124/Blades-and-Souls/main/system.json
 - Trefferpunkte: jede Stufe gibt immer das Maximum des Hit Die
 - Training: freie Tage, Training Checks, Marks, Boons und eigene Ziele (Reiter *Training*)
 - Eigene Bilder für Inner World und jede Form der Waffe, Voicelines (MP3) für jeden Release
+- Feats und Merkmale: passive Boni zählen von selbst, Auswahl per Fenster, Nutzungen pro Rast mit Zähler
+- Nach jedem Waffenangriff: Buttons für alles, was bei einem Treffer folgen kann
+- Eigene Sealed Blades: *Items → New blade* oder im Reiter *Releases*
 - Clash, Exert Pressure, Draw Breath, Maneuver, Rasten, Rundenbeginn
 
 Die **Action Economy** bleibt absichtlich Handarbeit.

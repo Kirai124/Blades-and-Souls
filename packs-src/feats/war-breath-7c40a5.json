@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<ul><li>You can use <strong>Draw Breath</strong> two more times per long rest.</li><li>Once per short rest, you can use it as a <strong>Bonus Action</strong>.</li></ul>",
    "chat": ""

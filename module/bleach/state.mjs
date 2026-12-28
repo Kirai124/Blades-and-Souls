@@ -56,6 +56,51 @@ export function countFeature(actor, identifier) {
   return n;
 }
 
+/** What a player has chosen for a feature (Weapon Devotion: which form, Quiet Soul: which ability ...). */
+export function choiceOf(item) { return item?.flags?.[ID]?.choice ?? {}; }
+export function choiceFor(actor, identifier) {
+  for ( const i of actor?.items ?? [] ) if ( (i.system?.identifier === identifier) && i.flags?.[ID]?.choice ) return i.flags[ID].choice;
+  return null;
+}
+
+/** Feats that raise an ability score by 1. With more than one entry the player chooses. */
+export const RAISES = {
+  "bare-hands": ["str", "dex"], "blind-fighter": ["wis"], "ceremonial-burial": ["wis", "cha"], "collector-of-light": ["dex", "wis"], "dirty-tricks": ["dex", "cha"],
+  "leash-of-reason": ["wis"], "loud-heart": ["cha"], "old-friends-everywhere": ["int", "cha"], "quiet-soul": ["dex", "wis"], "steady-mind": ["int", "wis", "cha"], tinkerer: ["int"]
+};
+
+/** Ability scores and skills that come from features. They are added on top of what is written on the sheet. */
+export function applyFeatureScores(system) {
+  const actor = system.parent;
+  const raise = (id, amount, max=0) => {
+    const a = system.abilities[id];
+    if ( !a ) return;
+    if ( max ) a.max = Math.max(a.max ?? 0, max);
+    a.value = Math.min(Math.max(a.max ?? 30, a.value), a.value + amount);
+  };
+  for ( const item of actor.items ?? [] ) {
+    if ( item.type !== "feat" ) continue;
+    const id = item.system.identifier;
+    const c = choiceOf(item);
+    if ( RAISES[id] ) raise(RAISES[id].length === 1 ? RAISES[id][0] : c.ability, 1);
+    if ( id === "beyond-the-scale" ) {
+      for ( const a of Object.values(system.abilities) ) a.max = Math.max(a.max ?? 0, 32);
+      for ( const a of c.abilities ?? [] ) raise(a, 2, 32);
+    }
+    if ( id === "brawler-beyond-flesh" ) for ( const a of ["str", "con"] ) raise(a, 2, 32);
+    if ( (id === "medic-healers-calm") && system.skills?.med ) system.skills.med.value = Math.max(system.skills.med.value, 1);
+    for ( const s of c.skills ?? [] ) if ( system.skills?.[s] ) system.skills[s].value = Math.max(system.skills[s].value, 1);
+    if ( c.expertise && system.skills?.[c.expertise] ) system.skills[c.expertise].value = 2;
+  }
+}
+
+const ARMOR = ["light", "medium", "heavy"];
+export function wears(actor) {
+  const worn = Array.from(actor.items ?? []).filter(i => (i.type === "equipment") && i.system.equipped).map(i => i.system.type?.value);
+  return { armor: worn.some(t => ARMOR.includes(t)), shield: worn.includes("shield") };
+}
+export function weaponsInHand(actor) { return Array.from(actor.items ?? []).filter(i => (i.type === "weapon") && i.system.equipped).length; }
+
 /** Race id of an actor: the race item, otherwise the forge of the weapon, otherwise the NPC setting. */
 export function raceOf(actor) {
   const own = actor?.system?._source?.attributes?.soul?.race || actor?.system?.attributes?.soul?.race;
@@ -152,7 +197,7 @@ export function emptyBonuses() {
     flyDouble: false, dc: 0, saves: 0, reduce: 0, hierro: 0, hierroTechniques: false, armorReduction: 0, regenHP: 0, regenReiryoku: 0,
     tempOnRelease: 0, staminaOnRelease: 0, healing: 0, resist: new Set(), immune: new Set(), once: [], signatureFaces: 8,
     signatureExtra: 0, pierce: false, freeStep: false, dexSaveAdvantage: false, stamina: 0, reiryoku: 0, initiative: 0, resolve: 0, hp: 0,
-    unarmed: null, clash: 0, sources: []
+    unarmed: null, clash: 0, known: 0, pressure: 0, breath: 0, rangeHalf: false, initiativeAdvantage: false, concentrationAdvantage: false, sources: []
   };
 }
 
@@ -189,6 +234,23 @@ export function collectBonuses(actor) {
   if ( hasFeature(actor, "hollow-evolution-2") ) b.hp += 2 * level;
   if ( hasFeature(actor, "first-to-move") ) b.initiative += 5;
   if ( hasFeature(actor, "duelists-eye") ) b.clash += 2;
+  const { armor, shield } = wears(actor);
+  const lvl = id => actor.classes?.[id]?.system?.levels ?? 0;
+  if ( !armor && hasFeature(actor, "untouchable") ) b.ac += 1;
+  if ( !armor && !shield && hasFeature(actor, "phantom-unburdened") ) b.ac += lvl("phantom") >= 10 ? 2 : 1;
+  if ( weaponsInHand(actor) >= 2 ) b.ac += ["two-hands-two-ideas", "blade-master-path-of-two-blades-crossed-steel"].filter(f => hasFeature(actor, f)).length;
+  if ( hasFeature(actor, "loud-heart") ) b.resolve += 1;
+  if ( hasFeature(actor, "brawler-style-of-the-mountain-rooted") ) b.hp += level;
+  if ( hasFeature(actor, "overwhelming-presence") ) b.pressure += 2;
+  if ( hasFeature(actor, "war-breath") ) b.breath += 2;
+  if ( hasFeature(actor, "long-shot") ) b.rangeHalf = true;
+  if ( hasFeature(actor, "steady-mind") ) b.concentrationAdvantage = true;
+  if ( hasFeature(actor, "phantom-before-the-thought") ) b.initiativeAdvantage = true;
+  if ( hasFeature(actor, "medic-calling-of-the-mad-chemist-no-antidote") ) b.immune.add("poison");
+  if ( hasFeature(actor, "mutation-wings") ) b.flyBonus = 20;
+  b.known += (hasFeature(actor, "quick-learner") ? 2 : 0) + countFeature(actor, "art-kido") + (hasFeature(actor, "brawler-style-of-the-thunder-fist-charged-skin") ? 1 : 0)
+    + (hasFeature(actor, "blade-master-path-of-the-spell-sword-two-teachers") ? 2 : 0) + (hasFeature(actor, "perk-academy-student-exam-knowledge") ? 1 : 0)
+    + (hasFeature(actor, "spirit-caster-wide-knowledge") ? [2, 6, 10, 14, 18].filter(n => lvl("spirit-caster") >= n).length : 0);
   if ( hasFeature(actor, "sharper-signature") ) b.signatureExtra += base >= 5 ? 2 : 1;
   // Training Boons
   const modOf = id => Math.floor(((abilities?.[id]?.value ?? 10) - 10) / 2);
@@ -207,7 +269,7 @@ export function collectBonuses(actor) {
   const lv = id => actor.classes?.[id]?.system?.levels ?? 0;
   const scale = (l, table) => Object.entries(table).reduce((v, [k, x]) => l >= Number(k) ? x : v, 0);
   if ( lv("blade-master") ) b.flat += scale(lv("blade-master"), { 1: 1, 5: 3, 9: 5, 13: 7, 17: 10 });
-  if ( lv("phantom") && !attributes.ac?.equippedArmor ) b.speed += scale(lv("phantom"), { 1: 10, 6: 20, 11: 30, 16: 40 });
+  if ( lv("phantom") && !armor && !shield ) b.speed += scale(lv("phantom"), { 1: 10, 6: 20, 11: 30, 16: 40 });
   if ( hasFeature(actor, "blade-master-path-of-the-wall-patience") ) b.ac += 1;
   const hakuda = countFeature(actor, "art-hakuda") + (hasFeature(actor, "mutation-claws") ? 1 : 0);
   const fists = lv("brawler") ? scale(lv("brawler"), { 1: 1, 5: 2, 11: 3, 17: 4 }) + (hakuda ? 1 : 0) : (hakuda ? (countFeature(actor, "art-hakuda") > 1 ? 3 : 1) : 0);
@@ -219,7 +281,7 @@ export function collectBonuses(actor) {
   const mainForge = forgeOf(findForge(actor, "spirit"));
   if ( mainForge?.aspect === "lightning" ) b.initiative += 5;
   if ( mainForge?.form === "rapier" ) b.clash += 1;
-  if ( mainForge?.despair === "fear" ) b.initiative += tier;
+  if ( [mainForge?.despair, choiceFor(actor, "second-despair")?.despair].includes("fear") ) b.initiative += tier;
 
   // Release
   const weapon = findForge(actor, "spirit");
@@ -271,4 +333,10 @@ export function classPool(actor) {
   ].filter(([id, , max]) => lv(id) && max).sort((a, c) => lv(c[0]) - lv(a[0]));
   const [id, label, max, refills] = list[0] ?? [];
   return id ? { id, label, max, refills: !!refills, value: Math.min(max, actor.system.attributes.soul?.pool ?? 0) } : null;
+}
+
+/** Flaws that still hurt. No More Weakness removes one and keeps its point. */
+export function flawsOf(actor, forge, stage) {
+  const gone = choiceFor(actor, "no-more-weakness");
+  return (forge?.flaws?.[stage] ?? []).filter(id => !((gone?.stage === stage) && (gone?.flaw === id)));
 }

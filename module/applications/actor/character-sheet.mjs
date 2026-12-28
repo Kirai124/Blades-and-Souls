@@ -37,7 +37,7 @@ export default class CharacterActorSheet extends BaseActorSheet {
     },
     classes: ["character", "bns-sheet"],
     position: {
-      width: 1020,
+      width: 1120,
       height: 960
     }
   };
@@ -544,7 +544,13 @@ export default class CharacterActorSheet extends BaseActorSheet {
     context.showExperience = game.settings.get("blades-and-souls", "levelingMode") !== "noxp";
     context.bns = soulContext(this.actor);
     const subclasses = Object.values(this.actor.classes).map(c => c.subclass?.name).filter(Boolean);
-    context.bnsLine = [context.bns.raceLabel, ...Object.values(this.actor.classes).map(c => `${c.name} ${c.system.levels}`), ...subclasses].filter(Boolean);
+    const classes = Object.values(this.actor.classes).sort((a, b) => b.system.levels - a.system.levels);
+    context.bnsLine = [
+      { label: classes.length > 1 ? "Classes" : "Class", text: classes.map(c => `${c.name} ${c.system.levels}`).join(" / ") || "None yet", main: true },
+      { label: "Path", text: subclasses.join(" / ") }, { label: "Race", text: [context.bns.raceLabel, context.bns.soul?.system.awakened ? context.bns.soul.name.replace("Sleeping Soul: ", "") : ""].filter(Boolean).join(" / ") },
+      { label: "Origin", text: this.actor.system.details.background?.name ?? "" }
+    ].filter(l => l.text);
+    context.isGM = game.user.isGM;
     context.showRests = game.user.isGM || (this.actor.isOwner && game.settings.get("blades-and-souls", "allowRests"));
 
     return context;

@@ -57,5 +57,6 @@
     {{#each evolutions}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
   </article>
   {{/with}}
+  {{#if canCreateBlade}}<p class="bns-asleep"><a data-action="bnsNewBlade"><i class="fa-solid fa-link" inert></i> GM: make a Sealed Blade for this character</a></p>{{/if}}
   {{#if asleep}}<p class="bns-asleep"><a data-action="bnsAsleep"><i class="fa-solid fa-moon" inert></i> GM: {{#if asleep.open}}hide what still sleeps{{else}}{{asleep.count}} still asleep, show{{/if}}</a></p>{{/if}}
 </section>

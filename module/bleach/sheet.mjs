@@ -1,12 +1,14 @@
 import * as R from "./rules.mjs";
 import {
-  activeEffects, aspectOf, BOND_NAMES, CONTROL_NAMES, DATA, findForge, forgeOf, ID, LOYALTY_NAMES, RACES, raceOf, sleepingSoul
+  activeEffects, aspectOf, BOND_NAMES, choiceFor, CONTROL_NAMES, DATA, findForge, flawsOf, forgeOf, hasFeature, ID, LOYALTY_NAMES, raceOf, RACES, sleepingSoul
 } from "./state.mjs";
 import { useOf } from "./effects.mjs";
 import * as W from "./workflows.mjs";
 import { openForge, SoulForge } from "./soul-forge.mjs";
-import { sign } from "./chat.mjs";
+import { ask, sign } from "./chat.mjs";
 import * as TR from "./training.mjs";
+import { chooseFor, openChoices } from "./features.mjs";
+import { createWeapon } from "./create.mjs";
 import { isOwnPicture, pickFile, showPicture } from "./media.mjs";
 
 const T = `systems/${ID}/templates/bleach/`;
@@ -66,7 +68,7 @@ export async function techniquesContext(sheet, context) {
     const dice = R.techniqueFormula(f, { rank: s.rank, castRank: s.rank, activation: s.activation, stars: s.stars, scaling: s.scaling }).replace(" + @spirit", ` + ${stats.mod}`);
     const open = sheet._bnsOpen?.has(item.id);
     (groups[s.list] ??= { id: s.list, label: list.label, order: Object.keys(CONFIG.DND5E.techniqueLists).indexOf(s.list), items: [] }).items.push({
-      id: item.id, uuid: item.uuid, name: item.name, img: item.img, rank: s.rank, activation: s.activation, time: activation[s.activation] ?? s.time, range: s.range.replace("feet", "ft"),
+      id: item.id, uuid: item.uuid, name: item.name, img: item.img, rank: s.rank, activation: s.activation, time: activation[s.activation] ?? s.time, range: W.techniqueRange(actor, item).replace(" feet", " ft"),
       dice: dice ? (s.activation === "hit" ? `+${dice}` : dice) : (s.save ? `DC ${stats.dc}` : "—"), price: s.price,
       sub: [s.attack ? `Attack ${sign(stats.attack)}` : "", s.save && dice ? `${CONFIG.DND5E.abilities[s.save]?.label} DC ${stats.dc}` : s.save ? CONFIG.DND5E.abilities[s.save]?.label : "",
         s.conditions.map(W.conditionLabel).join(", "), s.duration !== "Instant" ? s.duration : "", s.chargeable ? "chargeable" : "", s.forbidden ? "forbidden" : ""].filter(Boolean).join(" · "),
@@ -78,7 +80,7 @@ export async function techniquesContext(sheet, context) {
   }
   context.groups = Object.values(groups).sort((a, b) => a.order - b.order);
   context.bns = soulContext(actor);
-  context.known = { value: items.filter(i => i.system.identifier !== "cero").length, max: Math.max(2, 1 + (actor.system.attributes.soul.mod ?? 0)) + Math.max(0, (actor.system.details.level ?? 1) - 1) + TR.boonTechniques(actor) };
+  context.known = { value: items.filter(i => (i.system.identifier !== "cero") && !i.getFlag(ID, "boon")).length, max: Math.max(2, 1 + (actor.system.attributes.soul.mod ?? 0)) + Math.max(0, (actor.system.details.level ?? 1) - 1) + (actor.bleach?.known ?? 0) };
   context.technique = sheet._bnsTechnique ?? { filter: "all", search: "" };
   context.chips = [["all", "All"], ["action", "Action"], ["bonus", "Bonus"], ["reaction", "Reaction"], ["hit", "On hit"]].map(([id, l]) => ({ id, label: l, on: context.technique.filter === id }));
   context.maneuvers = [
@@ -105,6 +107,7 @@ export function releasesContext(sheet, context) {
   const asleep = [1, 2, 3].filter(stage => !stageKnown(actor, stage));
   const peek = game.user.isGM && !!sheet._bnsAsleep;
   const hiddenOverlay = !!s.soul && !s.awake;
+  context.canCreateBlade = game.user.isGM && !s.blade;
   context.asleep = game.user.isGM && (asleep.length || hiddenOverlay) ? { open: peek, count: asleep.length + (hiddenOverlay ? 1 : 0) } : null;
   context.noRelease = asleep.length === 3 ? game.i18n.format("BNS.FirstReleaseAt", { name: s.race ? RACES[s.race].releases.first : "Release", tier: R.STAGE_NEEDS.first.tier }) : "";
   context.stages = [1, 2, 3].filter(stage => peek || !asleep.includes(stage)).map(stage => {
@@ -115,7 +118,7 @@ export function releasesContext(sheet, context) {
     return {
       ...info, running, img: isOwnPicture(f.images?.[info.id]) ? f.images[info.id] : "", voice: !!f.voices?.[info.id], off: actor.system.attributes.tier.base < R.STAGE_NEEDS[info.id].tier, title: info.name || info.label, look: f.looks?.[info.id],
       controls: CONTROL_NAMES.map((l, n) => ({ n, label: l, on: info.control === n })), effects: unique(f.effects?.[info.id]).map(id => row(id, s.weapon, running)).filter(Boolean),
-      flaws: (f.flaws?.[info.id] ?? []).map(x => DATA.flaws.get(x)).filter(Boolean),
+      flaws: flawsOf(actor, f, info.id).map(x => DATA.flaws.get(x)).filter(Boolean),
       extras: stage === 1 ? (f.kinds ?? []).map(k => DATA.fullbringKinds.get(k)).filter(Boolean) : stage === 2 ? shapes.slice(0, 1).filter(Boolean) : shapes.slice(1, 2).filter(Boolean)
     };
   });
@@ -123,7 +126,8 @@ export function releasesContext(sheet, context) {
   context.nature = DATA.natures.get(s.forge?.nature);
   context.arrowheads = (s.forge?.arrowheads ?? []).map(x => DATA.arrowheads.get(x)).filter(Boolean);
   context.arrowCost = 2 * Math.max(1, s.tier.current);
-  context.despair = DATA.despairs.get(s.forge?.despair);
+  const despairs = [s.forge?.despair, choiceFor(actor, "second-despair")?.despair].map(d => DATA.despairs.get(d)).filter(Boolean);
+  context.despair = despairs.length ? { name: despairs.map(d => d.name).join(" and ") } : null;
   context.weaponPicture = isOwnPicture(s.weapon?.img);
   if ( s.soul && (s.awake || peek) ) context.overlayData = {
     name: s.overlay?.name, text: s.overlay?.text, awakened: s.soul.system.awakened, id: s.soul.id, itemName: s.soul.name, running: s.release.overlay > 0, left: s.release.overlay,
@@ -217,6 +221,7 @@ export const BLEACH_ACTIONS = {
     const now = foundry.utils.getProperty(actor, path);
     const min = path.endsWith(".bond") ? 1 : 0;
     let value = Math.max(min, now === n ? n - 1 : n);
+    if ( path.endsWith("soul.marks") && (value > now) && hasFeature(actor, "the-blade-remembers") ) W.gain(actor, "resolve", 1);
     if ( path.endsWith("soul.marks") && (value >= 3) && (actor.system.attributes.soul.bond < 5) ) {
       return actor.update({ [path]: 0, "system.attributes.soul.bond": actor.system.attributes.soul.bond + 1 });
     }
@@ -228,6 +233,22 @@ export const BLEACH_ACTIONS = {
     return actor.setFlag(ID, "arterie", true);
   }),
   bnsSave: own(function(event, target, actor) { return actor.rollSavingThrow({ ability: target.dataset.key, event }); }),
+  bnsNewBlade: own(function(event, target, actor) { return createWeapon({ actor }); }),
+  bnsChoose: own(function(event, target, actor) { return chooseFor(actor.items.get(target.dataset.id)); }),
+  async bnsTier(event, target) {
+    if ( !game.user.isGM ) return;
+    const t = this.actor.system.attributes.tier;
+    const own = this.actor.system._source.attributes.tier.value;
+    const auto = R.baseTier(this.actor.system.details.level ?? 0);
+    const row = (value, label, sub, on) => `<label class="option"><input type="radio" name="tier" value="${value}" ${on ? "checked" : ""}><span><b>${label}</b><small>${sub}</small></span></label>`;
+    const pick = await ask({
+      title: `Reiatsu Tier: ${this.actor.name}`, icon: "fa-solid fa-crown",
+      content: `<p class="lead">The Tier grows with the level. Here you set another one, for example Transcendent.</p><div class="bns-list">${row("auto", "By level", `Level ${this.actor.system.details.level ?? 0}: Tier ${auto}, ${R.TIER_NAMES[auto]}`, own === null)}
+        ${R.TIER_NAMES.map((n, i) => row(i, `${i} · ${n}`, i === 8 ? "Beyond every level. Only the GM can give it" : "", own === i)).reverse().join("")}</div>`,
+      buttons: [{ action: "ok", label: "Set Tier", icon: "fa-solid fa-check" }]
+    });
+    if ( pick ) return this.actor.update({ "system.attributes.tier.value": pick.tier === "auto" ? null : Number(pick.tier), ...(t.held ? { "system.attributes.tier.held": 0 } : {}) });
+  },
   bnsAsleep(event, target) { this._bnsAsleep = !this._bnsAsleep; this.render({ parts: ["releases"] }); },
   bnsUnlock: own(function(event, target) {
     const item = itemOf(this, target);
@@ -275,6 +296,31 @@ export function onRenderBleach(sheet) {
     applyTechniqueFilter(sheet);
   });
   applyTechniqueFilter(sheet);
+  renderOpenChoices(sheet);
+}
+
+/** Features that still wait for a decision are shown above the features and the training. */
+function renderOpenChoices(sheet) {
+  const el = sheet.element;
+  el.querySelectorAll(".bns-open").forEach(e => e.remove());
+  const open = sheet.actor.isOwner ? openChoices(sheet.actor) : [];
+  if ( !open.length ) return;
+  for ( const tab of ["features", "training"] ) {
+    const target = el.querySelector(`.tab[data-tab="${tab}"]`);
+    if ( !target ) continue;
+    const box = document.createElement("div");
+    box.className = "bns-open";
+    box.innerHTML = "<span>Still to choose</span>";
+    for ( const item of open ) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.action = "bnsChoose";
+      button.dataset.id = item.id;
+      button.append(item.name);
+      box.append(button);
+    }
+    target.prepend(box);
+  }
 }
 
 export { T as BLEACH_TEMPLATES };

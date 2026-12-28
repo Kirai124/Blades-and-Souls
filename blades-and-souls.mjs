@@ -36,6 +36,8 @@ import * as bleachRules from "./module/bleach/rules.mjs";
 import * as bleach from "./module/bleach/workflows.mjs";
 import { onTurnChange, registerHooks, registerSettings } from "./module/bleach/hooks.mjs";
 import { openForge, SoulForge } from "./module/bleach/soul-forge.mjs";
+import * as bleachFeatures from "./module/bleach/features.mjs";
+import { createWeapon } from "./module/bleach/create.mjs";
 
 /* -------------------------------------------- */
 /*  Define Module Structure                     */
@@ -48,7 +50,7 @@ globalThis.dnd5e = {
   dataModels,
   dice,
   documents,
-  bleach: { ...bleach, rules: bleachRules, openForge, SoulForge },
+  bleach: { ...bleach, rules: bleachRules, features: bleachFeatures, createWeapon, openForge, SoulForge },
   enrichers,
   Filter,
   inserts,

@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>As an Action, you can devour a creature of Tier 1 or higher that died within the last minute. You regain 2d6 Reiryoku for each Tier it had. You can do this once per short rest. How your friends feel about it is a different question.</p>",
    "chat": ""

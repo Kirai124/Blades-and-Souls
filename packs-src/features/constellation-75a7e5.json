@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>Once per short rest, you appear at up to four places within 60 feet and cast the same Technique of up to Rank 4 from each of them. You pay once. Each creature can only be affected once.</p>",
    "chat": ""

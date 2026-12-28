@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>You can hear your Zanpakuto spirit. Once per long rest, you can ask it for help when you make an ability check or a saving throw, and gain advantage on the roll. It may comment on your decision.</p>\n<p><em>You are ready for your <strong>Shikai</strong>.</em></p>",
    "chat": ""

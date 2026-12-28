@@ -1815,6 +1815,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       mod: init?.mod,
       prof: init.prof.hasProficiency ? init.prof.term : null,
       ruleBonus: bonus,
+      soulInit: this.bleach?.initiative || null,
       alert: flags.initiativeAlert && (dnd5e.settings.rulesVersion === "legacy") ? 5 : null
     }, rollData);
 

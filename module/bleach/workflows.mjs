@@ -1,6 +1,6 @@
 import * as R from "./rules.mjs";
 import {
-  activeEffects, aspectOf, BOND_NAMES, CONTROL_NAMES, DATA, findForge, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES,
+  activeEffects, aspectOf, BOND_NAMES, choiceFor, CONTROL_NAMES, DATA, findForge, flawsOf, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES,
   raceOf, sleepingSoul
 } from "./state.mjs";
 import { useOf } from "./effects.mjs";
@@ -76,7 +76,19 @@ export async function markTurn(actor, key) {
   if ( !state.stamp || state.used.includes(key) ) return;
   await actor.setFlag(ID, "turn", { stamp: state.stamp, used: [...state.used, key] });
 }
-async function oncePerTurn(actor, key, label) {
+/** Things that are free or possible once per combat. */
+export function combatFree(actor, key) {
+  if ( !game.combat?.started ) return false;
+  const state = actor.getFlag(ID, "combatUsed");
+  return !((state?.combat === game.combat.id) && state.used?.includes(key));
+}
+export async function markCombat(actor, key) {
+  if ( !game.combat?.started ) return;
+  const state = actor.getFlag(ID, "combatUsed");
+  const used = state?.combat === game.combat.id ? state.used ?? [] : [];
+  await actor.setFlag(ID, "combatUsed", { combat: game.combat.id, used: [...used, key] });
+}
+export async function oncePerTurn(actor, key, label) {
   if ( !turnState(actor).used.includes(key) ) return true;
   return foundry.applications.api.DialogV2.confirm({
     window: { title: label }, content: `<p>${game.i18n.format("BNS.AlreadyThisTurn", { name: esc(label) })}</p>`, rejectClose: false
@@ -100,7 +112,8 @@ export function techniqueStats(actor, item) {
   const stars = s.stars.filter(x => x === "accuracy").length;
   const prof = A(actor).prof ?? 0;
   const extra = actor.bleach?.dc ?? 0;
-  return { mod: m, attack: prof + m + stars, dc: 8 + prof + m + stars + extra };
+  const special = choiceFor(actor, "specialist")?.list === s.list ? ((A(actor).tier?.base ?? 1) >= 5 ? 2 : 1) : 0;
+  return { mod: m, attack: prof + m + stars + special, dc: 8 + prof + m + stars + extra + special };
 }
 
 export function maxRank(actor, item) {
@@ -119,13 +132,22 @@ function pictureOf(item) {
 
 const isKido = item => ["hado", "bakudo", "healing"].includes(item.system.list);
 
+/** Range of a Technique. Long Shot makes it half as long again. */
+export function techniqueRange(actor, item) {
+  const text = item.system.range;
+  if ( item.system.identifier === "cero" ) { const shape = choiceFor(actor, "color-of-the-cero")?.shape; if ( shape ) return shape; }
+  return actor.bleach?.rangeHalf ? text.replace(/\d+/, n => Number(n) > 5 ? String(Math.floor(Number(n) * 1.5)) : n) : text;
+}
+
 /** Cast a Technique: choose the Rank, pay, roll and post everything. */
 export async function useTechnique(item, config={}) {
   const actor = item.actor;
   const s = item.system;
   if ( actor.statuses.has("drained") ) return warn(game.i18n.localize("BNS.DrainedBlocks"));
   if ( isLocked(actor, item) && !game.user.isGM ) return warn(game.i18n.format("BNS.RankTooHigh", { name: item.name, rank: s.rank }));
+  if ( (item.getFlag(ID, "early") === "once") && (s.rank > R.highestRank(A(actor).tier?.base ?? 1)) && item.getFlag(ID, "earlyUsed") && !game.user.isGM ) return warn(`${item.name}: once per long rest until your Tier is high enough.`);
   const stats = techniqueStats(actor, item);
+  const range = techniqueRange(actor, item);
   const charging = actor.getFlag(ID, "charging");
   const releasing = charging?.itemId === item.id;
   const race = raceOf(actor);
@@ -140,7 +162,10 @@ export async function useTechnique(item, config={}) {
   const bonusStar = s.stars.includes("bonus");
   const chargedStar = s.stars.includes("charged");
 
+  const cheapCero = (s.identifier === "cero") && hasFeature(actor, "color-of-the-cero") && combatFree(actor, "cero");
   let use = config.quick;
+  // Out of the chat, a Technique without a real choice is cast at once
+  if ( !use && config.follow && !(scales && (top > s.rank)) && !chargedStar && !bonusStar ) use = { action: "cast", rank: s.rank, extra: actor.bleach?.techniqueDie ?? 0, discount: 0 };
   if ( !use ) {
     const ranks = Array.fromRange(top - s.rank + 1, s.rank).map(r => {
       const f = scales ? R.techniqueFormula(formula || s.reduce, { rank: s.rank, castRank: r, activation: s.activation, scaling: s.scaling, stars: s.stars }) : "";
@@ -150,7 +175,7 @@ export async function useTechnique(item, config={}) {
     use = await ask({
       title: item.name, icon: "fa-solid fa-burst",
       content: `
-        <p class="lead">${esc(CONFIG.DND5E.techniqueLists[s.list]?.label ?? s.list)} · ${esc(s.time)} · ${esc(s.range)}${s.attack ? ` · ${game.i18n.localize("BNS.Attack")} ${sign(stats.attack)}` : ""}${s.save ? ` · DC ${stats.dc}` : ""}</p>
+        <p class="lead">${esc(CONFIG.DND5E.techniqueLists[s.list]?.label ?? s.list)} · ${esc(s.time)} · ${esc(range)}${s.attack ? ` · ${game.i18n.localize("BNS.Attack")} ${sign(stats.attack)}` : ""}${s.save ? ` · DC ${stats.dc}` : ""}</p>
         ${scales && (top > s.rank) ? `<div class="ranks">${ranks}</div>` : `<input type="hidden" name="rank" value="${s.rank}">`}
         <div class="checks">
           ${kido && soulReaper ? `<label><input type="checkbox" name="spoken" ${silent ? "checked" : ""}> ${game.i18n.localize("BNS.SpokenKido")}</label>` : ""}
@@ -158,7 +183,7 @@ export async function useTechnique(item, config={}) {
           ${bonusStar ? `<label><input type="checkbox" name="bonusStar"> ${game.i18n.localize("BNS.StarBonusUse")}</label>` : ""}
           ${s.attack ? `<label>${game.i18n.localize("BNS.Roll")} <select name="mode"><option value="0">${game.i18n.localize("BNS.Normal")}</option><option value="1">${game.i18n.localize("BNS.Advantage")}</option><option value="-1">${game.i18n.localize("BNS.Disadvantage")}</option></select></label>` : ""}
           <label>${game.i18n.localize("BNS.ExtraDice")} <input type="number" name="extra" value="${actor.bleach?.techniqueDie ?? 0}" min="0" max="20"></label>
-          <label>${game.i18n.localize("BNS.CostChange")} <input type="number" name="discount" value="${freeCero ? -price(s.rank) : 0}"></label>
+          <label>${game.i18n.localize("BNS.CostChange")} <input type="number" name="discount" value="${freeCero ? -price(s.rank) : cheapCero ? -Math.floor(price(s.rank) / 2) : 0}"></label>
         </div>
         ${s.stars.includes("unique") && s.unique ? `<p class="hint"><b>★</b> ${esc(s.unique)}</p>` : ""}`,
       buttons: [
@@ -178,6 +203,8 @@ export async function useTechnique(item, config={}) {
     const cost = Math.max(0, price(rank) + (Number(use.discount) || 0));
     if ( !(await spend(actor, "reiryoku", cost)) ) return;
     use.paid = cost;
+    if ( cheapCero ) await markCombat(actor, "cero");
+    if ( (item.getFlag(ID, "early") === "once") && (s.rank > R.highestRank(A(actor).tier?.base ?? 1)) ) await item.setFlag(ID, "earlyUsed", true);
   }
   if ( use.action === "charge" ) {
     await actor.setFlag(ID, "charging", { itemId: item.id, rank });
@@ -197,7 +224,7 @@ export async function useTechnique(item, config={}) {
   };
   const data = { spirit: A(actor).soul.mod };
   const chips = [
-    `${game.i18n.localize("BNS.Rank")} ${rank}`, s.time, s.range, s.duration !== "Instant" ? s.duration : "",
+    `${game.i18n.localize("BNS.Rank")} ${rank}`, s.time, range, s.duration !== "Instant" ? s.duration : "",
     use.paid !== undefined ? `${use.paid} Reiryoku` : "", charged ? game.i18n.localize("BNS.Charged") : "", options.spoken ? game.i18n.localize("BNS.SpokenKido") : "",
     s.stars.includes("range") ? game.i18n.localize("BNS.StarRangeChip") : ""
   ];
@@ -224,17 +251,19 @@ export async function useTechnique(item, config={}) {
     technique: true, rank, itemUuid: item.uuid, ignoreHierro: s.ignoreHierro,
     ignoreResistance: s.ignoreResistance || s.stars.includes("pierce")
   };
+  const will = s.damage && hasFeature(actor, "spirit-caster-power-of-will") ? " + @spirit" : "";
+  const damageType = (s.identifier === "cero" && choiceFor(actor, "color-of-the-cero")?.type) || s.damageType || "force";
   const damages = [];
   const count = s.attack ? s.attacks : s.rolls;
   for ( let i = 0; i < count; i++ ) {
     const n = count > 1 ? ` ${i + 1}/${count}` : "";
-    let critical = false;
+    let critical = !!config.critical && (s.activation === "hit");
     if ( s.attack ) {
       const roll = await d20(stats.attack, { mode: Number(use.mode) || 0, actor, flavor: `${item.name}: ${game.i18n.localize("BNS.SpiritAttack")}${n}` });
       if ( natural(roll) === 1 ) continue;
       critical = natural(roll) === 20;
     }
-    if ( s.damage ) damages.push(await postDamage(actor, R.techniqueFormula(s.damage, options), s.damageType || "force", `${item.name}${n}`, { critical, meta, data }));
+    if ( s.damage ) damages.push(await postDamage(actor, R.techniqueFormula(s.damage, options) + (i ? "" : will), damageType, `${item.name}${n}`, { critical, meta, data }));
   }
   if ( s.healing ) {
     const heal = actor.bleach?.healing ? ` + ${actor.bleach.healing}` : "";
@@ -295,7 +324,7 @@ export async function editStar(item, index) {
 /*  Effects of a Spirit Weapon                  */
 /* -------------------------------------------- */
 
-export async function useEffect(actor, effectId, itemId) {
+export async function useEffect(actor, effectId, itemId, { critical: crit=false }={}) {
   const entry = activeEffects(actor).find(e => (e.effect.id === effectId) && (!itemId || (e.itemId === itemId)));
   const effect = entry?.effect ?? DATA.effects.get(effectId);
   if ( !effect ) return;
@@ -349,7 +378,7 @@ export async function useEffect(actor, effectId, itemId) {
   }
   else if ( u.kind === "heal" ) message = await postDamage(actor, formula + (b.healing ? ` + ${b.healing}` : ""), "healing", effect.name, { heal: true, meta });
   else {
-    const critical = !!u.hit && game.keyboard?.isModifierActive?.("Alt");
+    const critical = !!u.hit && (crit || game.keyboard?.isModifierActive?.("Alt"));
     message = await postDamage(actor, formula, entry.type, effect.name, { meta, critical });
   }
   if ( card && message ) await card.setFlag(ID, "damageIds", [message.id]);
@@ -382,7 +411,7 @@ export function releaseInfo(actor, stage) {
   return {
     stage, id, race, control, free, problems, label: RACES[race].releases[id], name: forge.names?.[id] || "",
     command: stage === 1 ? (forge.command ?? "") : "", cost: R.releaseCost(id, { heat, free, extra }),
-    upkeep: R.releaseUpkeep(id, control, 3), rounds: R.releaseRounds(id, control, { hourglass: forge.flaws?.[id]?.includes("hourglass") }),
+    upkeep: R.releaseUpkeep(id, control, 3), rounds: R.releaseRounds(id, control, { hourglass: flawsOf(actor, forge, id).includes("hourglass") }),
     done: a.release.done[id], active: a.release.stage === stage, contained: a.release.stage > stage,
     points: pointsFor(actor, forge, id), spent: priceFor(forge, id), controlLabel: CONTROL_NAMES[control]
   };
@@ -476,7 +505,7 @@ export async function endRelease(actor, { reason="", fallback=false }={}) {
   await actor.unsetFlag(ID, "signatureUsed");
   await syncWeapons(actor);
   const chips = [reason];
-  if ( forge.flaws?.[id]?.includes("cold-hands") ) {
+  if ( flawsOf(actor, forge, id).includes("cold-hands") ) {
     const dmg = 2 * (actor.system.details.level ?? 0);
     await actor.toggleStatusEffect("staggered", { active: true });
     await actor.update({ "system.attributes.hp.value": Math.max(0, a.hp.value - dmg) });
@@ -640,7 +669,9 @@ export async function useManeuver(actor, key) {
   if ( key === "step" ) {
     const free = actor.bleach.freeStep ? "Living Armor"
       : activeEffects(actor).some(e => e.effect.id === "light-step") && !turnState(actor).used.includes("step") ? "Light Step"
-        : hasFeature(actor, "art-hoho") && game.combat && (actor.getFlag(ID, "stepCombat") !== game.combat.id) ? "Hoho" : "";
+        : hasFeature(actor, "art-hoho") && game.combat && (actor.getFlag(ID, "stepCombat") !== game.combat.id) ? "Hoho"
+          : hasFeature(actor, "first-to-move") && (game.combat?.round === 1) ? "First to Move"
+            : hasFeature(actor, "phantom-weightless") && game.combat?.started && !turnState(actor).used.includes("step") ? "Weightless" : "";
     if ( free ) { cost = 0; reasons.push(free); }
     if ( free === "Hoho" ) await actor.setFlag(ID, "stepCombat", game.combat.id);
     await markTurn(actor, "step");
@@ -655,6 +686,15 @@ export async function useManeuver(actor, key) {
       await actor.setFlag(ID, "strikeCombat", game.combat.id);
     }
   }
+  if ( key === "evade" ) {
+    if ( hasFeature(actor, "phantom-slip-away") ) { cost = 1; reasons.push("Slip Away"); }
+    if ( hasFeature(actor, "untouchable") && combatFree(actor, "evade") ) { cost = 0; reasons.push("Untouchable"); await markCombat(actor, "evade"); }
+  }
+  if ( (key === "intercept") && hasFeature(actor, "brawler-style-of-the-mountain-human-shield") ) { cost = 0; reasons.push("Human Shield"); }
+  if ( (key === "combined") && hasFeature(actor, "perfect-timing") ) { cost -= 1; reasons.push(`Perfect Timing: +${2 * A(actor).tier.current} damage`); }
+  if ( (key === "heavyBlow") && hasFeature(actor, "brawler-shockwave") ) { cost = Math.max(1, cost - 1); reasons.push("Shockwave"); }
+  if ( (key === "extraStrike") && cost && hasFeature(actor, "bare-hands") && combatFree(actor, "bareHands")
+    && actor.items.some(i => (i.type === "weapon") && i.system.equipped && (i.system.type?.value === "natural")) ) { cost = 0; reasons.push("Bare Hands"); await markCombat(actor, "bareHands"); }
   if ( !(await spend(actor, "stamina", cost)) ) return;
   if ( m.flag ) await actor.setFlag(ID, m.flag, true);
   const buttons = [];
@@ -704,7 +744,10 @@ export async function useResolve(actor) {
 export async function exertPressure(actor) {
   const a = A(actor);
   const presence = hasFeature(actor, "soul-reaper-evolution-4") && game.combat && (actor.getFlag(ID, "pressureCombat") !== game.combat.id);
-  if ( !(await spend(actor, "stamina", presence ? 0 : 1)) ) return;
+  const quiet = !presence && hasFeature(actor, "overwhelming-presence") && combatFree(actor, "pressure");
+  if ( !(await spend(actor, "stamina", presence || quiet ? 0 : 1)) ) return;
+  if ( quiet ) await markCombat(actor, "pressure");
+  const dc = a.soul.dc + (actor.bleach?.pressure ?? 0);
   if ( presence ) await actor.setFlag(ID, "pressureCombat", game.combat.id);
   const range = a.tier.current >= 4 ? 60 : 30;
   const fear = activeEffects(actor).some(e => e.effect.id === "fear");
@@ -720,9 +763,9 @@ export async function exertPressure(actor) {
     if ( conditions.length ) hit.push({ uuid: t.document.uuid, name: t.name, conditions, gap });
   }
   return postCard(actor, {
-    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : "1 Stamina", `DC ${a.soul.dc}`],
+    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", `DC ${dc}`],
     body: hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`,
-    buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${a.soul.dc}`, dc: a.soul.dc }] : [], flags: { pressure: hit }
+    buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit }
   });
 }
 
@@ -749,7 +792,7 @@ export async function senseReiatsu(actor) {
 export async function hideReiatsu(actor) {
   if ( actor.getFlag(ID, "hidden") ) { await actor.unsetFlag(ID, "hidden"); return postCard(actor, { title: game.i18n.localize("BNS.ShowReiatsu") }); }
   if ( forgeOf(findForge(actor, "spirit"))?.nature === "the-sleepless" ) return warn("The Sleepless cannot be hidden.");
-  const rolls = await actor.rollSkill({ skill: "rea" });
+  const rolls = await actor.rollSkill({ skill: "rea", advantage: hasFeature(actor, "quiet-soul") });
   const total = rolls?.[0]?.total;
   if ( total !== undefined ) await actor.setFlag(ID, "hidden", total);
 }
@@ -884,10 +927,11 @@ export async function onCardAction(message, el) {
     for ( const h of message.getFlag(ID, "pressure") ?? [] ) {
       const actor = (await fromUuid(h.uuid))?.actor;
       if ( !actor?.isOwner ) continue;
-      if ( !(await rollSave(actor, "con", Number(d.dc), source, message)) ) await applyConditions(actor, h.conditions);
+      if ( !(await rollSave(actor, "con", Number(d.dc), source, message, h.conditions)) ) await applyConditions(actor, h.conditions);
     }
     return;
   }
+  if ( d.bns === "feature" ) return (await fromUuid(d.uuid))?.use();
   const targets = cardTargets(message);
   if ( !targets.length ) return warn(game.i18n.localize("BNS.NoTargets"));
   const conditions = (d.conditions ?? "").split(",").filter(Boolean);
@@ -906,7 +950,7 @@ export async function onCardAction(message, el) {
     const damage = (message.getFlag(ID, "damageIds") ?? []).map(id => game.messages.get(id)).filter(Boolean);
     const lines = [];
     for ( const t of targets ) {
-      const ok = await rollSave(t.actor, d.ability, Number(d.dc), source, message);
+      const ok = await rollSave(t.actor, d.ability, Number(d.dc), source, message, conditions);
       if ( !ok ) await applyConditions(t.actor, conditions);
       if ( !ok && (d.seal === "1") ) await endRelease(t.actor, { reason: "Seal" });
       const evade = t.actor.getFlag(ID, "evade") && (d.ability === "dex") && (d.half === "1");
@@ -926,9 +970,9 @@ export async function onCardAction(message, el) {
   }
 }
 
-async function rollSave(actor, ability, dc, source, message) {
+async function rollSave(actor, ability, dc, source, message, conditions=[]) {
   const gap = (actor.system.attributes.tier?.current ?? 0) - (source?.system.attributes.tier?.current ?? 0);
-  const rolls = await actor.rollSavingThrow({ ability, target: dc, advantage: gap >= 3 }, { configure: false }, { data: { speaker: ChatMessage.getSpeaker({ actor }) } });
+  const rolls = await actor.rollSavingThrow({ ability, target: dc, advantage: (gap >= 3) || (hasFeature(actor, "unshaken") && conditions.some(c => ["frightened", "pressured", "crushed"].includes(c))) }, { configure: false }, { data: { speaker: ChatMessage.getSpeaker({ actor }) } });
   return (rolls?.[0]?.total ?? 0) >= dc;
 }
 

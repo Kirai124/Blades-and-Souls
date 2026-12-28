@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "lr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>No power can push your soul down anymore. Your Current Tier cannot be lowered against your will. Once per long rest, when you use a Release, you regain all of your Stamina.</p>",
    "chat": ""

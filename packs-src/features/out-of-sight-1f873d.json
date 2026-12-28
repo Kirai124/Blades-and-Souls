@@ -9,6 +9,16 @@
   "source": {
    "custom": "Blades and Souls"
   },
+  "uses": {
+   "max": "1",
+   "spent": 0,
+   "recovery": [
+    {
+     "period": "sr",
+     "type": "recoverAll"
+    }
+   ]
+  },
   "description": {
    "value": "<p>From level 17, once per short rest, you are invisible after a High-Speed Step until the end of your next turn. Attacking does not end it, and nobody can sense your Reiatsu.</p>",
    "chat": ""
