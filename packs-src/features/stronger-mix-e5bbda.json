@@ -1,0 +1,36 @@
+{
+ "_id": "e5bbda653a4360b0",
+ "_key": "!items!e5bbda653a4360b0",
+ "name": "Stronger Mix",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-mad-chemist-stronger-mix",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You prepare two more doses, and you can throw them up to 60 feet.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Mad Chemist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

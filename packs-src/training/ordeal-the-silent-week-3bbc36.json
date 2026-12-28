@@ -1,0 +1,35 @@
+{
+ "_id": "3bbc3697bde4da96",
+ "_key": "!items!3bbc3697bde4da96",
+ "name": "Ordeal: The Silent Week",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-the-silent-week",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Seven days without a drop of Reiatsu</em></p>\n<p>A seal lowers your Tier to 0 for a week. During this time, you have to solve a real problem.</p>\n<p><strong>Special reward:</strong> You gain 1 additional <strong>Resolve</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

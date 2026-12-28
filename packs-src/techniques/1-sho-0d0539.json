@@ -1,0 +1,51 @@
+{
+ "_id": "0d0539a70f5ee6b3",
+ "_key": "!items!0d0539a70f5ee6b3",
+ "name": "#1 Sho",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "1-sho",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You push the air with one finger. The target takes <strong>1d8 force</strong> damage and makes a Strength save. On a failure, it is Launched 20 feet.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "hado",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "str",
+  "half": false,
+  "damage": "1d8",
+  "damageType": "force",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "launched"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

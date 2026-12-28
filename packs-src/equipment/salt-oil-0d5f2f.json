@@ -1,0 +1,35 @@
+{
+ "_id": "0d5f2fcdedf20b51",
+ "_key": "!items!0d5f2fcdedf20b51",
+ "name": "Salt oil",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "salt-oil",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>For 1 minute, your hits ignore the resistance of Hollows</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 80,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "ammo",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "e1949a7d1b6595ab",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

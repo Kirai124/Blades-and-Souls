@@ -1,0 +1,49 @@
+{
+ "_id": "9f93518a894847ae",
+ "_key": "!items!9f93518a894847ae",
+ "name": "Bala",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hollow.svg",
+ "system": {
+  "identifier": "bala",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A small, hard bullet of Reiatsu that is much faster than a Cero. Make a Spirit Attack. On a hit, the target takes <strong>1d8 force</strong> damage and cannot use Evade or Guard until its next turn.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "hollow",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": true,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "1d8",
+  "damageType": "force",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "f4d296b1074d4ffa",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "_id": "6e943f42581a2465",
+ "_key": "!items!6e943f42581a2465",
+ "name": "Ordinary Shield",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/blade.svg",
+ "system": {
+  "identifier": "ordinary-shield",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>An ordinary weapon has no Special. Against spirits of Tier 2 or higher, it only deals half damage.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 15,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": null,
+  "type": {
+   "value": "martialM",
+   "baseItem": ""
+  },
+  "properties": [
+   "fin"
+  ],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 6,
+    "types": [
+     "bludgeoning"
+    ],
+    "bonus": ""
+   },
+   "versatile": {}
+  },
+  "range": {
+   "value": null,
+   "long": null,
+   "reach": 5,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": "fc77c9aa0b6c9907",
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "ordinary": true
+  }
+ }
+}

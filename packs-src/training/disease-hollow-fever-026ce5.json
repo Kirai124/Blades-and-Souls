@@ -1,0 +1,35 @@
+{
+ "_id": "026ce521771a7289",
+ "_key": "!items!026ce521771a7289",
+ "name": "Disease: Hollow Fever",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-hollow-fever",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 14. From bites and Hollow wounds</em></p>\n<p>You are always hungry, and food does not help. After each failure, a small piece of bone grows on your skin. After three failures, you have the weakness <strong>Hunger</strong> until you are cured. For Quincy, the DC is 4 higher.</p>\n<p><strong>Cure:</strong> The blood of the Hollow that has bitten you.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "4062425a83e16eb4",
+ "_key": "!items!4062425a83e16eb4",
+ "name": "Twin (2 Points)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "spirit-caster-twin-2-points",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A Technique that targets one creature targets a second one within range as well.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": "shaping"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "63f2451ee4504517",
+ "flags": {
+  "blades-and-souls": {
+   "category": "shaping"
+  }
+ }
+}

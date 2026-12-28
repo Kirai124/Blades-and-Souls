@@ -1,0 +1,114 @@
+{
+ "_id": "e29fe6444fb271bc",
+ "_key": "!items!e29fe6444fb271bc",
+ "name": "Path of the Wall",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "path-of-the-wall",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Defense: nobody gets past this blade</em></p><ul><li><strong>3: Shared Guard.</strong> You can use <strong>Guard</strong> when an ally within 10 feet is hit, and against ranged attacks as well.</li><li><strong>7: Patience.</strong> You gain +1 to your Armor Class. When you use Guard, you gain 1 Edge.</li><li><strong>13: Second Reaction.</strong> You have one additional Reaction each round. You can only use it for Guard, Intercept or Counter.</li><li><strong>18: The Last Gate.</strong> Once per long rest, for 1 minute, the Gap counts as 1 lower for damage that you and allies within 10 feet take.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "blade-master",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "64404b4340fa653c": {
+    "_id": "64404b4340fa653c",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.681ca3a8a9537e1f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "91ca1d0058ca68ce": {
+    "_id": "91ca1d0058ca68ce",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.d344eee1399d115d",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "d4160c573749e955": {
+    "_id": "d4160c573749e955",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.f6e8df1723022b90",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "e47ccc6f972e80f3": {
+    "_id": "e47ccc6f972e80f3",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.df000d0c87e461fe",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

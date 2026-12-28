@@ -1,0 +1,36 @@
+{
+ "_id": "df000d0c87e461fe",
+ "_key": "!items!df000d0c87e461fe",
+ "name": "The Last Gate",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-the-wall-the-last-gate",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, for 1 minute, the Gap counts as 1 lower for damage that you and allies within 10 feet take.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of the Wall",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

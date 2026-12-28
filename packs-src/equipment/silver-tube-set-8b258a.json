@@ -1,0 +1,36 @@
+{
+ "_id": "8b258a271ab2cd92",
+ "_key": "!items!8b258a271ab2cd92",
+ "name": "Silver tube set",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "silver-tube-set",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Three tubes that store one Technique each. A Quincy fills them, anybody can throw them.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "8eb1e57d0f09c814",
+ "_key": "!items!8eb1e57d0f09c814",
+ "name": "Ruler of the White Desert",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "hollow-evolution-7",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Hollows of a lower Tier cannot attack you unless you attack them first. As an Action, you can give one simple order to all of them within 300 feet. You gain a <strong>Mutation</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 7",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 20,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "hollow",
+   "tier": 7
+  }
+ }
+}

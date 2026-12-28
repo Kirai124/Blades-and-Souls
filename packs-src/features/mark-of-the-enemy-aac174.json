@@ -1,0 +1,36 @@
+{
+ "_id": "aac1746eb088e9c9",
+ "_key": "!items!aac1746eb088e9c9",
+ "name": "Mark of the Enemy",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "hollow-mark-of-the-enemy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You are proficient in <strong>Spirit Sense</strong> and one other skill of your choice. Anyone who senses your Reiatsu knows what you are. Effects that target Hollows work on you.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "hollow"
+  }
+ }
+}

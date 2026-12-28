@@ -1,0 +1,49 @@
+{
+ "_id": "c3ca1f34451cde01",
+ "_key": "!items!c3ca1f34451cde01",
+ "name": "Takigoi",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "takigoi",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You catch the weapon with your bare hands. Reduce the damage of a melee attack by <strong>4d8</strong>. If nothing is left, you hold the weapon, and the attacker cannot use it until they win a Strength contest.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "unarmed",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "Unarmed",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "4d8",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "321c95ea6534d4a2",
+ "_key": "!items!321c95ea6534d4a2",
+ "name": "Wound: Crushed Lung",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-crushed-lung",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your maximum Stamina is halved</p><p>High mountains, thin air and a patient teacher</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

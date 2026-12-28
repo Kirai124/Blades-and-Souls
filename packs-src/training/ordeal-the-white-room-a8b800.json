@@ -1,0 +1,35 @@
+{
+ "_id": "a8b800ac8db0403c",
+ "_key": "!items!a8b800ac8db0403c",
+ "name": "Ordeal: The White Room",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-the-white-room",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>A room without doors, sounds or shadows</em></p>\n<p>Three days alone. Intelligence, Wisdom and Charisma save, DC 15 each. A character whose Bond is at least 3 has advantage, because they are not really alone.</p>\n<p><strong>Special reward:</strong> You have advantage on saving throws against illusions and fear.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

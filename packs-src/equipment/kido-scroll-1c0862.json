@@ -1,0 +1,36 @@
+{
+ "_id": "1c08626a6d01df52",
+ "_key": "!items!1c08626a6d01df52",
+ "name": "Kido scroll",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "kido-scroll",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It contains one Kido of up to Rank 3. Anyone can cast it once, with a DC of 15 and an attack bonus of +7.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

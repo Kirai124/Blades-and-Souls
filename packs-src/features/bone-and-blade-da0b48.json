@@ -1,0 +1,36 @@
+{
+ "_id": "da0b48b41f7b893b",
+ "_key": "!items!da0b48b41f7b893b",
+ "name": "Bone and Blade",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-breaker-bone-and-blade",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your unarmed strikes ignore resistance and Hierro. You deal double damage to walls, barriers and objects.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Breaker",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

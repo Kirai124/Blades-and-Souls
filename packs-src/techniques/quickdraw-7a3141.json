@@ -1,0 +1,49 @@
+{
+ "_id": "7a314114a42ff1c3",
+ "_key": "!items!7a314114a42ff1c3",
+ "name": "Quickdraw",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "quickdraw",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Only for your <strong>first hit</strong> in a combat. The hit deals <strong>2d8</strong> extra damage.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "sword",
+  "activation": "hit",
+  "time": "Part of a hit",
+  "range": "Weapon",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "2d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

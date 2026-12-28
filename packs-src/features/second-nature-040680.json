@@ -1,0 +1,36 @@
+{
+ "_id": "0406801d73948606",
+ "_key": "!items!0406801d73948606",
+ "name": "Second Nature",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-second-nature",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 17, choose one Rank 1 and one Rank 2 Technique you know. You can cast them without paying Reiryoku.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

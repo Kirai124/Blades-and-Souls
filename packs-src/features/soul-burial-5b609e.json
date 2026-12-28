@@ -1,0 +1,36 @@
+{
+ "_id": "5b609e2e538e12c3",
+ "_key": "!items!5b609e2e538e12c3",
+ "name": "Soul Burial",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "soul-reaper-soul-burial",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>As an Action, you can touch a lost soul with the hilt of your blade and send it to Soul Society. Hollows you kill are cleansed. The first time you kill a Hollow in each combat, you regain 1 Stamina.</p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "soul-reaper"
+  }
+ }
+}

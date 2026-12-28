@@ -1,0 +1,36 @@
+{
+ "_id": "457de2d650e4b41c",
+ "_key": "!items!457de2d650e4b41c",
+ "name": "Refuse to Fall",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-refuse-to-fall",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 15, once per long rest, when you drop to 0 Hit Points, you stand back up with a quarter of your maximum Hit Points and full Momentum.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "48b97c3f9d223afd",
+ "_key": "!items!48b97c3f9d223afd",
+ "name": "Chain of Command",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-soldier-or-officer-chain-of-command",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>After one minute of watching a group, you know who gives the orders and who would like to.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Soldier or Officer",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

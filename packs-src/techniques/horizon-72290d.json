@@ -1,0 +1,49 @@
+{
+ "_id": "72290db1edd5270e",
+ "_key": "!items!72290db1edd5270e",
+ "name": "Horizon",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "horizon",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You cut the landscape in two, 20 feet wide. Each creature makes a Dexterity save and takes <strong>19d8 slashing</strong> damage, or half on a success.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "sword",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "300-foot line",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "dex",
+  "half": true,
+  "damage": "19d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

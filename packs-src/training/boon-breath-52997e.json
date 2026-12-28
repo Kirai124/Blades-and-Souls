@@ -1,0 +1,36 @@
+{
+ "_id": "52997ea76193589b",
+ "_key": "!items!52997ea76193589b",
+ "name": "Boon: Breath",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-breath",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your maximum Stamina increases by 2.</p><p><em>Costs 1 Boon.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 1
+  }
+ }
+}

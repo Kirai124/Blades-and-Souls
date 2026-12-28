@@ -1,0 +1,88 @@
+{
+ "_id": "240686988a5828fd",
+ "_key": "!items!240686988a5828fd",
+ "name": "Ordinary Pistol",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "system": {
+  "identifier": "ordinary-pistol",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>An ordinary weapon has no Special. Against spirits of Tier 2 or higher, it only deals half damage.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 15,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": null,
+  "type": {
+   "value": "martialR",
+   "baseItem": ""
+  },
+  "properties": [],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 6,
+    "types": [
+     "piercing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {}
+  },
+  "range": {
+   "value": 60,
+   "long": 180,
+   "reach": null,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "ranged",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": "fc77c9aa0b6c9907",
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "ordinary": true
+  }
+ }
+}

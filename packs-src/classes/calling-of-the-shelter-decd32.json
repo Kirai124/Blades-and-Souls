@@ -1,0 +1,114 @@
+{
+ "_id": "decd32b6d951e432",
+ "_key": "!items!decd32b6d951e432",
+ "name": "Calling of the Shelter",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "calling-of-the-shelter",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Support: nobody dies on my watch</em></p><ul><li><strong>3: Warm Light.</strong> You can use Healing Hands on a target up to 30 feet away.</li><li><strong>7: Shield of Breath.</strong> Whoever you heal gains +2 to their Armor Class until the start of your next turn.</li><li><strong>13: Open Arms.</strong> As an Action, you create a circle of 20 feet around you. It lasts for 1 minute and moves with you. At the start of your turn, each ally in it regains Hit Points equal to your level.</li><li><strong>18: Not One of You.</strong> Once per long rest, for 1 minute, allies in your circle cannot drop below 1 Hit Point. The effect ends for everyone if you leave the fight or fall.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "medic",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "d45acba7260cb16e": {
+    "_id": "d45acba7260cb16e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.32fa5de6f9c6caa5",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "477cc81397d5e152": {
+    "_id": "477cc81397d5e152",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.ee192122fdb14b37",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "df51fead46591de8": {
+    "_id": "df51fead46591de8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.ee97bf3527a674dd",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "2792afb6b15f004f": {
+    "_id": "2792afb6b15f004f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c23cd0d850317229",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

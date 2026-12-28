@@ -1,0 +1,36 @@
+{
+ "_id": "1f580d5e34fcf796",
+ "_key": "!items!1f580d5e34fcf796",
+ "name": "Reiatsu scale",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "reiatsu-scale",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It tells you the exact Tier of a creature within 60 feet. If the Gap is 3 or higher, it explodes.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

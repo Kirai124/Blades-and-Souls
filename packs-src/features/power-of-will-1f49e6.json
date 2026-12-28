@@ -1,0 +1,36 @@
+{
+ "_id": "1f49e64e3d1f0240",
+ "_key": "!items!1f49e64e3d1f0240",
+ "name": "Power of Will",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-power-of-will",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 5, you add your Spirit modifier to the damage of your Techniques. If a Technique has several damage rolls, you add it to one of them.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

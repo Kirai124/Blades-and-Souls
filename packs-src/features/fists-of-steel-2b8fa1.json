@@ -1,0 +1,36 @@
+{
+ "_id": "2b8fa11d477e95ce",
+ "_key": "!items!2b8fa11d477e95ce",
+ "name": "Fists of Steel",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-fists-of-steel",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your unarmed strikes use the die in the table and can use Strength or Dexterity. They count as weapon attacks for all features and Maneuvers. If your race already improves your unarmed strikes, your die is one step higher instead. The steps are 1d8, 1d10, 2d6, 2d8 and 2d10.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

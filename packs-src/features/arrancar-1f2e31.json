@@ -1,0 +1,37 @@
+{
+ "_id": "1f2e31db97142227",
+ "_key": "!items!1f2e31db97142227",
+ "name": "Arrancar",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "hollow-evolution-4",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>What is left of your mask breaks for good, and your power takes the shape of a blade. You gain a Zanpakuto that contains your Hollow form. As a Bonus Action, you can spend 1 Stamina to regain Hit Points equal to a number of d6 equal to your Tier.</p>\n<p><em>You are ready for your <strong>Resurreccion</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 4",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 11,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "hollow",
+   "tier": 4
+  }
+ }
+}

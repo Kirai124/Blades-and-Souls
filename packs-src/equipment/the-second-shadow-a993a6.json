@@ -1,0 +1,37 @@
+{
+ "_id": "a993a664dce5d073",
+ "_key": "!items!a993a664dce5d073",
+ "name": "The Second Shadow",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "the-second-shadow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You bought it at a market. The seller did not have one anymore</em></p>\n<p>Your shadow can move up to 60 feet away from you. It can open doors, steal and listen. If light destroys it, you are blind for a day.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

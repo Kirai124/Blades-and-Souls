@@ -1,0 +1,35 @@
+{
+ "_id": "d79b11d414f85fb5",
+ "_key": "!items!d79b11d414f85fb5",
+ "name": "Swallow",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "system": {
+  "identifier": "mutation-swallow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per short rest, use Guard against a Technique and regain its cost as Reiryoku</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "mutation"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "592520c9742e2ace",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mutation"
+  }
+ }
+}

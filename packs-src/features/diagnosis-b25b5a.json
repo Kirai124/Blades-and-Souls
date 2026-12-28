@@ -1,0 +1,36 @@
+{
+ "_id": "b25b5ab215507782",
+ "_key": "!items!b25b5ab215507782",
+ "name": "Diagnosis",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-diagnosis",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 14, as a Bonus Action, you read a creature within 60 feet. You learn its current Hit Points, its lowest saving throw and its resistances. Your next attack or Technique against it ignores those resistances.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

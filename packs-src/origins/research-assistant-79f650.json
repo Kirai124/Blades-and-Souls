@@ -1,0 +1,102 @@
+{
+ "_id": "79f6508c0956b766",
+ "_key": "!items!79f6508c0956b766",
+ "name": "Research Assistant",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "research-assistant",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>The Twelfth Division does not call it an accident. It calls it a result.</em></p><ul><li><strong>Skills:</strong> Investigation, Medicine</li><li><strong>Tool or knowledge:</strong> Alchemy and gadgets</li><li><strong>Feat:</strong> Tinkerer or Thick Skin</li><li><strong>Things:</strong> Lab coat with holes, a jar, something in the jar</li></ul><p><strong>For Science.</strong> When you take something apart, you learn how it works. Once per long rest, a failed test gives you a useful hint anyway.</p><p><em>What did they do to you in there?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "3158e979abaf26d4": {
+    "_id": "3158e979abaf26d4",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:inv",
+      "skills:med"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "270fa51c3ab5a264": {
+    "_id": "270fa51c3ab5a264",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.7f0da232c0e358d3",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "8de90c69a6772551": {
+    "_id": "8de90c69a6772551",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.82356cdaf3cda55b",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.169d3ed5e3753814",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Alchemy and gadgets"
+  }
+ }
+}

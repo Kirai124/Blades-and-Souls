@@ -1,0 +1,36 @@
+{
+ "_id": "31ed017a75cde738",
+ "_key": "!items!31ed017a75cde738",
+ "name": "Way of the End",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-destruction-way-of-the-end",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, you do not roll the damage of a Technique. All dice show their maximum.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Destruction",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

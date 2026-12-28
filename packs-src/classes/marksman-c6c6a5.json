@@ -1,0 +1,544 @@
+{
+ "_id": "c6c6a56140a275d0",
+ "_key": "!items!c6c6a56140a275d0",
+ "name": "Marksman",
+ "type": "class",
+ "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "system": {
+  "identifier": "marksman",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Take your time. Run as far as you like. I have already let go of the string.</p>\n<p>A Marksman decides a fight before the enemy knows there is one. With a bow of light, a pistol, a thrown blade or a cannon of raw energy, they find the one spot where a soul can break.</p>\n<h4>The Marksman</h4>\n<table><thead><tr><th>Level</th><th>Prof.</th><th>Features</th><th>Mark Die</th><th>Called Shots</th></tr></thead><tbody><tr><td>1</td><td>+2</td><td>Mark, Steady Hand</td><td>1d6</td><td>-</td></tr><tr><td>2</td><td>+2</td><td>Called Shot</td><td>1d6</td><td>2</td></tr><tr><td>3</td><td>+2</td><td>Discipline</td><td>1d6</td><td>2</td></tr><tr><td>4</td><td>+2</td><td>Ability Score Improvement</td><td>1d6</td><td>2</td></tr><tr><td>5</td><td>+3</td><td>Extra Attack</td><td>1d8</td><td>2</td></tr><tr><td>6</td><td>+3</td><td>Keep Your Distance</td><td>1d8</td><td>3</td></tr><tr><td>7</td><td>+3</td><td>Discipline Feature</td><td>1d8</td><td>3</td></tr><tr><td>8</td><td>+3</td><td>Ability Score Improvement</td><td>1d8</td><td>3</td></tr><tr><td>9</td><td>+4</td><td>Shoot It Down</td><td>1d10</td><td>3</td></tr><tr><td>10</td><td>+4</td><td>Eye of the Hawk</td><td>1d10</td><td>4</td></tr><tr><td>11</td><td>+4</td><td>Extra Attack (2)</td><td>1d10</td><td>4</td></tr><tr><td>12</td><td>+4</td><td>Ability Score Improvement</td><td>1d10</td><td>4</td></tr><tr><td>13</td><td>+5</td><td>Discipline Feature</td><td>2d6</td><td>4</td></tr><tr><td>14</td><td>+5</td><td>Two Marks</td><td>2d6</td><td>5</td></tr><tr><td>15</td><td>+5</td><td>No Escape</td><td>2d6</td><td>5</td></tr><tr><td>16</td><td>+5</td><td>Ability Score Improvement</td><td>2d6</td><td>5</td></tr><tr><td>17</td><td>+6</td><td>Perfect Aim</td><td>2d8</td><td>5</td></tr><tr><td>18</td><td>+6</td><td>Discipline Feature</td><td>2d8</td><td>5</td></tr><tr><td>19</td><td>+6</td><td>Ability Score Improvement</td><td>2d8</td><td>5</td></tr><tr><td>20</td><td>+6</td><td>The Last Arrow</td><td>2d8</td><td>5</td></tr></tbody></table>",
+   "chat": ""
+  },
+  "hd": {
+   "additional": "",
+   "denomination": "d8",
+   "spent": 0
+  },
+  "levels": 1,
+  "primaryAbility": {
+   "value": [],
+   "all": false
+  },
+  "properties": [],
+  "spellcasting": {
+   "progression": "none",
+   "ability": "int",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "classValue": 3,
+  "spiritAbilities": [
+   "int",
+   "wis"
+  ],
+  "advancement": {
+   "bb57790655f67e84": {
+    "_id": "bb57790655f67e84",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.78c46befa202646a",
+       "optional": false,
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.ba9fe2049da680b7",
+       "optional": false,
+       "sort": 1
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 1,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "4d034b84f948e2ee": {
+    "_id": "4d034b84f948e2ee",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.a3187d59b5098e2e",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 2,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "1fb002c30ecdc17c": {
+    "_id": "1fb002c30ecdc17c",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 2
+    },
+    "value": {},
+    "level": 4,
+    "title": "Ability Score Improvement",
+    "hint": "Two points, or a Feat instead."
+   },
+   "862b0782122d98e3": {
+    "_id": "862b0782122d98e3",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.a593e22adbcdffa0",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 5,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "ef55482a8ba4d236": {
+    "_id": "ef55482a8ba4d236",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.ddfd07c1f9e4d38d",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 6,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "a960958fc1d6acab": {
+    "_id": "a960958fc1d6acab",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 2
+    },
+    "value": {},
+    "level": 8,
+    "title": "Ability Score Improvement",
+    "hint": "Two points, or a Feat instead."
+   },
+   "f85f3bcb6d05838f": {
+    "_id": "f85f3bcb6d05838f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.506af79bfe371844",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 9,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "0dbf0b23d56cfac8": {
+    "_id": "0dbf0b23d56cfac8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.93618f5c58f04a79",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 10,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "11f1952f3ee81182": {
+    "_id": "11f1952f3ee81182",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 2
+    },
+    "value": {},
+    "level": 12,
+    "title": "Ability Score Improvement",
+    "hint": "Two points, or a Feat instead."
+   },
+   "34d73bcfb639bb4a": {
+    "_id": "34d73bcfb639bb4a",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.51df757534e3c00b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 14,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "16fe3e4aec77a184": {
+    "_id": "16fe3e4aec77a184",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e9de01fb4e76aee4",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 15,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "66fb101cf8eb98a8": {
+    "_id": "66fb101cf8eb98a8",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 2
+    },
+    "value": {},
+    "level": 16,
+    "title": "Ability Score Improvement",
+    "hint": "Two points, or a Feat instead."
+   },
+   "8aa0d8f67929bc2d": {
+    "_id": "8aa0d8f67929bc2d",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8ce9c660a4c812d8",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 17,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "2b21f8938776bcd8": {
+    "_id": "2b21f8938776bcd8",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 2
+    },
+    "value": {},
+    "level": 19,
+    "title": "Ability Score Improvement",
+    "hint": "Two points, or a Feat instead."
+   },
+   "2d36b1b726b33b9e": {
+    "_id": "2d36b1b726b33b9e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c65194c36c54d752",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 20,
+    "title": "Class Features",
+    "hint": ""
+   },
+   "b7ef6c4a63607639": {
+    "_id": "b7ef6c4a63607639",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "2": {
+       "count": 2,
+       "replacement": false
+      },
+      "6": {
+       "count": 1,
+       "replacement": false
+      },
+      "10": {
+       "count": 1,
+       "replacement": false
+      },
+      "14": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1669389f16b1039b",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.b40a854938014e3f",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1025119851d58e93",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.51189cc5e48752dc",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1cdf3ff332dbc1b0",
+       "sort": 4
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c0ef99ff20f1be6e",
+       "sort": 5
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.27ac55bc8b1ad839",
+       "sort": 6
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "Called Shots",
+    "hint": ""
+   },
+   "c0cb8608be2dc69a": {
+    "_id": "c0cb8608be2dc69a",
+    "type": "ScaleValue",
+    "configuration": {
+     "distance": {
+      "units": ""
+     },
+     "identifier": "mark-die",
+     "type": "dice",
+     "scale": {
+      "1": {
+       "number": 1,
+       "faces": 6,
+       "modifiers": []
+      },
+      "5": {
+       "number": 1,
+       "faces": 8,
+       "modifiers": []
+      },
+      "9": {
+       "number": 1,
+       "faces": 10,
+       "modifiers": []
+      },
+      "13": {
+       "number": 2,
+       "faces": 6,
+       "modifiers": []
+      },
+      "17": {
+       "number": 2,
+       "faces": 8,
+       "modifiers": []
+      }
+     }
+    },
+    "value": {},
+    "title": "Mark Die",
+    "hint": ""
+   },
+   "b2856137da394725": {
+    "_id": "b2856137da394725",
+    "type": "ScaleValue",
+    "configuration": {
+     "distance": {
+      "units": ""
+     },
+     "identifier": "called-shots",
+     "type": "number",
+     "scale": {
+      "2": {
+       "value": 2
+      },
+      "6": {
+       "value": 3
+      },
+      "10": {
+       "value": 4
+      },
+      "14": {
+       "value": 5
+      }
+     }
+    },
+    "value": {},
+    "title": "Called Shots",
+    "hint": ""
+   },
+   "ff071716a37a9537": {
+    "_id": "ff071716a37a9537",
+    "type": "HitPoints",
+    "configuration": {},
+    "value": {},
+    "level": 1,
+    "title": "Hit Points",
+    "hint": "Always the maximum of your Hit Die. Level 1 counts twice."
+   },
+   "c9c66f743ff82bff": {
+    "_id": "c9c66f743ff82bff",
+    "type": "Subclass",
+    "configuration": {},
+    "value": {},
+    "level": 3,
+    "title": "Disciplines",
+    "hint": ""
+   },
+   "7daa01426fd59c39": {
+    "_id": "7daa01426fd59c39",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "saves:dex",
+      "saves:wis"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 1,
+    "title": "Saving Throws",
+    "hint": ""
+   },
+   "6ffcbc1e146f59bb": {
+    "_id": "6ffcbc1e146f59bb",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [
+      {
+       "count": 2,
+       "pool": [
+        "skills:acr",
+        "skills:inv",
+        "skills:nat",
+        "skills:prc",
+        "skills:ste",
+        "skills:sur",
+        "skills:sse"
+       ]
+      }
+     ],
+     "grants": [],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 1,
+    "title": "Skills",
+    "hint": ""
+   },
+   "d152f730d55ae50f": {
+    "_id": "d152f730d55ae50f",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "armor:lgt",
+      "armor:med",
+      "weapon:mar",
+      "weapon:sim"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 1,
+    "title": "Weapons and Armor",
+    "hint": "All ranged weapons, simple weapons, light and medium armor"
+   }
+  }
+ },
+ "effects": [],
+ "folder": "0d6cdf1a1dd00d90",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class"
+  }
+ }
+}

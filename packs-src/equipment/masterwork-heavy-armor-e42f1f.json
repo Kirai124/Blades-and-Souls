@@ -1,0 +1,43 @@
+{
+ "_id": "e42f1f63a4d4d080",
+ "_key": "!items!e42f1f63a4d4d080",
+ "name": "Masterwork Heavy Armor",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "system": {
+  "identifier": "masterwork-heavy-armor",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Armor Class 20. Reduces each hit by <strong>10</strong>. You do not add your Tier to your Armor Class while you wear it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 15000,
+   "denomination": "kan"
+  },
+  "armor": {
+   "value": 18,
+   "magicalBonus": 2,
+   "dex": 0
+  },
+  "type": {
+   "value": "heavy",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "f5d2b50b4d77f763",
+ "flags": {
+  "blades-and-souls": {
+   "reduction": 10,
+   "category": "armor"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "0424cbbf687a7322",
+ "_key": "!items!0424cbbf687a7322",
+ "name": "Second Despair",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "second-despair",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You choose a second <strong>Cause of Despair</strong> and have its Gift as well. Your Bond now grows when you face either of them.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 3",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "hollow"
+  }
+ }
+}

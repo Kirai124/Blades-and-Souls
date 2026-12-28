@@ -1,0 +1,51 @@
+{
+ "_id": "40b3784d4a4719ab",
+ "_key": "!items!40b3784d4a4719ab",
+ "name": "Heavy Heart",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/fullbring.svg",
+ "system": {
+  "identifier": "heavy-heart",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You show the target your saddest memory. Wisdom save. It takes <strong>5d8 psychic</strong> damage and is Staggered, or it takes half damage on a success.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "fullbring",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "wis",
+  "half": true,
+  "damage": "5d8",
+  "damageType": "psychic",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "staggered"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "47830f65ad7bfc8e",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

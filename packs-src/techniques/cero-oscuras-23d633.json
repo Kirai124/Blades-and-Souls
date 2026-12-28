@@ -1,0 +1,49 @@
+{
+ "_id": "23d633706c7fdd63",
+ "_key": "!items!23d633706c7fdd63",
+ "name": "Cero Oscuras",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hollow.svg",
+ "system": {
+  "identifier": "cero-oscuras",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Only possible during a Second or Final Release. A black Cero. Each creature in a line 20 feet wide makes a Dexterity save with disadvantage and takes <strong>19d8 necrotic</strong> damage, or half on a success.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "hollow",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "300-foot line",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "dex",
+  "half": true,
+  "damage": "19d8",
+  "damageType": "necrotic",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "f4d296b1074d4ffa",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

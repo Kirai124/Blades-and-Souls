@@ -1,0 +1,94 @@
+{
+ "_id": "14154f338a47843e",
+ "_key": "!items!14154f338a47843e",
+ "name": "Art of the Cicada",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "art-of-the-cicada",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Defense: leave the shell behind</em></p><ul><li><strong>3: Empty Shell.</strong> When an attack hits your Afterimage, you can use your Reaction to appear in an empty space within 30 feet.</li><li><strong>7: Crowd of Me.</strong> You can have up to three Afterimages at once. As long as you have at least one, you have advantage on Dexterity saving throws.</li><li><strong>13: Borrowed Shell.</strong> You can leave an Afterimage on an ally within 30 feet instead.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "phantom",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "35a9c2e7367c16fa": {
+    "_id": "35a9c2e7367c16fa",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.0224182c7cbae8ee",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "d6205c146e2eb5de": {
+    "_id": "d6205c146e2eb5de",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.6b16e259986d0074",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "58c46981dde08108": {
+    "_id": "58c46981dde08108",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e1db4a2ec37b7ba8",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

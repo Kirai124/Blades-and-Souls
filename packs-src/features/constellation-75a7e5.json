@@ -1,0 +1,36 @@
+{
+ "_id": "75a7e510e280c4ec",
+ "_key": "!items!75a7e510e280c4ec",
+ "name": "Constellation",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-the-moving-star-constellation",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per short rest, you appear at up to four places within 60 feet and cast the same Technique of up to Rank 4 from each of them. You pay once. Each creature can only be affected once.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of the Moving Star",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

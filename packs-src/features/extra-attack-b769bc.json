@@ -1,0 +1,36 @@
+{
+ "_id": "b769bcc4854b048f",
+ "_key": "!items!b769bcc4854b048f",
+ "name": "Extra Attack",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-extra-attack",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 5, you attack twice when you take the Attack action. This rises to three times at level 11 and four times at level 17.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

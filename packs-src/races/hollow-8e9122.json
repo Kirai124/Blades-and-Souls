@@ -1,0 +1,445 @@
+{
+ "_id": "8e9122d3b2d29a4f",
+ "_key": "!items!8e9122d3b2d29a4f",
+ "name": "Hollow",
+ "type": "race",
+ "img": "systems/blades-and-souls/assets/races/hollow.webp",
+ "system": {
+  "identifier": "hollow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>I remember my name. I remember yours too. Please do not come closer. I am still hungry.</p>\n<p>When a soul stays behind for too long, despair eats a hole into it. What is left grows a mask, forgets its name and starts to devour others. That is a Hollow. But sometimes the mask breaks before the change is complete.</p>\n<h4>The Fractured</h4>\n<p>As a player, you are not a mindless monster and not a finished Arrancar. You are <strong>Fractured</strong>: your mask broke while it was still growing. You kept your mind, your memories and a mostly human body. A piece of the mask still sticks to your face, and there is a hole somewhere in your chest, your throat or your stomach.</p>\n<p>You are not stronger than the rest of your group. All the power of a Menos lies ahead of you, and you grow into it step by step, without ever turning into a giant beast.</p>\n<h4>How One Awakens</h4>\n<p>You die in a place where the worlds touch each other. The change that normally takes months happens in seconds. Then something cuts it short: a rift, a friend's voice, or a blade that hits the mask instead of you.</p>\n<h4>A Hollow in Soul Society</h4>\n<p>To every Soul Reaper you smell like the enemy. You can hide it with <strong>Reiatsu Control</strong>, wear a special cloak, or find someone important who protects you. If you are caught, they will lock you away deep under the city. It might be the best thing that ever happened to you, depending on <strong>who sits in the next cell</strong>.</p>",
+   "chat": ""
+  },
+  "movement": {
+   "speeds": {
+    "walk": "30"
+   },
+   "units": "ft",
+   "hover": false,
+   "ignoredDifficultTerrain": []
+  },
+  "type": {
+   "value": "humanoid",
+   "subtype": "Hollow",
+   "custom": ""
+  },
+  "advancement": {
+   "95be3edc1b010465": {
+    "_id": "95be3edc1b010465",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 0,
+    "title": "Ability Scores",
+    "hint": "One score +2, a different one +1."
+   },
+   "23c8d0b5a43d2625": {
+    "_id": "23c8d0b5a43d2625",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "languages:standard:common",
+      "languages:standard:aullido"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Languages",
+    "hint": "The common tongue of souls and your own."
+   },
+   "794e0b835d8525c2": {
+    "_id": "794e0b835d8525c2",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "skills:*"
+       ]
+      }
+     ],
+     "grants": [
+      "skills:sse"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Skills",
+    "hint": ""
+   },
+   "fe785bf8ee1ec1c1": {
+    "_id": "fe785bf8ee1ec1c1",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.07ee33a1e4b0c82c",
+       "optional": false,
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.910c51fc67e84d49",
+       "optional": false,
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.573910cd011d88e4",
+       "optional": false,
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.fe8865610009bea4",
+       "optional": false,
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e86e009e93b3ef4a",
+       "optional": false,
+       "sort": 4
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.aac1746eb088e9c9",
+       "optional": false,
+       "sort": 5
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.techniques.Item.29c7c2dc32825462",
+       "optional": false,
+       "sort": 6
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Traits",
+    "hint": ""
+   },
+   "dd179421f132238b": {
+    "_id": "dd179421f132238b",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.equipment.Item.bbfb03831a6f268a",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Spirit Weapon",
+    "hint": "Shape it in the Soul Forge."
+   },
+   "b0dbe8eb18c3e522": {
+    "_id": "b0dbe8eb18c3e522",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      },
+      "7": {
+       "count": 1,
+       "replacement": false
+      },
+      "14": {
+       "count": 1,
+       "replacement": false
+      },
+      "20": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.68956a5f15e56856",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.42ec6c2d8a21d798",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.b3e06370d04a0979",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.0fb49012206320e4",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1d1a663e4b42fa1c",
+       "sort": 4
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.de6a9430e13a79d9",
+       "sort": 5
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.96470e7954b04665",
+       "sort": 6
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.2684972654533ffe",
+       "sort": 7
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.d79b11d414f85fb5",
+       "sort": 8
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "Mutations",
+    "hint": ""
+   },
+   "62aede57cf03b178": {
+    "_id": "62aede57cf03b178",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.65e5de54dda63732",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 4,
+    "title": "Tier 2: Weight of a Gillian",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "26a440bb13106b17": {
+    "_id": "26a440bb13106b17",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.27a8969a0fda6264",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Tier 3: Will of an Adjuchas",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "22eda4dce53c6700": {
+    "_id": "22eda4dce53c6700",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1f2e31db97142227",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 11,
+    "title": "Tier 4: Arrancar",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "3261de4a2f681c99": {
+    "_id": "3261de4a2f681c99",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.58145b8ab0fc9699",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 14,
+    "title": "Tier 5: Core of a Vasto Lorde",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "704e79a9e1d64d70": {
+    "_id": "704e79a9e1d64d70",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.5a27e4dce7e879ad",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 17,
+    "title": "Tier 6: Second Stage",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "15db7d471052c135": {
+    "_id": "15db7d471052c135",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8eb1e57d0f09c814",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 20,
+    "title": "Tier 7: Ruler of the White Desert",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "ceadb7d8169f8223": {
+    "_id": "ceadb7d8169f8223",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 4,
+    "title": "New Tier: 2",
+    "hint": "One score +2, a different one +1."
+   },
+   "696a7946c300202d": {
+    "_id": "696a7946c300202d",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 7,
+    "title": "New Tier: 3",
+    "hint": "One score +2, a different one +1."
+   },
+   "c3de623a197f9b58": {
+    "_id": "c3de623a197f9b58",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 11,
+    "title": "New Tier: 4",
+    "hint": "One score +2, a different one +1."
+   },
+   "5aa186711219c45b": {
+    "_id": "5aa186711219c45b",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 14,
+    "title": "New Tier: 5",
+    "hint": "One score +2, a different one +1."
+   },
+   "8dd411a8044f41e5": {
+    "_id": "8dd411a8044f41e5",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 17,
+    "title": "New Tier: 6",
+    "hint": "One score +2, a different one +1."
+   },
+   "3b3957c89cde26a7": {
+    "_id": "3b3957c89cde26a7",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 20,
+    "title": "New Tier: 7",
+    "hint": "One score +2, a different one +1."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "ecdbd2a6be65a8c0",
+ "flags": {
+  "blades-and-souls": {
+   "race": "hollow"
+  }
+ }
+}

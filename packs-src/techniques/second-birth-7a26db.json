@@ -1,0 +1,49 @@
+{
+ "_id": "7a26db652371cc7a",
+ "_key": "!items!7a26db652371cc7a",
+ "name": "Second Birth",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/healing.svg",
+ "system": {
+  "identifier": "second-birth",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You rebuild a body from what is left of it. The target regains all of its Hit Points, all conditions end, and lost limbs grow back. This can be the first step to healing a <strong>Lasting Wound</strong> (Chapter 11).</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "healing",
+  "activation": "special",
+  "time": "1 minute",
+  "range": "Touch",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dede686222a0254b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

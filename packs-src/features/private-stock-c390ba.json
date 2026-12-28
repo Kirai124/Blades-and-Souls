@@ -1,0 +1,36 @@
+{
+ "_id": "c390ba441acbf1af",
+ "_key": "!items!c390ba441acbf1af",
+ "name": "Private Stock",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-mad-chemist-private-stock",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>After each long rest, you prepare a number of doses equal to your Proficiency Bonus. As a Bonus Action, you use one on yourself, on a creature you touch or on your weapon for the next hit.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Mad Chemist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

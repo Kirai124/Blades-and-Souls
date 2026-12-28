@@ -1,0 +1,35 @@
+{
+ "_id": "f6fcbc72e086d37e",
+ "_key": "!items!f6fcbc72e086d37e",
+ "name": "Iron Lungs",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "iron-lungs",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your maximum Stamina increases by 3, and by 1 more at Tiers 3, 5 and 7.</p>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

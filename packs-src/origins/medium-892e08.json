@@ -1,0 +1,102 @@
+{
+ "_id": "892e087dc1642ab8",
+ "_key": "!items!892e087dc1642ab8",
+ "name": "Medium",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "medium",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You have always seen them. You stopped telling people.</em></p><ul><li><strong>Skills:</strong> Spirit Sense, Insight</li><li><strong>Tool or knowledge:</strong> Séances, charms and prayers</li><li><strong>Feat:</strong> Blind Fighter or Steady Mind</li><li><strong>Things:</strong> A bundle of incense, a list of names, headphones without music</li></ul><p><strong>They Talk to Me.</strong> Lost souls trust you at once. You can see and hear spirits even at level 0, and each soul you help tells you one useful thing.</p><p><em>Which ghost has been with you the longest?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "f88cb924f4ff618e": {
+    "_id": "f88cb924f4ff618e",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ins",
+      "skills:sse"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "4f7cc22f1a6a9d3e": {
+    "_id": "4f7cc22f1a6a9d3e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.90bdefd1b2d194df",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "5f6c906a1153bf2c": {
+    "_id": "5f6c906a1153bf2c",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.de581573c4c6e070",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3ec418feeeae43c7",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Séances, charms and prayers"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "73fe2baffa29f188",
+ "_key": "!items!73fe2baffa29f188",
+ "name": "Eye of the Storm",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-the-storm-eye-of-the-storm",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your weapon attacks score a critical hit on a roll of 19 or 20.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of the Storm",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

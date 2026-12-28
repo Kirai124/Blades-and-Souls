@@ -1,0 +1,36 @@
+{
+ "_id": "96137dc1d08a1fc5",
+ "_key": "!items!96137dc1d08a1fc5",
+ "name": "One Strike",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "blade-master-one-strike",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 20, once per long rest, you announce a single weapon attack as your Action. It hits, it is a critical hit, and nothing can reduce its damage. You deal four additional weapon dice.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

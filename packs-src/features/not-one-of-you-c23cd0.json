@@ -1,0 +1,36 @@
+{
+ "_id": "c23cd0d850317229",
+ "_key": "!items!c23cd0d850317229",
+ "name": "Not One of You",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-shelter-not-one-of-you",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, for 1 minute, allies in your circle cannot drop below 1 Hit Point. The effect ends for everyone if you leave the fight or fall.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Shelter",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

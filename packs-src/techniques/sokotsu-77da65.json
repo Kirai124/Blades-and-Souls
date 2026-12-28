@@ -1,0 +1,51 @@
+{
+ "_id": "77da652cb314e26f",
+ "_key": "!items!77da652cb314e26f",
+ "name": "Sokotsu",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "sokotsu",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Both fists at once. The hit deals <strong>8d8</strong> extra damage and ignores Hierro. The target is Launched 60 feet, or half as far with a successful Strength save.</p>",
+   "chat": ""
+  },
+  "rank": 5,
+  "list": "unarmed",
+  "activation": "hit",
+  "time": "Part of a hit",
+  "range": "Unarmed",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "str",
+  "half": false,
+  "damage": "8d8",
+  "damageType": "bludgeoning",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "launched"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": true,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

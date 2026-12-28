@@ -1,0 +1,37 @@
+{
+ "_id": "6e2453d7b1c85f4d",
+ "_key": "!items!6e2453d7b1c85f4d",
+ "name": "The Hat of the Man Who Left",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "the-hat-of-the-man-who-left",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>A striped hat</em></p>\n<p>Once per session, you can ask your GM: <em>\"What would he have prepared?\"</em> You receive a hint or a small object that helps.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

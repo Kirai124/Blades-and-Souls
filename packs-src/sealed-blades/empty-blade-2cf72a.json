@@ -1,0 +1,105 @@
+{
+ "_id": "2cf72a7fc4e029e4",
+ "_key": "!items!2cf72a7fc4e029e4",
+ "name": "Empty Blade",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/sealed.svg",
+ "system": {
+  "identifier": "empty-blade",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A vessel without a name. Seal a Hollow in it and open the <strong>Sealed Blade</strong> window: Form, Aspect, Effects, will and Hunger.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": 1,
+  "type": {
+   "value": "martialM",
+   "baseItem": ""
+  },
+  "properties": [
+   "fin",
+   "ver",
+   "mgc"
+  ],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 8,
+    "types": [
+     "slashing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {
+    "number": 1,
+    "denomination": 10,
+    "types": [
+     "slashing"
+    ]
+   }
+  },
+  "range": {
+   "value": null,
+   "long": null,
+   "reach": 5,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "forge": {
+    "kind": "sealed",
+    "race": "",
+    "form": "katana",
+    "bladeTier": 1,
+    "loyalty": 1,
+    "hunger": 0
+   }
+  }
+ }
+}

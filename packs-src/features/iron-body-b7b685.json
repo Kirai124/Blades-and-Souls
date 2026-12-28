@@ -1,0 +1,36 @@
+{
+ "_id": "b7b68511cbdfa1c0",
+ "_key": "!items!b7b68511cbdfa1c0",
+ "name": "Iron Body",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-iron-body",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>While you wear no armor, you can use Constitution instead of Dexterity for your Armor Class.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

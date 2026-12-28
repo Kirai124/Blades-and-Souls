@@ -1,0 +1,51 @@
+{
+ "_id": "503cfaf4dcf97746",
+ "_key": "!items!503cfaf4dcf97746",
+ "name": "#9 Horin",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "9-horin",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A glowing thread catches the target. Strength save, or you pull it up to 30 feet in any direction and it falls prone.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "bakudo",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "30 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "str",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "prone"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

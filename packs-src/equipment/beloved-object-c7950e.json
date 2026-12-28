@@ -1,0 +1,94 @@
+{
+ "_id": "c7950eed88a928f4",
+ "_key": "!items!c7950eed88a928f4",
+ "name": "Beloved Object",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/object.svg",
+ "system": {
+  "identifier": "beloved-object",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The thing you would save from a fire. Open the <strong>Soul Forge</strong> to shape it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "equipped": true,
+  "proficient": 1,
+  "type": {
+   "value": "martialR",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 6,
+    "types": [
+     "piercing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {}
+  },
+  "range": {
+   "value": 60,
+   "long": 180,
+   "reach": null,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "ranged",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": "11e1cb698523b25f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "forge": {
+    "kind": "spirit",
+    "race": "fullbringer",
+    "form": "pistol"
+   }
+  }
+ }
+}

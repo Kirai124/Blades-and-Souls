@@ -1,0 +1,35 @@
+{
+ "_id": "bca9378d9d618ae8",
+ "_key": "!items!bca9378d9d618ae8",
+ "name": "Silent (1 Point)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "spirit-caster-silent-1-point",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Nobody notices that you are casting. The Technique cannot be answered with a Clash.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": "shaping"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "63f2451ee4504517",
+ "flags": {
+  "blades-and-souls": {
+   "category": "shaping"
+  }
+ }
+}

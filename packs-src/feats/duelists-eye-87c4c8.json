@@ -1,0 +1,35 @@
+{
+ "_id": "87c4c84e45611f1b",
+ "_key": "!items!87c4c84e45611f1b",
+ "name": "Duelist's Eye",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "duelists-eye",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>You have +2 on <strong>Clash Checks</strong>.</li><li>When you win a Clash, you regain 1 Stamina.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

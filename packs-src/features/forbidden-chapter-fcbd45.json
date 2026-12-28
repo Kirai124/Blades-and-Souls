@@ -1,0 +1,36 @@
+{
+ "_id": "fcbd4534ee8c2eaf",
+ "_key": "!items!fcbd4534ee8c2eaf",
+ "name": "Forbidden Chapter",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-forbidden-chapter",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 20, once per short rest, you cast two Techniques with a single Action. You pay for both.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

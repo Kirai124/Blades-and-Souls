@@ -1,0 +1,51 @@
+{
+ "_id": "b3d17fcae5b7d6b1",
+ "_key": "!items!b3d17fcae5b7d6b1",
+ "name": "#99 Bankin",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "99-bankin",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The second half of the last Bakudo has three songs. You need your Action on three turns in a row against the same target, and you pay only once. <strong>1st:</strong> Cloth covers it. Dexterity save, or it is Bound. <strong>2nd:</strong> Bolts pierce the cloth for <strong>8d8</strong> damage. <strong>3rd:</strong> A block of iron falls. <strong>24d8 bludgeoning</strong> damage, no save if it is still Bound.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "120 feet",
+  "duration": "3 rounds (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "dex",
+  "half": false,
+  "damage": "24d8",
+  "damageType": "bludgeoning",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "bound"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": "1st turn: Bound. 2nd turn: 8d8. 3rd turn: 24d8."
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

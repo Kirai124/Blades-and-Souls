@@ -1,0 +1,35 @@
+{
+ "_id": "4b0c115bb9e859b1",
+ "_key": "!items!4b0c115bb9e859b1",
+ "name": "Zanjutsu (Sword)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "art-zanjutsu",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You gain +1 to attack rolls with your Zanpakuto, and its damage die is one step higher.</p>",
+   "chat": ""
+  },
+  "requirements": "The Four Arts",
+  "type": {
+   "value": "race",
+   "subtype": "art"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "art"
+  }
+ }
+}

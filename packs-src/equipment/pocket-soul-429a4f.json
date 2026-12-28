@@ -1,0 +1,36 @@
+{
+ "_id": "429a4f9539c87a70",
+ "_key": "!items!429a4f9539c87a70",
+ "name": "Pocket soul",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "pocket-soul",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A candy with a temporary soul. It takes care of your body while you are gone. Choose its personality. You will regret it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

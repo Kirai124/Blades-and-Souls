@@ -1,0 +1,35 @@
+{
+ "_id": "0ba0ab4fe276389a",
+ "_key": "!items!0ba0ab4fe276389a",
+ "name": "The Other Side",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-child-of-the-shadows-the-other-side",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, you step into your own shadow and come out of another one within 60 feet.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Child of the Shadows",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

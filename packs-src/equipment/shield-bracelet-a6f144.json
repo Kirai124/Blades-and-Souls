@@ -1,0 +1,36 @@
+{
+ "_id": "a6f144a8d3f8bfa7",
+ "_key": "!items!a6f144a8d3f8bfa7",
+ "name": "Shield bracelet",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "shield-bracelet",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per combat, as a Reaction, you gain +5 to your Armor Class against one attack.</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool"
+  }
+ }
+}

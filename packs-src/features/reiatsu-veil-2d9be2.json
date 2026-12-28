@@ -1,0 +1,36 @@
+{
+ "_id": "2d9be211ad9e53f0",
+ "_key": "!items!2d9be211ad9e53f0",
+ "name": "Reiatsu Veil",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-reiatsu-veil",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your energy surrounds you like a second skin. While you wear no armor, you can use your Spirit modifier instead of Dexterity for your Armor Class.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "_id": "cdb7c6e93d8b273e",
+ "_key": "!items!cdb7c6e93d8b273e",
+ "name": "Musician",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "musician",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You hear things that others only see.</em></p><ul><li><strong>Skills:</strong> Performance, Insight</li><li><strong>Tool or knowledge:</strong> Two instruments</li><li><strong>Feat:</strong> Loud Heart or Fate Likes You</li><li><strong>Things:</strong> Your instrument, a notebook, a ticket for a concert that never took place</li></ul><p><strong>The Right Note.</strong> During a short rest, you can play something. Everyone who listens regains 1 additional Stamina.</p><p><em>Which song can you no longer play?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "b2c9c125f500d391": {
+    "_id": "b2c9c125f500d391",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ins",
+      "skills:prf"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "c89b0da11cc90447": {
+    "_id": "c89b0da11cc90447",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.58fd8358aab46ad7",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "51584e88ea281d7f": {
+    "_id": "51584e88ea281d7f",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3b24fa96aab881fe",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.658144ebdb274a19",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Two instruments"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "c0ef99ff20f1be6e",
+ "_key": "!items!c0ef99ff20f1be6e",
+ "name": "Knee",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "system": {
+  "identifier": "marksman-shot-knee",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Strength save or it falls prone</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": "calledShot"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6a63e14d9c79c47c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "calledShot"
+  }
+ }
+}

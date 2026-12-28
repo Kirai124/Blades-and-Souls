@@ -1,0 +1,35 @@
+{
+ "_id": "7e5076d442087d3c",
+ "_key": "!items!7e5076d442087d3c",
+ "name": "Deep Places",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-forest-dweller-deep-places",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You see 60 feet in complete darkness and always know how far below the surface you are.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Forest Dweller",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

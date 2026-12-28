@@ -1,0 +1,102 @@
+{
+ "_id": "305399dd89e17dac",
+ "_key": "!items!305399dd89e17dac",
+ "name": "Soldat",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "soldat",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>They gave you a uniform, a number and a reason.</em></p><ul><li><strong>Skills:</strong> Athletics, Intimidation</li><li><strong>Tool or knowledge:</strong> Marching, maps and medals</li><li><strong>Feat:</strong> Stand Your Ground or Iron Lungs</li><li><strong>Things:</strong> White uniform, silver button, field ration</li></ul><p><strong>As One.</strong> If you repeat the last action of an ally, for example an attack against the same target, you have +2 on the roll. This works once per round.</p><p><em>Whom did you leave behind in the formation?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "52ed9db2a464d339": {
+    "_id": "52ed9db2a464d339",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ath",
+      "skills:itm"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "46628a6a51bfd7c1": {
+    "_id": "46628a6a51bfd7c1",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.d0150f775e453e7c",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "851679c3cf26970e": {
+    "_id": "851679c3cf26970e",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f0821e2bdb1aeba8",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f6fcbc72e086d37e",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "dad3498b668d0132",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Wandenreich Origins",
+   "tool": "Marching, maps and medals"
+  }
+ }
+}

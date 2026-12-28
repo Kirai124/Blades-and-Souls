@@ -1,0 +1,35 @@
+{
+ "_id": "9e7e525533924a4f",
+ "_key": "!items!9e7e525533924a4f",
+ "name": "Disease: Laughing Fever",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-laughing-fever",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 13. From bad jokes and worse mushrooms</em></p>\n<p>When something frightening happens, you laugh. Charisma checks in serious situations have disadvantage. After three failures, you laugh in your sleep, and somebody laughs back.</p>\n<p><strong>Cure:</strong> Cry. It has to be real.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

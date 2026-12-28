@@ -1,0 +1,36 @@
+{
+ "_id": "0075b613ea37e6c5",
+ "_key": "!items!0075b613ea37e6c5",
+ "name": "Sticky sandals",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "sticky-sandals",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can walk on walls and ceilings without Spirit Footing.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "ab268778dcd690fb",
+ "_key": "!items!ab268778dcd690fb",
+ "name": "Deep jewel",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "deep-jewel",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your maximum Reiryoku is 15 higher.</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool",
+   "bonus": {
+    "reiryoku": 15
+   }
+  }
+ }
+}

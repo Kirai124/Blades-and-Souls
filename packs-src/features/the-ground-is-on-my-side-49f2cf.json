@@ -1,0 +1,37 @@
+{
+ "_id": "49f2cf2f76863e58",
+ "_key": "!items!49f2cf2f76863e58",
+ "name": "The Ground Is on My Side",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "fullbringer-evolution-3",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The souls of the things around you take your side. At the start of combat, choose an area of 20 feet around a point within 60 feet. It is difficult terrain for your enemies, and you and your allies have half cover inside it. You can move the area as a Bonus Action.</p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer, Tier 3",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 7,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e5bb1f2952f14a67",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "fullbringer",
+   "tier": 3
+  }
+ }
+}

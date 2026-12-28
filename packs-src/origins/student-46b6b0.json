@@ -1,0 +1,102 @@
+{
+ "_id": "46b6b065af17163a",
+ "_key": "!items!46b6b065af17163a",
+ "name": "Student",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "student",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You had a test on Monday.</em></p><ul><li><strong>Skills:</strong> History, Investigation</li><li><strong>Tool or knowledge:</strong> One school subject you are really good at</li><li><strong>Feat:</strong> Quick Learner or Jack of All Trades</li><li><strong>Things:</strong> School bag, phone, a lunch box somebody made for you</li></ul><p><strong>Group Work.</strong> When you help someone with a skill check, they add your Proficiency Bonus to the result instead of gaining advantage, if this is better.</p><p><em>Who still saves a seat for you?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "480f39e38b9b5458": {
+    "_id": "480f39e38b9b5458",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:his",
+      "skills:inv"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "80481458c6ad6709": {
+    "_id": "80481458c6ad6709",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.3c1857640da3f67c",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "6a65cd82a2590b1f": {
+    "_id": "6a65cd82a2590b1f",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.87119f04150f0599",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.e4a02daf1adb19ca",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "One school subject you are really good at"
+  }
+ }
+}

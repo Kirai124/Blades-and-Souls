@@ -1,0 +1,12 @@
+{
+ "_id": "b5475d40d0126332",
+ "_key": "!folders!b5475d40d0126332",
+ "name": "Poisons",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 6000,
+ "color": null,
+ "folder": null,
+ "description": "",
+ "flags": {}
+}

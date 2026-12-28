@@ -1,0 +1,35 @@
+{
+ "_id": "389b5eadbad5b380",
+ "_key": "!items!389b5eadbad5b380",
+ "name": "Read the Seal",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-kido-corps-acolyte-read-the-seal",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you touch a barrier or a seal, you learn how strong it is, how old it is and how its creator felt.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Kido Corps Acolyte",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

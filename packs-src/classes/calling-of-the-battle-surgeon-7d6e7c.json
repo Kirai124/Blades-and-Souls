@@ -1,0 +1,114 @@
+{
+ "_id": "7d6e7c5bcd7d30dd",
+ "_key": "!items!7d6e7c5bcd7d30dd",
+ "name": "Calling of the Battle Surgeon",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "calling-of-the-battle-surgeon",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Offense: healing starts with a clean cut</em></p><ul><li><strong>3: Scalpel.</strong> You are proficient with all weapons and use your Spirit Ability for weapon attacks. When you use <strong>Healing Hands</strong> as a Bonus Action, your next weapon hit this turn deals extra damage equal to your level.</li><li><strong>7: Second Incision.</strong> You attack twice when you take the Attack action, and three times from level 14.</li><li><strong>13: Blood for Blood.</strong> Half of the damage you deal with Reverse Flow flows back into your Vital Pool.</li><li><strong>18: Nobody Saw Me Smile.</strong> Once per long rest, for 1 minute, Reverse Flow has no limit per turn, and you heal yourself for half of the damage it deals.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "medic",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "62bfcabac14d9117": {
+    "_id": "62bfcabac14d9117",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.dee2c3d7c86b5e95",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "61b69e61c4a3cbe9": {
+    "_id": "61b69e61c4a3cbe9",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e4d7bddc7b070c9a",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "c327dc61d0c49811": {
+    "_id": "c327dc61d0c49811",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.87731b04f45d56f6",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "ba3728a7b9007039": {
+    "_id": "ba3728a7b9007039",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.a0dd5770cda30f81",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

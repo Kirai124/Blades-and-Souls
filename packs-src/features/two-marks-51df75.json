@@ -1,0 +1,36 @@
+{
+ "_id": "51df757534e3c00b",
+ "_key": "!items!51df757534e3c00b",
+ "name": "Two Marks",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "marksman-two-marks",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 14, you can have two Marks at the same time.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

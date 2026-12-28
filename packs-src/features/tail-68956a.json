@@ -1,0 +1,35 @@
+{
+ "_id": "68956a5f15e56856",
+ "_key": "!items!68956a5f15e56856",
+ "name": "Tail",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "system": {
+  "identifier": "mutation-tail",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Reach of 10 feet, 1d8 damage. You can use it for Extra Strike</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "mutation"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "592520c9742e2ace",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mutation"
+  }
+ }
+}

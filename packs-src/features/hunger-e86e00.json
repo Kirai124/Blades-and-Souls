@@ -1,0 +1,36 @@
+{
+ "_id": "e86e009e93b3ef4a",
+ "_key": "!items!e86e009e93b3ef4a",
+ "name": "Hunger",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "hollow-hunger",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The first time in each combat that you drop below a quarter of your Hit Points, make a Wisdom saving throw (DC 10 + your Tier). On a failure, you are <strong>Berserk</strong> until the end of your next turn. If an ally within 30 feet calls you by your human name, you have advantage.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "hollow"
+  }
+ }
+}

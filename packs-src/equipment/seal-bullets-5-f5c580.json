@@ -1,0 +1,35 @@
+{
+ "_id": "f5c580be9bd92ee3",
+ "_key": "!items!f5c580be9bd92ee3",
+ "name": "Seal bullets (5)",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "seal-bullets-5",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A hit also costs the target 3 Reiryoku</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 60,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "ammo",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "e1949a7d1b6595ab",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

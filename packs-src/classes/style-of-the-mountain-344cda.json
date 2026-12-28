@@ -1,0 +1,114 @@
+{
+ "_id": "344cda2d9ffe9745",
+ "_key": "!items!344cda2d9ffe9745",
+ "name": "Style of the Mountain",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "style-of-the-mountain",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Defense: let them come</em></p><ul><li><strong>3: Rooted.</strong> You cannot be moved, Launched or knocked prone against your will. Your maximum Hit Points increase by your level.</li><li><strong>7: Human Shield.</strong> <strong>Intercept</strong> costs you no Stamina. You take only half damage from the attack you catch.</li><li><strong>13: Give It Back.</strong> When a melee attack damages you, you can use your Reaction to make one unarmed strike against the attacker. If you hit, you can use your Finisher.</li><li><strong>18: Unmovable.</strong> Once per long rest, for 1 minute, you ignore the first 5 damage per Tier of every attack and Technique.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "brawler",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "96d2d129f9a1823f": {
+    "_id": "96d2d129f9a1823f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.565ed1feb2aa6dd8",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "0e71b64f768fed7d": {
+    "_id": "0e71b64f768fed7d",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.390275bba6a65f9c",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "dc790424dc8f49b8": {
+    "_id": "dc790424dc8f49b8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4d44cd4fc0c323e3",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "e863ffb0a4dc90e2": {
+    "_id": "e863ffb0a4dc90e2",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.872c86407dfc7670",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

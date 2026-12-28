@@ -1,0 +1,35 @@
+{
+ "_id": "5f7fd3238fc4ab6c",
+ "_key": "!items!5f7fd3238fc4ab6c",
+ "name": "Final Draw (3 Edge)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "blade-master-final-draw-3-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You make this attack with advantage. If it hits, it is a critical hit. You can use this Form once per combat.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": "swordForm"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "91ea1877d5c2d0fc",
+ "flags": {
+  "blades-and-souls": {
+   "category": "swordForm"
+  }
+ }
+}

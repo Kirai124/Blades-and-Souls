@@ -1,0 +1,35 @@
+{
+ "_id": "0fd96c911744117f",
+ "_key": "!items!0fd96c911744117f",
+ "name": "Wound: Pierced Soul Sleep",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-pierced-soul-sleep",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The organ that creates your power is damaged. Your maximum Reiryoku is halved, and you cannot use <em>Draw Breath</em></p><p>Only somebody with the same scar knows how to breathe correctly</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

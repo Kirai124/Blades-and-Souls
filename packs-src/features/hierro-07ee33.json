@@ -1,0 +1,36 @@
+{
+ "_id": "07ee33a1e4b0c82c",
+ "_key": "!items!07ee33a1e4b0c82c",
+ "name": "Hierro",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "hollow-hierro",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your skin is as hard as iron. Whenever you take damage from a weapon or an unarmed strike, reduce it by <strong>twice your Tier</strong>. Apply this before the Gap.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "hollow"
+  }
+ }
+}

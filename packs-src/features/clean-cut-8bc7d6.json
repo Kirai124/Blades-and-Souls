@@ -1,0 +1,36 @@
+{
+ "_id": "8bc7d6113c79ca45",
+ "_key": "!items!8bc7d6113c79ca45",
+ "name": "Clean Cut",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-clean-cut",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 6, you can spend points from your pool to end a condition with a touch:</p>\n<table><thead><tr><th>Cost</th><th>Condition</th></tr></thead><tbody><tr><td>5</td><td>Bound, Staggered, blinded, poisoned</td></tr><tr><td>10</td><td>Pressured, Crushed, paralyzed, Berserk</td></tr><tr><td>40</td><td>Soul-Wounded. This takes 10 minutes</td></tr></tbody></table>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

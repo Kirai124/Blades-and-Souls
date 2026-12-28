@@ -1,0 +1,12 @@
+{
+ "_id": "21d473f6b970cf74",
+ "_key": "!folders!21d473f6b970cf74",
+ "name": "Medicine",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 3000,
+ "color": null,
+ "folder": null,
+ "description": "",
+ "flags": {}
+}

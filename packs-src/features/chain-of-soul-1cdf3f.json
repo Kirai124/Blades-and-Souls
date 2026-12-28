@@ -1,0 +1,35 @@
+{
+ "_id": "1cdf3ff332dbc1b0",
+ "_key": "!items!1cdf3ff332dbc1b0",
+ "name": "Chain of Soul",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "system": {
+  "identifier": "marksman-shot-chain-of-soul",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It cannot use Draw Breath, and its next Technique costs 5 more Reiryoku</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": "calledShot"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6a63e14d9c79c47c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "calledShot"
+  }
+ }
+}

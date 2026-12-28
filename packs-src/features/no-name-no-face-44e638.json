@@ -1,0 +1,35 @@
+{
+ "_id": "44e63856243b359e",
+ "_key": "!items!44e63856243b359e",
+ "name": "No Name, No Face",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-shadow-of-the-second-no-name-no-face",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>If you do not want to be recognized, people only remember that somebody was there.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Shadow of the Second",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "26f386105e578efe",
+ "_key": "!items!26f386105e578efe",
+ "name": "Smelling salts",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "system": {
+  "identifier": "smelling-salts",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>One creature at 0 Hit Points wakes up with 1 Hit Point</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 20,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

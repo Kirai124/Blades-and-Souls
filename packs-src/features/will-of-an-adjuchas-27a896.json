@@ -1,0 +1,37 @@
+{
+ "_id": "27a8969a0fda6264",
+ "_key": "!items!27a8969a0fda6264",
+ "name": "Will of an Adjuchas",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "hollow-evolution-3",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You have silenced the other voices. When you succeed on the saving throw against <strong>Hunger</strong>, you gain a Current Tier increase of 1 until the end of your next turn instead of losing control. You also gain a <strong>Mutation</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 3",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 7,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "hollow",
+   "tier": 3
+  }
+ }
+}

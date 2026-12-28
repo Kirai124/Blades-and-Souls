@@ -1,0 +1,39 @@
+{
+ "_id": "74b8e3b657d1b1e2",
+ "_key": "!items!74b8e3b657d1b1e2",
+ "name": "Strong healing salve",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "system": {
+  "identifier": "strong-healing-salve",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 6d8 + 5 Hit Points</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 150,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "hp": "6d8 + 5"
+   }
+  }
+ }
+}

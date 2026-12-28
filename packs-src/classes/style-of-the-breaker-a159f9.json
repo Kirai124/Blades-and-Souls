@@ -1,0 +1,114 @@
+{
+ "_id": "a159f9733c98326a",
+ "_key": "!items!a159f9733c98326a",
+ "name": "Style of the Breaker",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "style-of-the-breaker",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Offense: everything has a weak point</em></p><ul><li><strong>3: Crack.</strong> When you use your Finisher, the target loses 2 Armor Class until the end of your next turn.</li><li><strong>7: Bone and Blade.</strong> Your unarmed strikes ignore resistance and Hierro. You deal double damage to walls, barriers and objects.</li><li><strong>13: Chain Launch.</strong> You can use <strong>Pursue</strong> twice per turn. The second time costs no Bonus Action.</li><li><strong>18: One Hit.</strong> Once per short rest, your Finisher deals its maximum damage instead of rolling.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "brawler",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "be7cf39ec1f4d107": {
+    "_id": "be7cf39ec1f4d107",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.97006bf37ea5fd10",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "dfe66f0929ff2b20": {
+    "_id": "dfe66f0929ff2b20",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.da0b48b41f7b893b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "3053370e24810b3a": {
+    "_id": "3053370e24810b3a",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.786a362248b4bd47",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "717b011070da8729": {
+    "_id": "717b011070da8729",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4d2db7362d07d4b4",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

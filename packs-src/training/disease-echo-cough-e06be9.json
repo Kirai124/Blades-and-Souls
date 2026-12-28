@@ -1,0 +1,35 @@
+{
+ "_id": "e06be93248928e11",
+ "_key": "!items!e06be93248928e11",
+ "name": "Disease: Echo Cough",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-echo-cough",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 12. Contagious</em></p>\n<p>Everything you say is repeated, a moment later and louder. You have disadvantage on Stealth, and all of your secrets have problems.</p>\n<p><strong>Cure:</strong> Do not speak for one whole day.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

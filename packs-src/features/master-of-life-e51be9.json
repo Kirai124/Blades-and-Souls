@@ -1,0 +1,36 @@
+{
+ "_id": "e51be9492d7fd617",
+ "_key": "!items!e51be9492d7fd617",
+ "name": "Master of Life",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-master-of-life",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 20, your Vital Pool refills completely after a short rest. Allies within 30 feet do not have to make death saving throws. They are stable, as long as you are conscious.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

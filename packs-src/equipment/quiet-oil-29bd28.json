@@ -1,0 +1,35 @@
+{
+ "_id": "29bd28b4d23cde2a",
+ "_key": "!items!29bd28b4d23cde2a",
+ "name": "Quiet oil",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "quiet-oil",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>For 10 minutes, your weapon makes no sound and no light</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 80,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "ammo",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "e1949a7d1b6595ab",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

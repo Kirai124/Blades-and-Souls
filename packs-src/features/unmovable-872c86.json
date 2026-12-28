@@ -1,0 +1,36 @@
+{
+ "_id": "872c86407dfc7670",
+ "_key": "!items!872c86407dfc7670",
+ "name": "Unmovable",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-mountain-unmovable",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, for 1 minute, you ignore the first 5 damage per Tier of every attack and Technique.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Mountain",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

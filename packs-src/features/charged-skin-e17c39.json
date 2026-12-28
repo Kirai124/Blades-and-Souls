@@ -1,0 +1,36 @@
+{
+ "_id": "e17c396b32b2f016",
+ "_key": "!items!e17c396b32b2f016",
+ "name": "Charged Skin",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-thunder-fist-charged-skin",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your Class Value becomes 3, and you learn one additional Technique. As a Bonus Action, you spend 5 Reiryoku. For 1 minute, your unarmed strikes deal an extra 1d6 lightning damage.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Thunder Fist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

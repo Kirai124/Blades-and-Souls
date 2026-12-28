@@ -1,0 +1,49 @@
+{
+ "_id": "0476c807dd18d2a6",
+ "_key": "!items!0476c807dd18d2a6",
+ "name": "Last Argument",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "last-argument",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You put everything into one punch. Make an unarmed strike with advantage. On a hit, it deals <strong>24d8 force</strong> damage instead of its normal damage, and everything in a 60-foot line behind the target breaks.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "unarmed",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Unarmed",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": true,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "24d8",
+  "damageType": "force",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

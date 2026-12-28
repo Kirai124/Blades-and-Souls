@@ -1,0 +1,114 @@
+{
+ "_id": "7c5c4c030865f749",
+ "_key": "!items!7c5c4c030865f749",
+ "name": "School of the Moving Star",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "school-of-the-moving-star",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Speed: never cast twice from the same place</em></p><ul><li><strong>3: Cast and Gone.</strong> When you cast a Technique as your Action, you can use <strong>High-Speed Step</strong> in the same moment without spending your Bonus Action.</li><li><strong>7: Open Circle.</strong> Your High-Speed Step leaves a mark where you started. Until the end of your turn, you can cast your Techniques from that place.</li><li><strong>13: Untouched.</strong> If you moved at least 20 feet on your turn, attacks against you have disadvantage until your next turn, until one hits you.</li><li><strong>18: Constellation.</strong> Once per short rest, you appear at up to four places within 60 feet and cast the same Technique of up to Rank 4 from each of them. You pay once. Each creature can only be affected once.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "spirit-caster",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "e304525f257bee49": {
+    "_id": "e304525f257bee49",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e574f03ec6e44d76",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "e7bb24787e8067ee": {
+    "_id": "e7bb24787e8067ee",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.2d003922db16939a",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "246f8142d67e2b62": {
+    "_id": "246f8142d67e2b62",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.54d88fb6b67e5edb",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "6c53826e14879535": {
+    "_id": "6c53826e14879535",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.75a7e510e280c4ec",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

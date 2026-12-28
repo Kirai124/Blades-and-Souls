@@ -1,0 +1,49 @@
+{
+ "_id": "b2425c49fd369f30",
+ "_key": "!items!b2425c49fd369f30",
+ "name": "Green Light",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/healing.svg",
+ "system": {
+  "identifier": "green-light",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The first thing every healer learns. The target regains <strong>2d8 + your Spirit modifier</strong> Hit Points.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "healing",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Touch",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "2d8 + @spirit",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dede686222a0254b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

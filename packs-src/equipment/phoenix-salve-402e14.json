@@ -1,0 +1,39 @@
+{
+ "_id": "402e14511262ac08",
+ "_key": "!items!402e14511262ac08",
+ "name": "Phoenix salve",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "system": {
+  "identifier": "phoenix-salve",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 14d8 + 10 Hit Points</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 1500,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "hp": "14d8 + 10"
+   }
+  }
+ }
+}

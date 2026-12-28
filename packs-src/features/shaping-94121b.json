@@ -1,0 +1,36 @@
+{
+ "_id": "94121bbf3a398be2",
+ "_key": "!items!94121bbf3a398be2",
+ "name": "Shaping",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-shaping",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You bend your Techniques while you cast them. You have <strong>Shaping Points</strong> as shown in the table and regain all of them after a short or long rest. You can use one Shaping per Technique.</p>\n<h4>Careful (1 Point)</h4>\n<p>Choose up to five creatures. Your Technique does not affect them.</p>\n<h4>Far (1 Point)</h4>\n<p>You double the range of the Technique. If it has a range of touch, it becomes 60 feet.</p>\n<h4>Heavy (1 Point)</h4>\n<p>If this Technique is part of a Clash, you have advantage on the Clash Check.</p>\n<h4>Piercing (1 Point)</h4>\n<p>The Technique ignores resistance and Hierro.</p>\n<h4>Silent (1 Point)</h4>\n<p>Nobody notices that you are casting. The Technique cannot be answered with a Clash.</p>\n<h4>Wide (1 Point)</h4>\n<p>You double the area of the Technique.</p>\n<h4>Stubborn (2 Points)</h4>\n<p>One target has disadvantage on its saving throw against the Technique.</p>\n<h4>Swift (2 Points)</h4>\n<p>You cast a Technique with a casting time of 1 Action as a Bonus Action.</p>\n<h4>Twin (2 Points)</h4>\n<p>A Technique that targets one creature targets a second one within range as well.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

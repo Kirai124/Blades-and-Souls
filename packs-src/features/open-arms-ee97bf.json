@@ -1,0 +1,36 @@
+{
+ "_id": "ee97bf3527a674dd",
+ "_key": "!items!ee97bf3527a674dd",
+ "name": "Open Arms",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-shelter-open-arms",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>As an Action, you create a circle of 20 feet around you. It lasts for 1 minute and moves with you. At the start of your turn, each ally in it regains Hit Points equal to your level.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Shelter",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

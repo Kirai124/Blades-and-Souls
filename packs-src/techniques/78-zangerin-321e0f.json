@@ -1,0 +1,49 @@
+{
+ "_id": "321e0f48e6bd5fce",
+ "_key": "!items!321e0f48e6bd5fce",
+ "name": "#78 Zangerin",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "78-zangerin",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Needs a blade. You cut a half circle of light in front of you. Each creature within range on this side makes a Dexterity save and takes <strong>15d8 slashing</strong> damage, or half on a success. Houses do not get a save.</p>",
+   "chat": ""
+  },
+  "rank": 5,
+  "list": "hado",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "dex",
+  "half": true,
+  "damage": "15d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "d31cddf99a060b06",
+ "_key": "!items!d31cddf99a060b06",
+ "name": "Second Edge",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-two-blades-second-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can fight with two one-handed weapons, even if they are not light. When you take the Attack action, you make one attack with your second weapon as a Bonus Action. You add your full modifier and Sharpness.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of Two Blades",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

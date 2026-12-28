@@ -1,0 +1,35 @@
+{
+ "_id": "e4a02daf1adb19ca",
+ "_key": "!items!e4a02daf1adb19ca",
+ "name": "Jack of All Trades",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "jack-of-all-trades",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>You gain proficiency in three skills or tools.</li><li>Choose one skill you are proficient in. You add your Proficiency Bonus twice.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

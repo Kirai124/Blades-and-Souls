@@ -1,0 +1,36 @@
+{
+ "_id": "64247c6ac20b713c",
+ "_key": "!items!64247c6ac20b713c",
+ "name": "Dirty Tricks",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "dirty-tricks",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Dexterity or Charisma by 1.</li><li><strong>Soul of Things</strong> also works on objects that somebody else is holding. They can make a Strength save.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "fullbringer"
+  }
+ }
+}

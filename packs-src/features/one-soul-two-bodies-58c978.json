@@ -1,0 +1,37 @@
+{
+ "_id": "58c9781902fc4963",
+ "_key": "!items!58c9781902fc4963",
+ "name": "One Soul, Two Bodies",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "soul-reaper-evolution-6",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, as a Bonus Action, your Zanpakuto spirit steps out of your Inner World and fights beside you for 1 minute. It cannot be damaged. On each of your turns, it moves up to 30 feet and makes one attack with the values of your Zanpakuto. It vanishes if you fall unconscious.</p>\n<p><em>You are ready for your <strong>final form</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper, Tier 6",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 17,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "soul-reaper",
+   "tier": 6
+  }
+ }
+}

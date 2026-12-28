@@ -1,0 +1,35 @@
+{
+ "_id": "75c66a83f85104ee",
+ "_key": "!items!75c66a83f85104ee",
+ "name": "Wound: Torn Binding Chain",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-torn-binding-chain",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your power is there, but it does not reach your body. Your Current Tier is 1 lower, and you cannot use a Second or Final Release</p><p>The two ends must be forged together again. It is as painful as it sounds</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

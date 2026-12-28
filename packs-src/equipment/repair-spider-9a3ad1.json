@@ -1,0 +1,36 @@
+{
+ "_id": "9a3ad101286df2b8",
+ "_key": "!items!9a3ad101286df2b8",
+ "name": "Repair spider",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "repair-spider",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A small mechanical spider. During a short rest, it repairs one normal object.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

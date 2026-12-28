@@ -1,0 +1,49 @@
+{
+ "_id": "9cc5215413b45983",
+ "_key": "!items!9cc5215413b45983",
+ "name": "The Still Point",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "the-still-point",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You lower your weapon and close your eyes. The first creature that attacks you before your next turn is hit by your weapon <strong>first</strong>, without a roll. It takes <strong>8d8</strong> extra damage.</p>",
+   "chat": ""
+  },
+  "rank": 5,
+  "list": "sword",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Self",
+  "duration": "1 round",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "8d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

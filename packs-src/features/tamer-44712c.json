@@ -1,0 +1,36 @@
+{
+ "_id": "44712c4c3ade9612",
+ "_key": "!items!44712c4c3ade9612",
+ "name": "Tamer",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-two-blades-tamer",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your Bonus Action attack becomes two attacks. You have advantage on all rolls to control a <strong>Sealed Blade</strong> (Chapter 9).</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of Two Blades",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

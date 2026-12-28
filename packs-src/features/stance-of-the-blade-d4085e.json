@@ -1,0 +1,36 @@
+{
+ "_id": "d4085e54c3e3b2ee",
+ "_key": "!items!d4085e54c3e3b2ee",
+ "name": "Stance of the Blade",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "blade-master-stance-of-the-blade",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You add your <strong>Sharpness</strong> to the damage of all your weapon attacks. While you hold a melee weapon and wear no armor, you can use Strength instead of Dexterity for your Armor Class.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "e72d821b98f4984c",
+ "_key": "!items!e72d821b98f4984c",
+ "name": "From the Back Room",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-shop-helper-from-the-back-room",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per session, you find a small, ordinary object that is useful right now in your pockets. It has a price tag on it.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Shop Helper",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

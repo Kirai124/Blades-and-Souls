@@ -1,0 +1,36 @@
+{
+ "_id": "8ef589aba74def03",
+ "_key": "!items!8ef589aba74def03",
+ "name": "Ceremonial Burial",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "ceremonial-burial",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Wisdom or Charisma by 1.</li><li>When you kill a Hollow or bury a lost soul, you see its last memory. All allies who witness it regain Hit Points equal to your level.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "soul-reaper"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "40a6c9c4d0563b98",
+ "_key": "!items!40a6c9c4d0563b98",
+ "name": "Step anklets",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "step-anklets",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your speed is 15 feet higher. Once per combat, <em>High-Speed Step</em> costs no Stamina.</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool",
+   "bonus": {
+    "speed": 15
+   }
+  }
+ }
+}

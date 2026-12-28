@@ -1,0 +1,36 @@
+{
+ "_id": "33fbbae26db8ae5a",
+ "_key": "!items!33fbbae26db8ae5a",
+ "name": "After the Thunder",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-destruction-after-the-thunder",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When a creature fails a saving throw against your Technique, it cannot take Reactions until the start of its next turn.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Destruction",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

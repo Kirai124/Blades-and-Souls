@@ -1,0 +1,35 @@
+{
+ "_id": "7c40a5f91c1942c1",
+ "_key": "!items!7c40a5f91c1942c1",
+ "name": "War Breath",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "war-breath",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>You can use <strong>Draw Breath</strong> two more times per long rest.</li><li>Once per short rest, you can use it as a <strong>Bonus Action</strong>.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

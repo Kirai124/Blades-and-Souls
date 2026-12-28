@@ -1,0 +1,35 @@
+{
+ "_id": "2d94319fab5bffee",
+ "_key": "!items!2d94319fab5bffee",
+ "name": "Falling Moon (2 Edge)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "blade-master-falling-moon-2-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you hit, you deal two additional weapon dice. You can decide this after you see the roll.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": "swordForm"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "91ea1877d5c2d0fc",
+ "flags": {
+  "blades-and-souls": {
+   "category": "swordForm"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "7ff3f645dda58f16",
+ "_key": "!items!7ff3f645dda58f16",
+ "name": "Deep Lake",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "deep-lake",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Your maximum Reiryoku increases by <strong>twice your level</strong>.</li><li>You regain 1d6 Reiryoku when you roll initiative.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

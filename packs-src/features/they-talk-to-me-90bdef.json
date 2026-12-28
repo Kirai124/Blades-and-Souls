@@ -1,0 +1,35 @@
+{
+ "_id": "90bdefd1b2d194df",
+ "_key": "!items!90bdefd1b2d194df",
+ "name": "They Talk to Me",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-medium-they-talk-to-me",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Lost souls trust you at once. You can see and hear spirits even at level 0, and each soul you help tells you one useful thing.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Medium",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "3bd778dcdeb0b9e0",
+ "_key": "!items!3bd778dcdeb0b9e0",
+ "name": "Wolke",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/quincy.svg",
+ "system": {
+  "identifier": "wolke",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A cushion of light. When you or an ally fall or are Launched, the movement ends softly and without damage.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "quincy",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dexspirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "a58f1565a2cb7b5b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

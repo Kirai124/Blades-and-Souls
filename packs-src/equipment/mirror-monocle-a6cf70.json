@@ -1,0 +1,36 @@
+{
+ "_id": "a6cf7090f5ea4f44",
+ "_key": "!items!a6cf7090f5ea4f44",
+ "name": "Mirror monocle",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "mirror-monocle",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You recognize illusions within 30 feet and see invisible things.</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool"
+  }
+ }
+}

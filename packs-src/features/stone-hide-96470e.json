@@ -1,0 +1,35 @@
+{
+ "_id": "96470e7954b04665",
+ "_key": "!items!96470e7954b04665",
+ "name": "Stone Hide",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "system": {
+  "identifier": "mutation-stone-hide",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>+1 AC. You cannot be Launched</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "mutation"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "592520c9742e2ace",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mutation"
+  }
+ }
+}

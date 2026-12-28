@@ -1,0 +1,36 @@
+{
+ "_id": "42c08115e14e388e",
+ "_key": "!items!42c08115e14e388e",
+ "name": "Blast Step",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-thunder-fist-blast-step",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>While your skin is charged, <strong>High-Speed Step</strong> is part of your Attack action and only costs Stamina.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Thunder Fist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

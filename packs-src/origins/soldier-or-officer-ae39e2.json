@@ -1,0 +1,102 @@
+{
+ "_id": "ae39e261501b61c8",
+ "_key": "!items!ae39e261501b61c8",
+ "name": "Soldier or Officer",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "soldier-or-officer",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You learned to follow orders. Then came the wrong one.</em></p><ul><li><strong>Skills:</strong> Survival, Intimidation</li><li><strong>Tool or knowledge:</strong> Firearms and vehicles</li><li><strong>Feat:</strong> Squad Leader or Long Shot</li><li><strong>Things:</strong> Boots, a compass, a badge you should have returned</li></ul><p><strong>Chain of Command.</strong> After one minute of watching a group, you know who gives the orders and who would like to.</p><p><em>Which order did you refuse, or not refuse?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "7914ae9530667bd8": {
+    "_id": "7914ae9530667bd8",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:itm",
+      "skills:sur"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "ed25ff2100a485d2": {
+    "_id": "ed25ff2100a485d2",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.48b97c3f9d223afd",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "3525153e19ee3934": {
+    "_id": "3525153e19ee3934",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.de6ff082dc578ae7",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.e0fa902e6cb4bd10",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Firearms and vehicles"
+  }
+ }
+}

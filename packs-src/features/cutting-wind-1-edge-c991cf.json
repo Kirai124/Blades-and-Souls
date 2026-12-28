@@ -1,0 +1,35 @@
+{
+ "_id": "c991cf7e5e5ea6f0",
+ "_key": "!items!c991cf7e5e5ea6f0",
+ "name": "Cutting Wind (1 Edge)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "blade-master-cutting-wind-1-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your attack flies through the air and hits a target up to 60 feet away.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": "swordForm"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "91ea1877d5c2d0fc",
+ "flags": {
+  "blades-and-souls": {
+   "category": "swordForm"
+  }
+ }
+}

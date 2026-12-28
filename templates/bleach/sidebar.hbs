@@ -1,0 +1,72 @@
+<div class="sidebar bns-side">
+  <div class="card">
+    <div class="portrait bns-port {{#if portrait.token}}token{{/if}}">
+      {{#if editable}}<label class="slide-toggle roboto-upper"><input type="checkbox" name="flags.blades-and-souls.showTokenPortrait" {{checked portrait.token}}> {{#if portrait.token}}{{localize "DOCUMENT.Token"}}{{else}}{{localize "DND5E.Portrait"}}{{/if}}</label>{{/if}}
+      {{#with portrait}}
+      {{#if isVideo}}<video src="{{src}}" autoplay muted loop playsinline {{#if @root.editable}}data-action="{{action}}"{{else}}data-action="showArtwork"{{/if}} {{#if (and @root.editable path)}}data-edit="{{path}}" data-type="{{type}}"{{/if}}></video>
+      {{else}}<img src="{{src}}" alt="{{@root.actor.name}}" {{#if @root.editable}}data-action="{{action}}"{{else}}data-action="showArtwork"{{/if}} {{#if (and @root.editable path)}}data-edit="{{path}}" data-type="{{type}}"{{/if}}>{{/if}}
+      {{/with}}
+      <div class="bns-ac">
+        {{#if editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="armorClass" aria-label="{{localize 'DND5E.ARMORCLASS.Action.Configure'}}"><small>AC</small><b><i class="fas fa-cog" inert></i></b></button>
+        {{else}}<div data-attribution="attributes.ac" data-attribution-caption="DND5E.ArmorClass" data-tooltip-direction="DOWN"><small>AC</small><b>{{system.attributes.ac.value}}</b></div>{{/if}}
+      </div>
+    </div>
+    <div class="bns-trio">
+      <div>{{#if editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="initiative" aria-label="{{localize 'DND5E.InitiativeConfig'}}"><b><i class="fas fa-cog" inert></i></b></button>{{else}}<a class="{{rollableClass}}" data-action="roll" data-type="initiative"><b>{{dnd5e-numberFormat system.attributes.init.total signDisplay="always"}}</b></a>{{/if}}<small>{{localize "DND5E.Initiative"}}</small></div>
+      <div data-attribution="attributes.movement">{{#if editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="movement" aria-label="{{localize 'DND5E.MOVEMENT.Action.Configure'}}"><b><i class="fas fa-cog" inert></i></b></button>{{else}}<b>{{speed.value}}</b>{{/if}}<small>{{speed.label}}</small></div>
+      <div><b>{{dnd5e-numberFormat system.attributes.prof signDisplay="always"}}</b><small>{{localize "BNS.Prof"}}</small></div>
+    </div>
+
+    {{#with system.attributes.hp}}
+    <div class="bns-bar hp"><label><span>{{localize "DND5E.HitPoints"}}</span>
+      {{#if @root.editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="hitPoints" aria-label="{{localize 'DND5E.HitPointsConfig'}}"><i class="fas fa-cog" inert></i></button>{{/if}}
+      <span class="temp">{{localize "BNS.Temp"}} <input type="text" name="system.attributes.hp.temp" data-dtype="Number" value="{{#if temp}}{{temp}}{{/if}}" placeholder="0"></span></label>
+      <div class="track"><i style="width: {{pct}}%"></i><span><input type="text" name="system.attributes.hp.value" data-dtype="Number" value="{{value}}"> / {{effectiveMax}}</span></div></div>
+    {{/with}}
+    {{#with bns.reiryoku}}
+    <div class="bns-bar re"><label><span>{{localize "BNS.Reiryoku"}}</span><span class="temp">{{localize "BNS.Temp"}} <input type="text" name="system.attributes.reiryoku.temp" data-dtype="Number" value="{{#if temp}}{{temp}}{{/if}}" placeholder="0"></span></label>
+      <div class="track"><i style="width: {{pct}}%"></i><span><input type="text" name="system.attributes.reiryoku.value" data-dtype="Number" value="{{value}}"> / {{effectiveMax}}</span></div></div>
+    {{/with}}
+    {{#with bns.stamina}}
+    <div class="bns-bar sta"><label><span>{{localize "BNS.Stamina"}}</span>{{#if @root.bns.upkeep}}<span class="temp">{{localize "BNS.Upkeep"}} {{@root.bns.upkeep}}</span>{{/if}}</label>
+      <div class="track"><i style="width: {{pct}}%"></i><span><input type="text" name="system.attributes.stamina.value" data-dtype="Number" value="{{value}}"> / {{effectiveMax}}</span></div></div>
+    {{/with}}
+
+    <div class="bns-line"><a data-action="bnsResolve">{{localize "BNS.Resolve"}}</a><span class="bns-pips gold" data-path="system.attributes.resolve.value">{{#each bns.resolve.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
+    <div class="bns-line"><span>{{bns.bond.race}}: {{bns.bond.name}}</span><span class="bns-pips" data-path="system.attributes.soul.bond">{{#each bns.bond.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
+    {{#with bns.pool}}<div class="bns-line pool"><span>{{label}}</span><span><button type="button" data-action="bnsPool" data-delta="-1">−</button><input type="text" name="system.attributes.soul.pool" data-dtype="Number" value="{{value}}"> / {{max}}<button type="button" data-action="bnsPool" data-delta="1">+</button></span></div>{{/with}}
+
+    <div class="bns-switch">
+      <small>{{localize "BNS.Release"}}</small>
+      {{#each bns.stages}}<button type="button" data-action="bnsRelease" data-stage="{{stage}}" class="{{#if on}}on{{/if}} {{#if off}}off{{/if}}"><span>{{label}}</span>{{#if sub}}<em>{{sub}}</em>{{/if}}</button>{{/each}}
+      {{#if bns.blade}}<button type="button" data-action="bnsBlade" class="blade {{#if bns.release.blade}}on{{/if}}"><span>{{bns.blade.name}}</span><em>{{#if bns.release.blade}}{{bns.release.blade}}{{else}}{{localize "BNS.SealedBlade"}}{{/if}}</em></button>{{/if}}
+      {{#if bns.soul}}<button type="button" data-action="bnsOverlay" class="over {{#if bns.release.overlay}}on{{/if}}"><span>{{bns.overlay.name}}</span><em>{{#if bns.release.overlay}}{{bns.release.overlay}}{{else}}Overlay{{/if}}</em></button>{{/if}}
+      <p>{{#if bns.release.stage}}{{bns.release.rounds}} {{localize "BNS.RoundsLeft"}}{{else}}Rising Heat {{bns.heat}}{{/if}}{{#if bns.signature}} · {{bns.signature}} / {{bns.signatureCost}} R{{/if}}</p>
+    </div>
+
+    <div class="bns-acts">
+      <button type="button" data-action="bnsManeuver" data-id="step">{{bns.step}}</button>
+      <button type="button" data-action="bnsPressure">{{localize "BNS.ExertPressure"}}</button>
+      <button type="button" data-action="bnsBreath">{{localize "BNS.DrawBreath"}} {{bns.breath.value}}/{{bns.breath.max}}</button>
+      <button type="button" data-action="bnsClash">{{localize "BNS.Clash"}}</button>
+      <button type="button" data-action="bnsSense">{{localize "BNS.Sense"}}</button>
+      <button type="button" data-action="bnsHide" class="{{#if bns.hidden}}on{{/if}}">{{localize "BNS.Hide"}}</button>
+    </div>
+
+    {{#if exhaustion}}
+    <div class="bns-line"><span>{{localize "DND5E.Exhaustion"}}</span><span class="bns-pips dark" data-path="system.attributes.exhaustion">
+      {{#each exhaustion.left}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if filled}}on{{/if}}"></a>{{/each}}{{#each exhaustion.right}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if filled}}on{{/if}}"></a>{{/each}}</span></div>
+    {{/if}}
+    {{#with system.attributes.hd}}<div class="bns-line"><span>{{localize "DND5E.HitDice"}}</span><span>{{#if @root.editable}}<button type="button" class="unbutton" data-action="showConfiguration" data-config="hitDice" aria-label="{{localize 'DND5E.HitDiceConfig'}}"><i class="fas fa-cog" inert></i></button>{{/if}} {{value}} / {{max}}</span></div>{{/with}}
+
+    <div class="death-tray bns-death {{#if death.open}}open{{/if}}">
+      <div class="bns-ds">
+        <span class="bns-pips good" data-path="system.attributes.death.success">{{#each death.success}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if filled}}on{{/if}}"></a>{{/each}}</span>
+        <button type="button" class="{{rollableClass}}" data-action="roll" data-type="deathSave" data-tooltip="DND5E.DeathSaveRoll" aria-label="{{localize 'DND5E.DeathSaveRoll'}}"><i class="fas fa-skull" inert></i></button>
+        <span class="bns-pips" data-path="system.attributes.death.failure">{{#each death.failure}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if filled}}on{{/if}}"></a>{{/each}}</span>
+      </div>
+      <button type="button" class="bns-dt" data-action="toggleDeathTray" aria-label="{{localize 'DND5E.DeathSaveShow'}}"><i class="fas fa-skull" inert></i> {{localize "DND5E.DeathSave"}}</button>
+    </div>
+  </div>
+  {{> "systems/blades-and-souls/templates/bleach/favorites.hbs"}}
+</div>

@@ -1,0 +1,35 @@
+{
+ "_id": "1d1a663e4b42fa1c",
+ "_key": "!items!1d1a663e4b42fa1c",
+ "name": "Many Eyes",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "system": {
+  "identifier": "mutation-many-eyes",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You cannot be surprised and see 60 feet in total darkness</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "mutation"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "592520c9742e2ace",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mutation"
+  }
+ }
+}

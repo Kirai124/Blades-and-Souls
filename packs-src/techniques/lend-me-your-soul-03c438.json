@@ -1,0 +1,49 @@
+{
+ "_id": "03c43819270d4dca",
+ "_key": "!items!03c43819270d4dca",
+ "name": "Lend Me Your Soul",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/healing.svg",
+ "system": {
+  "identifier": "lend-me-your-soul",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You pass on your own power. The target regains <strong>10 Reiryoku</strong>, and Soul-Wounded ends.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "healing",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Touch",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dede686222a0254b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

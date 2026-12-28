@@ -1,0 +1,102 @@
+{
+ "_id": "49e2656e4fe83f93",
+ "_key": "!items!49e2656e4fe83f93",
+ "name": "Academy Student",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "academy-student",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Six years of theory. Reality lasted six minutes.</em></p><ul><li><strong>Skills:</strong> Spirit Lore, Reiatsu Control</li><li><strong>Tool or knowledge:</strong> Calligraphy and incantations</li><li><strong>Feat:</strong> Quick Learner or Specialist</li><li><strong>Things:</strong> Uniform, textbook with notes, wooden sword</li></ul><p><strong>Exam Knowledge.</strong> You know one additional Rank 1 Technique. You can exchange it for another one after each long rest.</p><p><em>Which exam did you only pass by cheating?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "4638b69c83d135b5": {
+    "_id": "4638b69c83d135b5",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:rea",
+      "skills:slo"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "04592b901ab9050a": {
+    "_id": "04592b901ab9050a",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.710b3267eb37c359",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "6a65cd82a2590b1f": {
+    "_id": "6a65cd82a2590b1f",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.87119f04150f0599",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a9ee10880c5cd255",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Calligraphy and incantations"
+  }
+ }
+}

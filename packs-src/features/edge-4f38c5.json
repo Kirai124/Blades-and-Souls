@@ -1,0 +1,36 @@
+{
+ "_id": "4f38c517e480e19c",
+ "_key": "!items!4f38c517e480e19c",
+ "name": "Edge",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "blade-master-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 2, your focus sharpens during a fight. You gain 1 <strong>Edge</strong>:</p>\n<ul><li>the first time you hit with a weapon attack on each of your turns,</li><li>when you win a Reiatsu Clash.</li></ul>\n<p>You lose all Edge 1 minute after a fight ends. You spend Edge on Sword Forms. At level 1, you can use <strong>one</strong> Form per short rest that costs up to 2 Edge without paying for it.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

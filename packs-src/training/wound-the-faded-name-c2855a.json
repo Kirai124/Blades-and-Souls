@@ -1,0 +1,35 @@
+{
+ "_id": "c2855a4a16062cef",
+ "_key": "!items!c2855a4a16062cef",
+ "name": "Wound: The Faded Name",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-the-faded-name",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>People forget you as soon as you leave the room. Only those with a strong bond remember</p><p>Your name is written down somewhere. Someone has crossed it out</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

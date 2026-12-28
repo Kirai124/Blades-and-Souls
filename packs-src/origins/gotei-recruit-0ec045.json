@@ -1,0 +1,102 @@
+{
+ "_id": "0ec04546cc17fae7",
+ "_key": "!items!0ec04546cc17fae7",
+ "name": "Gotei Recruit",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "gotei-recruit",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You have a uniform, a broom and a lieutenant who does not know your name.</em></p><ul><li><strong>Skills:</strong> Athletics, History</li><li><strong>Tool or knowledge:</strong> Choose from the division table</li><li><strong>Feat:</strong> Weapon Devotion or Stand Your Ground</li><li><strong>Things:</strong> Black uniform, division badge, a duty roster</li></ul><p><strong>Thirteen Doors.</strong> You can sleep, eat and get a rumor at every division house, as long as you are not wanted.</p><p><em>Why did you choose this division?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "6eb118ad6050cbc0": {
+    "_id": "6eb118ad6050cbc0",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ath",
+      "skills:his"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "09c993f3e604e971": {
+    "_id": "09c993f3e604e971",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.b6efb5668997f52a",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "01ce97b562ab1dbc": {
+    "_id": "01ce97b562ab1dbc",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a58aa87d64c9ee24",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f0821e2bdb1aeba8",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Choose from the division table"
+  }
+ }
+}

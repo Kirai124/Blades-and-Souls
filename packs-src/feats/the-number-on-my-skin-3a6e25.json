@@ -1,0 +1,36 @@
+{
+ "_id": "3a6e251a6fef2582",
+ "_key": "!items!3a6e251a6fef2582",
+ "name": "The Number on My Skin",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "the-number-on-my-skin",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>You carry a number, and every Hollow knows what it means. You have advantage on Charisma checks with Hollows and on initiative against them.</li><li>When you defeat a creature of your Tier or higher alone, you regain all of your Stamina.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 4",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "hollow"
+  }
+ }
+}

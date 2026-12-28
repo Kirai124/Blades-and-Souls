@@ -1,0 +1,35 @@
+{
+ "_id": "151c99a727a17a93",
+ "_key": "!items!151c99a727a17a93",
+ "name": "Heavy (1 Point)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "spirit-caster-heavy-1-point",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>If this Technique is part of a Clash, you have advantage on the Clash Check.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": "shaping"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "63f2451ee4504517",
+ "flags": {
+  "blades-and-souls": {
+   "category": "shaping"
+  }
+ }
+}

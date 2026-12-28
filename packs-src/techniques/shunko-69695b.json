@@ -1,0 +1,49 @@
+{
+ "_id": "69695b1bc3ec90c0",
+ "_key": "!items!69695b1bc3ec90c0",
+ "name": "Shunko",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "shunko",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You wrap your back and your shoulders in Kido. Once per turn, an unarmed hit deals <strong>4d8 lightning</strong> damage more. Your speed increases by 20 feet. Taking damage does not break your concentration on it.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "unarmed",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Self",
+  "duration": "1 minute (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "4d8",
+  "damageType": "lightning",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

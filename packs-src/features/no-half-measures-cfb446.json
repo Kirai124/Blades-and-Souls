@@ -1,0 +1,36 @@
+{
+ "_id": "cfb446397d2cdb57",
+ "_key": "!items!cfb446397d2cdb57",
+ "name": "No Half Measures",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-destruction-no-half-measures",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Creatures that succeed on a saving throw against your damaging Techniques still take at least half damage, even with Evade.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Destruction",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "26891f1784ca2dab",
+ "_key": "!items!26891f1784ca2dab",
+ "name": "Spirit Bow",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "quincy-spirit-bow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can form a bow of light from your cross as part of an attack. You are proficient with it. It has a range of 120 feet, needs no ammunition and deals <strong>1d8 + your Dexterity or Spirit modifier</strong> damage. You can give it another shape with the rules in <strong>Chapter 7</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "Quincy",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "736a1152dab0e41c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "quincy"
+  }
+ }
+}

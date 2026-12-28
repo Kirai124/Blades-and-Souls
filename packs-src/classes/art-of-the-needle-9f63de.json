@@ -1,0 +1,114 @@
+{
+ "_id": "9f63decfe4ec4bba",
+ "_key": "!items!9f63decfe4ec4bba",
+ "name": "Art of the Needle",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "art-of-the-needle",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Offense: one sting is enough</em></p><ul><li><strong>3: First Blood.</strong> You have advantage on attacks against creatures that have not acted yet. If such an attack hits, it is a critical hit.</li><li><strong>7: Marked for Death.</strong> When your Ambush hits, you can leave a mark on the target. The next Ambush against it within 1 minute deals two additional dice.</li><li><strong>13: Between the Ribs.</strong> Your Ambush ignores resistance and Hierro, and the target cannot use Guard against it.</li><li><strong>18: Two Stings.</strong> If two Ambushes hit the same marked target, the second one scores a critical hit. This can happen once per short rest.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "phantom",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "278f3fee291c77dd": {
+    "_id": "278f3fee291c77dd",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.3c1f1ab589d90800",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "5e0575e705bd0776": {
+    "_id": "5e0575e705bd0776",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.06dfd01205952c1f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "e7427d79f713344e": {
+    "_id": "e7427d79f713344e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.5b333faf1499d8b2",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "77124ad4cc2e7b38": {
+    "_id": "77124ad4cc2e7b38",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.d484c7d363971012",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

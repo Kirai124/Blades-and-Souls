@@ -1,0 +1,36 @@
+{
+ "_id": "d68f7dfb45d3455d",
+ "_key": "!items!d68f7dfb45d3455d",
+ "name": "Thousand-year ink",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "thousand-year-ink",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>What you write with it is a promise. Whoever breaks it loses one Resolve and cannot regain it until the promise is fulfilled.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 10000,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

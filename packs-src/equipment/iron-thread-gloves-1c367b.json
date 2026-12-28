@@ -1,0 +1,36 @@
+{
+ "_id": "1c367b63d1962668",
+ "_key": "!items!1c367b63d1962668",
+ "name": "Iron thread gloves",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "iron-thread-gloves",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your unarmed strikes count as a Spirit Weapon and deal 2 more damage.</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 2500,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "f7f70360c55362f2",
+ "_key": "!items!f7f70360c55362f2",
+ "name": "Boon: Ahead of Time",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-ahead-of-time",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You learn a Technique that is <strong>one Rank higher</strong> than you can normally use. You can cast it once per long rest.</p><p><em>Costs 2 Boons.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 2
+  }
+ }
+}

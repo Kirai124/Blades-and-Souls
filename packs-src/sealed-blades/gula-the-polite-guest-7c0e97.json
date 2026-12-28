@@ -1,0 +1,109 @@
+{
+ "_id": "7c0e97e43f13610f",
+ "_key": "!items!7c0e97e43f13610f",
+ "name": "Gula, the Polite Guest",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/sealed.svg",
+ "system": {
+  "identifier": "gula-the-polite-guest",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Tier 4 great blade, Aspect Beast</em></p>\n<p>It thanks everyone it eats. It knows the names of all of them and recites them when it cannot sleep.</p>\n<ul><li><strong>Effects:</strong> Drain, Fury, Blood Price</li><li><strong>Wish:</strong> an invitation to a real dinner</li><li><strong>Special:</strong> Its Hunger can rise to <strong>8</strong> before a Takeover happens. This Takeover is much worse.</li></ul>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": 1,
+  "type": {
+   "value": "martialM",
+   "baseItem": ""
+  },
+  "properties": [
+   "fin",
+   "two",
+   "mgc"
+  ],
+  "damage": {
+   "base": {
+    "number": 2,
+    "denomination": 6,
+    "types": [
+     "slashing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {}
+  },
+  "range": {
+   "value": null,
+   "long": null,
+   "reach": 5,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "forge": {
+    "kind": "sealed",
+    "race": "",
+    "form": "great-blade",
+    "bladeTier": 4,
+    "aspect": "beast",
+    "loyalty": 0,
+    "hunger": 0,
+    "legendary": true,
+    "effects": {
+     "blade": [
+      "drain",
+      "fury",
+      "blood-price"
+     ]
+    },
+    "wish": "an invitation to a real dinner"
+   }
+  }
+ }
+}

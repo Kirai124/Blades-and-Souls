@@ -1,0 +1,37 @@
+{
+ "_id": "93fb35b422148984",
+ "_key": "!items!93fb35b422148984",
+ "name": "The Unfinished Book",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "the-unfinished-book",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Its last page is always empty</em></p>\n<p>Every evening, it writes down what you did, and it is honest. Once per long rest, you can cross out one sentence of the last ten minutes: reroll one roll that has already happened.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

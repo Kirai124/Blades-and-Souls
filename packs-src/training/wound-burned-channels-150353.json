@@ -1,0 +1,35 @@
+{
+ "_id": "150353451dd300a8",
+ "_key": "!items!150353451dd300a8",
+ "name": "Wound: Burned Channels",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-burned-channels",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Each Technique costs you Hit Points equal to twice its Rank. This damage cannot be reduced</p><p>Learn to use less, before you use more</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "20f89974bc511a64",
+ "_key": "!items!20f89974bc511a64",
+ "name": "Tight Chains",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-walls-tight-chains",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Creatures you have Bound have disadvantage on the roll to break free.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Walls",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

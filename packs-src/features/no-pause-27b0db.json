@@ -1,0 +1,36 @@
+{
+ "_id": "27b0dbd0e14ae95b",
+ "_key": "!items!27b0dbd0e14ae95b",
+ "name": "No Pause",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-the-storm-no-pause",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you score a critical hit or drop an enemy to 0 Hit Points, you can make one more weapon attack. You can do this once per turn.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of the Storm",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

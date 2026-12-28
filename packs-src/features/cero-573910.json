@@ -1,0 +1,36 @@
+{
+ "_id": "573910cd011d88e4",
+ "_key": "!items!573910cd011d88e4",
+ "name": "Cero",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "hollow-cero",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You learn the Technique <strong>Cero</strong> from <strong>Chapter 10</strong>. It does not count against the number of Techniques you know. You fire it from your hand, your mouth or wherever it looks best.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "hollow"
+  }
+ }
+}

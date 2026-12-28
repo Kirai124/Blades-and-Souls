@@ -1,0 +1,36 @@
+{
+ "_id": "32fa5de6f9c6caa5",
+ "_key": "!items!32fa5de6f9c6caa5",
+ "name": "Warm Light",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-shelter-warm-light",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can use Healing Hands on a target up to 30 feet away.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Shelter",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

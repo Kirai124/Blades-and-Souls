@@ -1,0 +1,36 @@
+{
+ "_id": "fe8865610009bea4",
+ "_key": "!items!fe8865610009bea4",
+ "name": "Devour",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "hollow-devour",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>As an Action, you can devour a creature of Tier 1 or higher that died within the last minute. You regain 2d6 Reiryoku for each Tier it had. You can do this once per short rest. How your friends feel about it is a different question.</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "hollow"
+  }
+ }
+}

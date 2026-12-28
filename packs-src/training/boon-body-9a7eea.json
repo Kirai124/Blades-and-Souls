@@ -1,0 +1,36 @@
+{
+ "_id": "9a7eead89451d5a7",
+ "_key": "!items!9a7eead89451d5a7",
+ "name": "Boon: Body",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-body",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your maximum Hit Points increase as if you had gained a level in your class.</p><p><em>Costs 1 Boon.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 1
+  }
+ }
+}

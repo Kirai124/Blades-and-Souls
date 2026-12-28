@@ -1,0 +1,114 @@
+{
+ "_id": "b5118534517e2575",
+ "_key": "!items!b5118534517e2575",
+ "name": "Path of the Spell Sword",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "path-of-the-spell-sword",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Kido: steel in one hand, words in the other</em></p><ul><li><strong>3: Two Teachers.</strong> Your Class Value becomes 4, and you learn two additional Techniques. When you cast a Technique as your Action, you can make one weapon attack as a Bonus Action.</li><li><strong>7: Loaded Blade.</strong> As a Bonus Action, you cast a damaging Technique into your weapon. Your next hit within 1 minute releases it. The target takes its full damage without a roll or a saving throw.</li><li><strong>13: One Language.</strong> You can use Strength or Dexterity instead of your Spirit Ability for your Techniques.</li><li><strong>18: Spell and Steel.</strong> When you cast a Technique as your Action, you can make <strong>two</strong> weapon attacks as a Bonus Action.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "blade-master",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "edd0a726901aff7f": {
+    "_id": "edd0a726901aff7f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8734e6111acb66f3",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "70bacdde8b5a61b8": {
+    "_id": "70bacdde8b5a61b8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.70f732d5daabb03f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "a938cf9534abe2e3": {
+    "_id": "a938cf9534abe2e3",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.311370e188c83705",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "6d92f7db2b23b046": {
+    "_id": "6d92f7db2b23b046",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.53b591286253cd80",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

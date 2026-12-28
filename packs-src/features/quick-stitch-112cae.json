@@ -1,0 +1,36 @@
+{
+ "_id": "112cae273c16c804",
+ "_key": "!items!112cae273c16c804",
+ "name": "Quick Stitch",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-quick-stitch",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 5, when an ally within 30 feet takes damage, you can use your Reaction to heal them with half of your Per Touch value.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

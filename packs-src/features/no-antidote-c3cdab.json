@@ -1,0 +1,36 @@
+{
+ "_id": "c3cdabf925d1594b",
+ "_key": "!items!c3cdabf925d1594b",
+ "name": "No Antidote",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-mad-chemist-no-antidote",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Creatures have disadvantage on their first saving throw against your doses. You are immune to poison.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Mad Chemist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

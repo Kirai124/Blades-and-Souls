@@ -1,0 +1,49 @@
+{
+ "_id": "5fcff2d159f20084",
+ "_key": "!items!5fcff2d159f20084",
+ "name": "#26 Kyokko",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "26-kyokko",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You bend the light around yourself and up to four companions. You are invisible, and your Reiatsu is hidden. It ends for everyone who attacks or casts a Technique.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Touch",
+  "duration": "10 minutes (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

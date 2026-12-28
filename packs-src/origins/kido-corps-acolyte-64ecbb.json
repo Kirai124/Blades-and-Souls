@@ -1,0 +1,102 @@
+{
+ "_id": "64ecbbe0eb0bb26f",
+ "_key": "!items!64ecbbe0eb0bb26f",
+ "name": "Kido Corps Acolyte",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "kido-corps-acolyte",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You were taught to speak softly, because words can kill.</em></p><ul><li><strong>Skills:</strong> Arcana, Reiatsu Control</li><li><strong>Tool or knowledge:</strong> Barriers and seals</li><li><strong>Feat:</strong> Deep Lake or Steady Mind</li><li><strong>Things:</strong> Prayer beads, white robe, paper charms</li></ul><p><strong>Read the Seal.</strong> When you touch a barrier or a seal, you learn how strong it is, how old it is and how its creator felt.</p><p><em>Which words are you not allowed to say?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "a74c08eed7498ba2": {
+    "_id": "a74c08eed7498ba2",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:arc",
+      "skills:rea"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "641004b7b3eaaa28": {
+    "_id": "641004b7b3eaaa28",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.389b5eadbad5b380",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "d76d22de31b6cf6b": {
+    "_id": "d76d22de31b6cf6b",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.7ff3f645dda58f16",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3ec418feeeae43c7",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Barriers and seals"
+  }
+ }
+}

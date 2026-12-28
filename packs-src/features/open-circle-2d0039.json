@@ -1,0 +1,36 @@
+{
+ "_id": "2d003922db16939a",
+ "_key": "!items!2d003922db16939a",
+ "name": "Open Circle",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-the-moving-star-open-circle",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your High-Speed Step leaves a mark where you started. Until the end of your turn, you can cast your Techniques from that place.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of the Moving Star",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

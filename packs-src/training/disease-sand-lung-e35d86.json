@@ -1,0 +1,35 @@
+{
+ "_id": "e35d86e04cf12c6e",
+ "_key": "!items!e35d86e04cf12c6e",
+ "name": "Disease: Sand Lung",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-sand-lung",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 12. From the desert of Hueco Mundo</em></p>\n<p>You cough up white sand. Your maximum Stamina is 2 lower. After three failures, you lose your voice.</p>\n<p><strong>Cure:</strong> Steam, honey and a week without sand.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

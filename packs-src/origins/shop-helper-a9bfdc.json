@@ -1,0 +1,102 @@
+{
+ "_id": "a9bfdce70b2be521",
+ "_key": "!items!a9bfdce70b2be521",
+ "name": "Shop Helper",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "shop-helper",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Your boss wears a hat and knows far too much.</em></p><ul><li><strong>Skills:</strong> Persuasion, Spirit Lore</li><li><strong>Tool or knowledge:</strong> Spirit tools and strange deliveries</li><li><strong>Feat:</strong> Tinkerer or Old Friends Everywhere</li><li><strong>Things:</strong> Apron, an unlabeled box, a key you must not use</li></ul><p><strong>From the Back Room.</strong> Once per session, you find a small, ordinary object that is useful right now in your pockets. It has a price tag on it.</p><p><em>What did you see in the cellar?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "c04167c4c47b064b": {
+    "_id": "c04167c4c47b064b",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:per",
+      "skills:slo"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "d2802ca1b34619c9": {
+    "_id": "d2802ca1b34619c9",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e72d821b98f4984c",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "8de90c69a6772551": {
+    "_id": "8de90c69a6772551",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.82356cdaf3cda55b",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3731de9311772b10",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Spirit tools and strange deliveries"
+  }
+ }
+}

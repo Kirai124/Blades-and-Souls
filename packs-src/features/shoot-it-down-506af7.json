@@ -1,0 +1,36 @@
+{
+ "_id": "506af79bfe371844",
+ "_key": "!items!506af79bfe371844",
+ "name": "Shoot It Down",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "marksman-shoot-it-down",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 9, you can start a Clash with a ranged weapon attack against any Technique or ranged attack within your range, even if it targets someone else. Your shot counts as <strong>Rank 3</strong>, and as <strong>Rank 5</strong> from level 17.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

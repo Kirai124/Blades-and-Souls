@@ -1,0 +1,36 @@
+{
+ "_id": "febf8d0bb684a978",
+ "_key": "!items!febf8d0bb684a978",
+ "name": "Boon: Bond",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-bond",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your Sealed Blade gives you a <strong>Loyalty Mark</strong>.</p><p><em>Costs 1 Boon.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 1
+  }
+ }
+}

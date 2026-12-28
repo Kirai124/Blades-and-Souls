@@ -1,0 +1,49 @@
+{
+ "_id": "d03e3f2e287ce72f",
+ "_key": "!items!d03e3f2e287ce72f",
+ "name": "Already There",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "system": {
+  "identifier": "already-there",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You appear at any place in the same world that you have seen or whose Reiatsu you can feel. You can bring up to five companions. Your first attack after this has advantage.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "movement",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Unlimited",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9e3e2d00b88aa6a1",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

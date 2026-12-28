@@ -1,0 +1,36 @@
+{
+ "_id": "cb442db8be6007c7",
+ "_key": "!items!cb442db8be6007c7",
+ "name": "Pinned Down",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "marksman-discipline-of-the-silver-rain-pinned-down",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The ground covered by Scatter is difficult terrain for 1 minute. Enemies inside cannot use High-Speed Step.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman, Discipline of the Silver Rain",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

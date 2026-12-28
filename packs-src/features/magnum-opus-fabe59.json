@@ -1,0 +1,36 @@
+{
+ "_id": "fabe59c334dfd77b",
+ "_key": "!items!fabe59c334dfd77b",
+ "name": "Magnum Opus",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-mad-chemist-magnum-opus",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, one dose has the effect of <strong>two</strong> different mixtures at the same time and lasts twice as long.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Mad Chemist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

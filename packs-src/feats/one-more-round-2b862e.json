@@ -1,0 +1,35 @@
+{
+ "_id": "2b862ec8c4b3b24a",
+ "_key": "!items!2b862ec8c4b3b24a",
+ "name": "One More Round",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "one-more-round",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, when you drop to 0 Hit Points, you stay on your feet and have Hit Points equal to <strong>twice your level</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

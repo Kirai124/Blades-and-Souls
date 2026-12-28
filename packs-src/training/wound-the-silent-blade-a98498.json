@@ -1,0 +1,35 @@
+{
+ "_id": "a98498fe1582a3ee",
+ "_key": "!items!a98498fe1582a3ee",
+ "name": "Wound: The Silent Blade",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-the-silent-blade",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your weapon does not answer. You cannot use any Release, and your Bond counts as Rank 1</p><p>It is waiting for an apology, or it owes you one</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

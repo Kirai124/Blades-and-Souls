@@ -1,0 +1,35 @@
+{
+ "_id": "47c40f8231cdf556",
+ "_key": "!items!47c40f8231cdf556",
+ "name": "Disease: Chain Itch",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-chain-itch",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 18. Affects humans and Fullbringers</em></p>\n<p>The chain of your soul begins to eat itself. You feel it in your chest. Each failure costs you a quarter of your maximum Hit Points. After three failures, you become a Hollow.</p>\n<p><strong>Cure:</strong> None is known. Some people say that a Soul Reaper's blade can help, if it hits the right place.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

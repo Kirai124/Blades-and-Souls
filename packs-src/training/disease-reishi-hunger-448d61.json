@@ -1,0 +1,35 @@
+{
+ "_id": "448d61e1af4310ca",
+ "_key": "!items!448d61e1af4310ca",
+ "name": "Disease: Reishi Hunger",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-reishi-hunger",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 15. From living too long in the Human World or in the shadows</em></p>\n<p>Your body burns its own particles. You only regain half of your Reiryoku from resting. After three failures, your hand is transparent.</p>\n<p><strong>Cure:</strong> Seven days in a place full of spirit particles.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

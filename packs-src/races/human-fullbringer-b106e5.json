@@ -1,0 +1,501 @@
+{
+ "_id": "b106e5d204b7dfde",
+ "_key": "!items!b106e5d204b7dfde",
+ "name": "Human / Fullbringer",
+ "type": "race",
+ "img": "systems/blades-and-souls/assets/races/fullbringer.webp",
+ "system": {
+  "identifier": "fullbringer",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It is only an old lighter. But when I hold it, I am not alone.</p>\n<p>Everything has a soul, even a stone, a road or a toy. Fullbringers can feel that soul and pull on it. Many of them were touched by a Hollow before they were born, and a small trace of its power stayed inside them. Others are humans whose power has no name at all.</p>\n<h4>Who They Are</h4>\n<p>Fullbringers are living humans. They have families, school, rent and scars. Nobody trains them, nobody warns them, and most of them believe that they are the only one. Their power always gathers around one object that means more to them than anything else.</p>\n<h4>How One Awakens</h4>\n<p>You were always a little strange. Doors opened when you were angry. The ground caught you when you fell. Then comes the day when you need your object more than ever before, and it answers.</p>\n<h4>Play a Fullbringer If You Want</h4>\n<ul><li>a power nobody else has,</li><li>to stay human among gods and monsters,</li><li>to turn the fight when everything seems lost.</li></ul>",
+   "chat": ""
+  },
+  "movement": {
+   "speeds": {
+    "walk": "30"
+   },
+   "units": "ft",
+   "hover": false,
+   "ignoredDifficultTerrain": []
+  },
+  "type": {
+   "value": "humanoid",
+   "subtype": "Fullbringer",
+   "custom": ""
+  },
+  "advancement": {
+   "95be3edc1b010465": {
+    "_id": "95be3edc1b010465",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 0,
+    "title": "Ability Scores",
+    "hint": "One score +2, a different one +1."
+   },
+   "d2b67fa8e7833dac": {
+    "_id": "d2b67fa8e7833dac",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "languages:standard:common",
+      "languages:standard:echo"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Languages",
+    "hint": "The common tongue of souls and your own."
+   },
+   "029b6b4f092e228c": {
+    "_id": "029b6b4f092e228c",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [
+      {
+       "count": 2,
+       "pool": [
+        "skills:*"
+       ]
+      }
+     ],
+     "grants": [],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Skills",
+    "hint": ""
+   },
+   "fcd510b9a1af7090": {
+    "_id": "fcd510b9a1af7090",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.02a6c541f09afee3",
+       "optional": false,
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.efce438e3cc0c8f5",
+       "optional": false,
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.69ae3b12b0ca4b81",
+       "optional": false,
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.bd1aab5b28c1176a",
+       "optional": false,
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.cf44e33f502bab95",
+       "optional": false,
+       "sort": 4
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Traits",
+    "hint": ""
+   },
+   "999ca5b8ddba5865": {
+    "_id": "999ca5b8ddba5865",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.equipment.Item.c7950eed88a928f4",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Spirit Weapon",
+    "hint": "Shape it in the Soul Forge."
+   },
+   "4babe8e36cc0e779": {
+    "_id": "4babe8e36cc0e779",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.79c1196e984c8104",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.51a144ffa30537f6",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.de581573c4c6e070",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.7ff3f645dda58f16",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.87c4c84e45611f1b",
+       "sort": 4
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.658144ebdb274a19",
+       "sort": 5
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.6c11f8262876464f",
+       "sort": 6
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f6fcbc72e086d37e",
+       "sort": 7
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.e4a02daf1adb19ca",
+       "sort": 8
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.e0fa902e6cb4bd10",
+       "sort": 9
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3b24fa96aab881fe",
+       "sort": 10
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3731de9311772b10",
+       "sort": 11
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.2b862ec8c4b3b24a",
+       "sort": 12
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.094e6f45c4e7b247",
+       "sort": 13
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.d88f8c39ec28bbdb",
+       "sort": 14
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.87119f04150f0599",
+       "sort": 15
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.86d1af5be2b06460",
+       "sort": 16
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.44e8f9293796e8b7",
+       "sort": 17
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a9ee10880c5cd255",
+       "sort": 18
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.de6ff082dc578ae7",
+       "sort": 19
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f0821e2bdb1aeba8",
+       "sort": 20
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3ec418feeeae43c7",
+       "sort": 21
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.169d3ed5e3753814",
+       "sort": 22
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.82356cdaf3cda55b",
+       "sort": 23
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a8d48be0a7b13b5a",
+       "sort": 24
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.398a7dbd71c46ee6",
+       "sort": 25
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.20ca9aef123dcac8",
+       "sort": 26
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.7c40a5f91c1942c1",
+       "sort": 27
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a58aa87d64c9ee24",
+       "sort": 28
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "A Life of Your Own",
+    "hint": ""
+   },
+   "64761f813f5d72ee": {
+    "_id": "64761f813f5d72ee",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.f6d6d9af6001dc1f",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 4,
+    "title": "Tier 2: It Comes When I Call",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "d05ffda4dd364551": {
+    "_id": "d05ffda4dd364551",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.49f2cf2f76863e58",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Tier 3: The Ground Is on My Side",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "a30cf1e3e96d8d3b": {
+    "_id": "a30cf1e3e96d8d3b",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.d11aaaf827b2c43e",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 11,
+    "title": "Tier 4: Second Skin",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "a799227254e3c553": {
+    "_id": "a799227254e3c553",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.f67ba08bcb576754",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 14,
+    "title": "Tier 5: Borrowed Light",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "c4ba2dd572749281": {
+    "_id": "c4ba2dd572749281",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.99bad3d51c8a084e",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 17,
+    "title": "Tier 6: More Than One Memory",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "c8ea4b782d28dec1": {
+    "_id": "c8ea4b782d28dec1",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.226bfbb9f41161ab",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 20,
+    "title": "Tier 7: Only Human",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "ceadb7d8169f8223": {
+    "_id": "ceadb7d8169f8223",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 4,
+    "title": "New Tier: 2",
+    "hint": "One score +2, a different one +1."
+   },
+   "696a7946c300202d": {
+    "_id": "696a7946c300202d",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 7,
+    "title": "New Tier: 3",
+    "hint": "One score +2, a different one +1."
+   },
+   "c3de623a197f9b58": {
+    "_id": "c3de623a197f9b58",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 11,
+    "title": "New Tier: 4",
+    "hint": "One score +2, a different one +1."
+   },
+   "5aa186711219c45b": {
+    "_id": "5aa186711219c45b",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 14,
+    "title": "New Tier: 5",
+    "hint": "One score +2, a different one +1."
+   },
+   "8dd411a8044f41e5": {
+    "_id": "8dd411a8044f41e5",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 17,
+    "title": "New Tier: 6",
+    "hint": "One score +2, a different one +1."
+   },
+   "3b3957c89cde26a7": {
+    "_id": "3b3957c89cde26a7",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 20,
+    "title": "New Tier: 7",
+    "hint": "One score +2, a different one +1."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "ecdbd2a6be65a8c0",
+ "flags": {
+  "blades-and-souls": {
+   "race": "fullbringer"
+  }
+ }
+}

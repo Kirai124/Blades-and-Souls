@@ -1,0 +1,49 @@
+{
+ "_id": "ca76c4d79d8e91ab",
+ "_key": "!items!ca76c4d79d8e91ab",
+ "name": "Deep Mending",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/healing.svg",
+ "system": {
+  "identifier": "deep-mending",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Bones, organs, even cut tendons. The target regains <strong>10d8 + your Spirit modifier</strong> Hit Points, and one condition ends.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "healing",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Touch",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "10d8 + @spirit",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dede686222a0254b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

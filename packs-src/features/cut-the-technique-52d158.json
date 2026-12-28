@@ -1,0 +1,36 @@
+{
+ "_id": "52d1588380b0800f",
+ "_key": "!items!52d1588380b0800f",
+ "name": "Cut the Technique",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "blade-master-cut-the-technique",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 10, your weapon attacks count as <strong>Rank 3</strong> in a Clash, and as <strong>Rank 5</strong> from level 17. You can also start a Clash when a Technique targets an ally within 10 feet of you.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

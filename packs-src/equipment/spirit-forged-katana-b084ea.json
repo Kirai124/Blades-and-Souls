@@ -1,0 +1,96 @@
+{
+ "_id": "b084ea8142ff4fb5",
+ "_key": "!items!b084ea8142ff4fb5",
+ "name": "Spirit-forged Katana",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/katana.svg",
+ "system": {
+  "identifier": "spirit-forged-katana",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>What guards, recruits and mercenaries use. It has none of the weaknesses of an ordinary weapon.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 300,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": null,
+  "type": {
+   "value": "martialM",
+   "baseItem": ""
+  },
+  "properties": [
+   "fin",
+   "ver"
+  ],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 8,
+    "types": [
+     "slashing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {
+    "number": 1,
+    "denomination": 10,
+    "types": [
+     "slashing"
+    ]
+   }
+  },
+  "range": {
+   "value": null,
+   "long": null,
+   "reach": 5,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": "fc77c9aa0b6c9907",
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon"
+  }
+ }
+}

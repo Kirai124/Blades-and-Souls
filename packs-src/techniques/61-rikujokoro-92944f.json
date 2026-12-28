@@ -1,0 +1,51 @@
+{
+ "_id": "92944f1de7599d4d",
+ "_key": "!items!92944f1de7599d4d",
+ "name": "#61 Rikujokoro",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "61-rikujokoro",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Six beams of light strike the target's waist. Dexterity save. On a failure, it is Bound and cannot attack or use Maneuvers. It can still cast Techniques. It repeats the save at the end of each of its turns.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "120 feet",
+  "duration": "1 minute (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "dex",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "bound"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

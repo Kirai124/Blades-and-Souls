@@ -1,0 +1,49 @@
+{
+ "_id": "ec64788de8ae0609",
+ "_key": "!items!ec64788de8ae0609",
+ "name": "Regeneracion",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hollow.svg",
+ "system": {
+  "identifier": "regeneracion",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your flesh remembers. You regain <strong>7d8</strong> Hit Points, and lost limbs grow back.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "hollow",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Self",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "7d8",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "f4d296b1074d4ffa",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

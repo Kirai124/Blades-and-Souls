@@ -1,0 +1,114 @@
+{
+ "_id": "b5a8e272e9872ca9",
+ "_key": "!items!b5a8e272e9872ca9",
+ "name": "Discipline of the Close Range",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "discipline-of-the-close-range",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Skirmisher: who said a bow is for cowards?</em></p><ul><li><strong>3: Gun and Blade.</strong> You have no disadvantage on ranged attacks next to enemies. After a ranged attack, you can make one melee attack with your weapon or fist as a Bonus Action.</li><li><strong>7: Slide.</strong> When an enemy moves next to you, you can use your Reaction to move 15 feet and make one ranged attack against it.</li><li><strong>13: Dance of Shells.</strong> When you hit a target within 15 feet, you deal extra damage equal to your Spirit modifier and gain +1 to your Armor Class until your next turn, up to +3.</li><li><strong>18: Empty the Magazine.</strong> Once per short rest, you double the number of attacks of your Attack action against targets within 30 feet.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "marksman",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "abee0006fd75e841": {
+    "_id": "abee0006fd75e841",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.f400a0cc382018b6",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "505f8dc052ba7119": {
+    "_id": "505f8dc052ba7119",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.92db4dacb4eed7de",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "59f65c5ee32f5b34": {
+    "_id": "59f65c5ee32f5b34",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c492b5ef92a5a21f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "b66a541fcfde88b8": {
+    "_id": "b66a541fcfde88b8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e7121df453d07737",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

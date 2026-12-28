@@ -1,0 +1,35 @@
+{
+ "_id": "2471ac2868cdc3f9",
+ "_key": "!items!2471ac2868cdc3f9",
+ "name": "Wound: The Cold Heart",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-the-cold-heart",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You feel nothing. You cannot spend Resolve, and allies cannot give you bonuses</p><p>It is still there. It is hiding from something you did</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

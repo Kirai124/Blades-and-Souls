@@ -1,0 +1,49 @@
+{
+ "_id": "a04ae364f8a77408",
+ "_key": "!items!a04ae364f8a77408",
+ "name": "#77 Tenteikura",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "77-tenteikura",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You speak into the mind of everyone you know in the same world, no matter how many there are. They can answer with one sentence.</p>",
+   "chat": ""
+  },
+  "rank": 5,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Unlimited",
+  "duration": "10 minutes",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

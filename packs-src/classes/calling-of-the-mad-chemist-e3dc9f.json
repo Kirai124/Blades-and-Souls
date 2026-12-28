@@ -1,0 +1,114 @@
+{
+ "_id": "e3dc9fd9f9153c8f",
+ "_key": "!items!e3dc9fd9f9153c8f",
+ "name": "Calling of the Mad Chemist",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "calling-of-the-mad-chemist",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Control: this will only hurt for science</em></p><ul><li><strong>3: Private Stock.</strong> After each long rest, you prepare a number of doses equal to your Proficiency Bonus. As a Bonus Action, you use one on yourself, on a creature you touch or on your weapon for the next hit.</li><li><strong>7: Stronger Mix.</strong> You prepare two more doses, and you can throw them up to 60 feet.</li><li><strong>13: No Antidote.</strong> Creatures have disadvantage on their first saving throw against your doses. You are immune to poison.</li><li><strong>18: Magnum Opus.</strong> Once per long rest, one dose has the effect of <strong>two</strong> different mixtures at the same time and lasts twice as long.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "medic",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "cf9358cc784afa64": {
+    "_id": "cf9358cc784afa64",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c390ba441acbf1af",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "b61ff8a5614357f8": {
+    "_id": "b61ff8a5614357f8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e5bbda653a4360b0",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "0a1e262d7c7ed0ea": {
+    "_id": "0a1e262d7c7ed0ea",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.c3cdabf925d1594b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "a616b33756b65132": {
+    "_id": "a616b33756b65132",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.fabe59c334dfd77b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

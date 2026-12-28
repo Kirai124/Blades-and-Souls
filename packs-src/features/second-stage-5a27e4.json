@@ -1,0 +1,37 @@
+{
+ "_id": "5a27e4dce7e879ad",
+ "_key": "!items!5a27e4dce7e879ad",
+ "name": "Second Stage",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "hollow-evolution-6",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You learn to look at your despair without blinking. You are immune to Berserk and always succeed on the saving throw against <strong>Hunger</strong>.</p>\n<p><em>You are ready for your <strong>Segunda Etapa</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 6",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 17,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "hollow",
+   "tier": 6
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "06a3f6c8e93d6e78",
+ "_key": "!items!06a3f6c8e93d6e78",
+ "name": "Disease: Mirror Plague",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-mirror-plague",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 16. From cracks between the worlds</em></p>\n<p>Your reflection is a little late. After each failure, it does something you have not done. After three failures, one of you has to stay on the other side.</p>\n<p><strong>Cure:</strong> Break the first mirror. Find out which one it was.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

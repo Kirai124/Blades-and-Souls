@@ -1,0 +1,49 @@
+{
+ "_id": "82771fd17276faf6",
+ "_key": "!items!82771fd17276faf6",
+ "name": "Everyone I Love",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/fullbring.svg",
+ "system": {
+  "identifier": "everyone-i-love",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Say the names of up to six people. Each of them feels you, wherever they are. They regain <strong>10d8</strong> Hit Points and 1 Resolve, up to their maximum. If one of them is dying, you know it.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "fullbring",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Unlimited",
+  "duration": "1 minute",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "10d8",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "47830f65ad7bfc8e",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

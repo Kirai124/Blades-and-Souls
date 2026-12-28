@@ -1,0 +1,36 @@
+{
+ "_id": "71b49b9242c06bf9",
+ "_key": "!items!71b49b9242c06bf9",
+ "name": "Collector of Light",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "collector-of-light",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Dexterity or Wisdom by 1.</li><li>When a Technique is cast within 60 feet of you, you regain 1 Reiryoku for each of its Ranks. This works once per round.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Quincy",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "quincy"
+  }
+ }
+}

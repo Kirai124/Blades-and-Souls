@@ -1,0 +1,35 @@
+{
+ "_id": "4bed2c9147f0db60",
+ "_key": "!items!4bed2c9147f0db60",
+ "name": "Kido (Spells)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "art-kido",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You learn one additional Rank 1 Kido. Your maximum Reiryoku increases by your level.</p>",
+   "chat": ""
+  },
+  "requirements": "The Four Arts",
+  "type": {
+   "value": "race",
+   "subtype": "art"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "art"
+  }
+ }
+}

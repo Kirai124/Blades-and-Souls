@@ -1,0 +1,36 @@
+{
+ "_id": "1107cf0b1fe999e6",
+ "_key": "!items!1107cf0b1fe999e6",
+ "name": "Second Kind",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "second-kind",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You choose a second <strong>Kind of Fullbring</strong> and have its bonus as well.</p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer, Tier 3",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "fullbringer"
+  }
+ }
+}

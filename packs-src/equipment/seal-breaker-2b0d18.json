@@ -1,0 +1,36 @@
+{
+ "_id": "2b0d180e428f78ba",
+ "_key": "!items!2b0d180e428f78ba",
+ "name": "Seal breaker",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "seal-breaker",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>One use. It breaks a seal, even an old and holy one. Nobody will thank you.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 10000,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

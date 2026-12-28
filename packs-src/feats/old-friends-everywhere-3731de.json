@@ -1,0 +1,35 @@
+{
+ "_id": "3731de9311772b10",
+ "_key": "!items!3731de9311772b10",
+ "name": "Old Friends Everywhere",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "old-friends-everywhere",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Intelligence or Charisma by 1.</li><li>Once per session, you can say that you know somebody in this place. Your GM decides who it is and what you owe them.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

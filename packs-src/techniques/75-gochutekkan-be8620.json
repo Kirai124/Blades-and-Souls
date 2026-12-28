@@ -1,0 +1,52 @@
+{
+ "_id": "be86205989133cdd",
+ "_key": "!items!be86205989133cdd",
+ "name": "#75 Gochutekkan",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "75-gochutekkan",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Five iron pillars fall from the sky. Up to five creatures in a 15-foot radius make a Dexterity save, or they are prone and Bound.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "120 feet",
+  "duration": "1 minute (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "dex",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "bound",
+   "prone"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

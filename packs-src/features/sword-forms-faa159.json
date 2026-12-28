@@ -1,0 +1,36 @@
+{
+ "_id": "faa1593425452f51",
+ "_key": "!items!faa1593425452f51",
+ "name": "Sword Forms",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "blade-master-sword-forms",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You know <strong>three</strong> Forms at level 1 and learn one more at levels 10 and 15. You can use one Form per attack.</p>\n<h4>Cross Step (1 Edge)</h4>\n<p>When you hit, you move up to 15 feet without provoking opportunity attacks.</p>\n<h4>Cutting Wind (1 Edge)</h4>\n<p>Your attack flies through the air and hits a target up to 60 feet away.</p>\n<h4>Iron Parry (1 Edge)</h4>\n<p>When you use <strong>Guard</strong>, you also reduce the remaining damage by 1d10 + your level.</p>\n<h4>Low Cut (1 Edge)</h4>\n<p>When you hit, the target's speed is halved, and it cannot use High-Speed Step until the end of its next turn.</p>\n<h4>Break Guard (2 Edge)</h4>\n<p>The target cannot use Reactions against this attack. The damage ignores resistance and Hierro.</p>\n<h4>Circle Cut (2 Edge)</h4>\n<p>You make one attack roll against every enemy within your reach.</p>\n<h4>Falling Moon (2 Edge)</h4>\n<p>When you hit, you deal two additional weapon dice. You can decide this after you see the roll.</p>\n<h4>Final Draw (3 Edge)</h4>\n<p>You make this attack with advantage. If it hits, it is a critical hit. You can use this Form once per combat.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

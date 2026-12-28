@@ -1,0 +1,36 @@
+{
+ "_id": "894fb8f9f8b346da",
+ "_key": "!items!894fb8f9f8b346da",
+ "name": "Bottomless lunch box",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "bottomless-lunch-box",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It holds 100 pounds of things. Everything in it smells of fish.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

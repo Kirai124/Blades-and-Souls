@@ -1,0 +1,36 @@
+{
+ "_id": "1224f0b443c9ab57",
+ "_key": "!items!1224f0b443c9ab57",
+ "name": "Hunter's Eye",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "quincy-hunters-eye",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You are proficient in <strong>Spirit Sense</strong> and one other skill of your choice. You do not have disadvantage when you shoot while an enemy is next to you.</p>",
+   "chat": ""
+  },
+  "requirements": "Quincy",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "736a1152dab0e41c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "quincy"
+  }
+ }
+}

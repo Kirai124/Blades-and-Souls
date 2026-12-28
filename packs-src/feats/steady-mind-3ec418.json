@@ -1,0 +1,35 @@
+{
+ "_id": "3ec418feeeae43c7",
+ "_key": "!items!3ec418feeeae43c7",
+ "name": "Steady Mind",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "steady-mind",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Intelligence, Wisdom or Charisma by 1.</li><li>You have advantage on all rolls to keep your concentration.</li><li>When a Technique you are charging would be interrupted, you can release it immediately without the additional dice.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

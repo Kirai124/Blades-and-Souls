@@ -1,0 +1,357 @@
+{
+ "_id": "85c1d70b975c4f13",
+ "_key": "!items!85c1d70b975c4f13",
+ "name": "Quincy",
+ "type": "race",
+ "img": "systems/blades-and-souls/assets/races/quincy.webp",
+ "system": {
+  "identifier": "quincy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>They say our people are gone. Good. Let them keep saying it.</p>\n<p>Quincy are humans who learned to fight Hollows without dying first. They do not use the energy inside them. They gather the spirit particles around them and shape these into weapons. Long ago, Soul Society decided that their way of killing was too dangerous for the balance of the worlds. Only a few families survived the war that followed.</p>\n<h4>Who They Are</h4>\n<p>Quincy live and age like humans. Many hide their heritage behind normal jobs and quiet houses. They often wear a cross, which focuses their power, and prefer white clothes in battle. Somewhere in the shadows, a hidden empire still calls itself their home.</p>\n<h4>How One Awakens</h4>\n<p>The gift sleeps in your blood. It may skip generations until fear, grief or a dying relative wakes it up. The first time, spirit particles simply rush toward your hand as if they had been waiting.</p>\n<h4>Play a Quincy If You Want</h4>\n<ul><li>to fight from a distance with great precision,</li><li>to keep casting when everyone else is empty,</li><li>an old grudge against half of the world.</li></ul>",
+   "chat": ""
+  },
+  "movement": {
+   "speeds": {
+    "walk": "30"
+   },
+   "units": "ft",
+   "hover": false,
+   "ignoredDifficultTerrain": []
+  },
+  "type": {
+   "value": "humanoid",
+   "subtype": "Quincy",
+   "custom": ""
+  },
+  "advancement": {
+   "95be3edc1b010465": {
+    "_id": "95be3edc1b010465",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 0,
+    "title": "Ability Scores",
+    "hint": "One score +2, a different one +1."
+   },
+   "1be4156f00558fd9": {
+    "_id": "1be4156f00558fd9",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "languages:standard:common",
+      "languages:standard:lichtsprache"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Languages",
+    "hint": "The common tongue of souls and your own."
+   },
+   "794e0b835d8525c2": {
+    "_id": "794e0b835d8525c2",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "skills:*"
+       ]
+      }
+     ],
+     "grants": [
+      "skills:sse"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Skills",
+    "hint": ""
+   },
+   "315c3ccbe78f7fb5": {
+    "_id": "315c3ccbe78f7fb5",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.26891f1784ca2dab",
+       "optional": false,
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.a4f716095928ad0a",
+       "optional": false,
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.84f8669780f3cba1",
+       "optional": false,
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.81fada0c840c2814",
+       "optional": false,
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.1224f0b443c9ab57",
+       "optional": false,
+       "sort": 4
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Traits",
+    "hint": ""
+   },
+   "60ff4b53f43819d2": {
+    "_id": "60ff4b53f43819d2",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.equipment.Item.e35d2d8c0412397b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Spirit Weapon",
+    "hint": "Shape it in the Soul Forge."
+   },
+   "bf934791334a6491": {
+    "_id": "bf934791334a6491",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.3cb038b95cd6421b",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 4,
+    "title": "Tier 2: Silver Tools",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "95d93c0f53c9a585": {
+    "_id": "95d93c0f53c9a585",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.3649145a50435a2b",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Tier 3: Blut",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "19fc3cdb665a395d": {
+    "_id": "19fc3cdb665a395d",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.606373246d6ffd6d",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 11,
+    "title": "Tier 4: Command the Particles",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "7e37d9b26b480e61": {
+    "_id": "7e37d9b26b480e61",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.358cfe73ec031dae",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 14,
+    "title": "Tier 5: Puppet of My Will",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "38e712c4cb286290": {
+    "_id": "38e712c4cb286290",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.5dc8389dfcb08cce",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 17,
+    "title": "Tier 6: Perfect Blut",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "12cf9c22b0f4fa85": {
+    "_id": "12cf9c22b0f4fa85",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.33606f1eac81e61c",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 20,
+    "title": "Tier 7: Master of All Light",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "ceadb7d8169f8223": {
+    "_id": "ceadb7d8169f8223",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 4,
+    "title": "New Tier: 2",
+    "hint": "One score +2, a different one +1."
+   },
+   "696a7946c300202d": {
+    "_id": "696a7946c300202d",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 7,
+    "title": "New Tier: 3",
+    "hint": "One score +2, a different one +1."
+   },
+   "c3de623a197f9b58": {
+    "_id": "c3de623a197f9b58",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 11,
+    "title": "New Tier: 4",
+    "hint": "One score +2, a different one +1."
+   },
+   "5aa186711219c45b": {
+    "_id": "5aa186711219c45b",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 14,
+    "title": "New Tier: 5",
+    "hint": "One score +2, a different one +1."
+   },
+   "8dd411a8044f41e5": {
+    "_id": "8dd411a8044f41e5",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 17,
+    "title": "New Tier: 6",
+    "hint": "One score +2, a different one +1."
+   },
+   "3b3957c89cde26a7": {
+    "_id": "3b3957c89cde26a7",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 20,
+    "title": "New Tier: 7",
+    "hint": "One score +2, a different one +1."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "ecdbd2a6be65a8c0",
+ "flags": {
+  "blades-and-souls": {
+   "race": "quincy"
+  }
+ }
+}

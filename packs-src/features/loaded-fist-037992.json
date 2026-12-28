@@ -1,0 +1,36 @@
+{
+ "_id": "03799210cbb66e71",
+ "_key": "!items!03799210cbb66e71",
+ "name": "Loaded Fist",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-thunder-fist-loaded-fist",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you use your Finisher, you can cast a Technique through your fist without spending an Action. It must have a Rank of 3 or lower and only affects the target. The target cannot avoid it.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Thunder Fist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

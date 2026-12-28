@@ -1,0 +1,5 @@
+<li class="{{#if running}}run{{/if}}">
+  <details><summary><b>{{name}}</b> <span class="size">{{size}}</span>{{#if leak}} <span class="size">always</span>{{/if}}</summary><div>{{{text}}}</div></details>
+  {{#if cost}}<span class="cost">{{cost}}</span>{{/if}}
+  <button type="button" data-action="bnsEffect" data-id="{{id}}" data-item-id="{{itemId}}">{{#if roll}}<i class="fa-solid fa-dice-d20" inert></i>{{else}}<i class="fa-solid fa-comment" inert></i>{{/if}}</button>
+</li>

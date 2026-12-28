@@ -1,0 +1,36 @@
+{
+ "_id": "f9bd9c0a6b983009",
+ "_key": "!items!f9bd9c0a6b983009",
+ "name": "Gate stone",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "gate-stone",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>With 10 minutes of time, you open a stable gate to a place you have marked, even in another world. After that, it is cold for a month.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 10000,
+   "denomination": "kan"
+  },
+  "attunement": "",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": false,
+   "category": "tool"
+  }
+ }
+}

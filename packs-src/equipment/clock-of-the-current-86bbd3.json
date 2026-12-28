@@ -1,0 +1,37 @@
+{
+ "_id": "86bbd33abb98a507",
+ "_key": "!items!86bbd33abb98a507",
+ "name": "Clock of the Current",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "clock-of-the-current",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>It runs backward when nobody is looking</em></p>\n<p>Once per week, you gain one additional turn immediately after your own. The next day, you are missing an hour. Nobody can tell you what you did.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

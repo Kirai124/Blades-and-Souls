@@ -1,0 +1,36 @@
+{
+ "_id": "06e098d926182972",
+ "_key": "!items!06e098d926182972",
+ "name": "Antibody",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "antibody",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You no longer have disadvantage because of <strong>Poisoned by Hollows</strong>. You have resistance against damage from Hollow Techniques once per combat.</p>",
+   "chat": ""
+  },
+  "requirements": "Quincy",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "quincy"
+  }
+ }
+}

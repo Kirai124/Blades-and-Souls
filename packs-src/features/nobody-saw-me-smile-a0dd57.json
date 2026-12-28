@@ -1,0 +1,36 @@
+{
+ "_id": "a0dd5770cda30f81",
+ "_key": "!items!a0dd5770cda30f81",
+ "name": "Nobody Saw Me Smile",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "medic-calling-of-the-battle-surgeon-nobody-saw-me-smile",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, for 1 minute, Reverse Flow has no limit per turn, and you heal yourself for half of the damage it deals.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Battle Surgeon",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

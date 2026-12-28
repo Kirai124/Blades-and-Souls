@@ -1,0 +1,40 @@
+{
+ "_id": "b242eb2b45f3e46f",
+ "_key": "!items!b242eb2b45f3e46f",
+ "name": "Coat Number Zero",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "coat-number-zero",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>A white coat without a division number</em></p>\n<p>You have +1 to your Armor Class. Soldiers of the Gotei 13 salute you until they think about it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true,
+   "bonus": {
+    "ac": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "e1ca055963790b95",
+ "_key": "!items!e1ca055963790b95",
+ "name": "Deep Well",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-deep-well",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 17, healing that goes above the maximum becomes temporary Hit Points for 1 hour.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "894e19a23a74ce1f",
+ "_key": "!items!894e19a23a74ce1f",
+ "name": "Wide Knowledge",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "spirit-caster-wide-knowledge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At levels 2, 6, 10, 14 and 18, you learn one additional Technique of a Rank you can use. At level 1, you also choose one additional list of Techniques from <strong>Chapter 10</strong> that you can learn from, even if it belongs to another race.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

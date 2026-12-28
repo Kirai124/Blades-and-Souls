@@ -1,0 +1,35 @@
+{
+ "_id": "42ec6c2d8a21d798",
+ "_key": "!items!42ec6c2d8a21d798",
+ "name": "Wings",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "system": {
+  "identifier": "mutation-wings",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can fly without Stamina at Tier 1. From Tier 2, your flying speed is 20 feet higher</p>",
+   "chat": ""
+  },
+  "requirements": "Hollow",
+  "type": {
+   "value": "race",
+   "subtype": "mutation"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "592520c9742e2ace",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mutation"
+  }
+ }
+}

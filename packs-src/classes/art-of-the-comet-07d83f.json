@@ -1,0 +1,114 @@
+{
+ "_id": "07d83f805461088e",
+ "_key": "!items!07d83f805461088e",
+ "name": "Art of the Comet",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "art-of-the-comet",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Movement: become the impact</em></p><ul><li><strong>3: Drive-By.</strong> When you use High-Speed Step, you can move through enemies. Each one makes a Dexterity saving throw (DC 8 + your Proficiency Bonus + your Dexterity modifier) or takes damage equal to one Ambush die + your Dexterity modifier.</li><li><strong>7: Gathering Speed.</strong> For every 20 feet you moved in a turn, your next hit deals 1d6 more damage, up to a number of dice equal to your Tier.</li><li><strong>13: Shooting Star.</strong> Drive-By now uses a number of Ambush dice equal to half your Tier, rounded up.</li><li><strong>18: Faster than the Sound.</strong> Once per short rest, your speed is tripled until the end of your turn, you can use High-Speed Step without paying as often as you like, and Drive-By can hit each enemy once per Step, up to three times.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "phantom",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "2c3d7d7df8946d0e": {
+    "_id": "2c3d7d7df8946d0e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.6b65ec9c1454a31f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "454bb3c1bb0b05d9": {
+    "_id": "454bb3c1bb0b05d9",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.2586c7a4c99c9ff2",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "4588bdd1617f0d1f": {
+    "_id": "4588bdd1617f0d1f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.b1487459e437b5fc",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "87690a81d968d781": {
+    "_id": "87690a81d968d781",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.edcaec2fb250e7af",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

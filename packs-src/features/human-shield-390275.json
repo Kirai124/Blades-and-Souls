@@ -1,0 +1,36 @@
+{
+ "_id": "390275bba6a65f9c",
+ "_key": "!items!390275bba6a65f9c",
+ "name": "Human Shield",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-mountain-human-shield",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><strong>Intercept</strong> costs you no Stamina. You take only half damage from the attack you catch.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Mountain",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

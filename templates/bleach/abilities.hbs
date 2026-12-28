@@ -1,0 +1,14 @@
+<section class="bns-abilities">
+  {{#each bnsAbilities}}
+  <div class="ability-score" data-ability="{{key}}">
+    <a class="label {{@root.rollableClass}} ability-check" data-action="roll" data-type="ability">{{abbr}}</a>
+    {{#if @root.editable}}
+    <div class="edit"><input type="text" name="system.abilities.{{key}}.value" value="{{source.value}}" placeholder="10" data-dtype="Number">
+      <button type="button" class="unbutton" data-action="showConfiguration" data-config="ability" aria-label="{{localize 'DND5E.AbilityConfigure' ability=label}}"><i class="fas fa-cog" inert></i></button></div>
+    {{else}}
+    <div class="val"><b>{{dnd5e-formatModifier mod}}</b><em>{{value}}</em></div>
+    {{/if}}
+    <a class="save {{#if prof}}prof{{/if}}" data-action="bnsSave" data-key="{{key}}">{{localize "BNS.SaveShort"}} {{dnd5e-formatModifier saveValue}}</a>
+  </div>
+  {{/each}}
+</section>

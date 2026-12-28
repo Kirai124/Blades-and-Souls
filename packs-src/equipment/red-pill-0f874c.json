@@ -1,0 +1,39 @@
+{
+ "_id": "0f874c4c295b9071",
+ "_key": "!items!0f874c4c295b9071",
+ "name": "Red pill",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "system": {
+  "identifier": "red-pill",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 2 Stamina</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 80,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "stamina": "2"
+   }
+  }
+ }
+}

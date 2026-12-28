@@ -1,0 +1,36 @@
+{
+ "_id": "8734e6111acb66f3",
+ "_key": "!items!8734e6111acb66f3",
+ "name": "Two Teachers",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-the-spell-sword-two-teachers",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your Class Value becomes 4, and you learn two additional Techniques. When you cast a Technique as your Action, you can make one weapon attack as a Bonus Action.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of the Spell Sword",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

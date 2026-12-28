@@ -1,0 +1,37 @@
+{
+ "_id": "f6d6d9af6001dc1f",
+ "_key": "!items!f6d6d9af6001dc1f",
+ "name": "It Comes When I Call",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "fullbringer-evolution-2",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your Beloved Object appears in your hand whenever you want, no action required, even from another world. You can Pull objects of up to 300 pounds with <strong>Soul of Things</strong>.</p>\n<p><em>You are ready for your <strong>Fullbring</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer, Tier 2",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 4,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e5bb1f2952f14a67",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "fullbringer",
+   "tier": 2
+  }
+ }
+}

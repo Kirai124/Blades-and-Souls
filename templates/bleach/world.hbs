@@ -1,0 +1,15 @@
+<section class="tab {{tab.cssClass}} bns-world" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  <div class="reason"><label>{{world.reason.label}}</label><textarea name="{{world.reason.name}}" rows="2">{{world.reason.value}}</textarea></div>
+  <div class="cols">
+    <div><h3>{{localize "BNS.InnerWorld"}}</h3>{{#each world.place}}{{> "systems/blades-and-souls/templates/bleach/field.hbs" this}}{{/each}}</div>
+    <div><h3>{{localize "BNS.WhoIsThere"}}</h3>{{#each world.spirit}}{{> "systems/blades-and-souls/templates/bleach/field.hbs" this}}{{/each}}</div>
+  </div>
+  <div class="cols">
+    <div><h3>{{bns.bond.race}}: {{bns.bond.name}}</h3>
+      <div class="bns-line"><span>{{localize "BNS.BondRank"}}</span><span class="bns-pips big" data-path="system.attributes.soul.bond">{{#each bns.bond.pips}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
+      <div class="bns-line"><span>{{localize "BNS.BondMarks"}}</span><span class="bns-pips big gold" data-path="system.attributes.soul.marks">{{#each bns.bond.marks}}<a data-action="bnsPip" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</span></div>
+      <div class="bns-line"><span>{{localize "BNS.Strained"}}</span><button type="button" data-action="bnsStrained" class="{{#if bns.bond.strained}}on{{/if}}">{{#if bns.bond.strained}}{{localize "BNS.Yes"}}{{else}}{{localize "BNS.No"}}{{/if}}</button></div>
+      {{#each world.opposites}}{{> "systems/blades-and-souls/templates/bleach/field.hbs" this}}{{/each}}</div>
+    <div><h3>{{localize "BNS.Training"}}</h3>{{> "systems/blades-and-souls/templates/bleach/field.hbs" world.training.marks}}{{> "systems/blades-and-souls/templates/bleach/field.hbs" world.training.boons}}{{> "systems/blades-and-souls/templates/bleach/field.hbs" world.training.notes}}</div>
+  </div>
+</section>

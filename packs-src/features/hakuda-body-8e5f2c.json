@@ -1,0 +1,35 @@
+{
+ "_id": "8e5f2cbdc6eb62f6",
+ "_key": "!items!8e5f2cbdc6eb62f6",
+ "name": "Hakuda (Body)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "art-hakuda",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your unarmed strikes deal 1d8 damage, and you have advantage on checks to grapple.</p>",
+   "chat": ""
+  },
+  "requirements": "The Four Arts",
+  "type": {
+   "value": "race",
+   "subtype": "art"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "art"
+  }
+ }
+}

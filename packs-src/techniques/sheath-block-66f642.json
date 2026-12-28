@@ -1,0 +1,49 @@
+{
+ "_id": "66f6425f76615157",
+ "_key": "!items!66f6425f76615157",
+ "name": "Sheath Block",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "sheath-block",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When a melee attack hits you, you block with the sheath. Reduce the damage by <strong>4d8</strong>. If nothing is left, the attacker is Staggered.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "sword",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "Self",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "4d8",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

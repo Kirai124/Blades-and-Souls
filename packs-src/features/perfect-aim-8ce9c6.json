@@ -1,0 +1,36 @@
+{
+ "_id": "8ce9c660a4c812d8",
+ "_key": "!items!8ce9c660a4c812d8",
+ "name": "Perfect Aim",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "marksman-perfect-aim",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 17, your ranged attacks score a critical hit on a 19 or 20. You attack four times when you use the Attack action only on marked targets.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

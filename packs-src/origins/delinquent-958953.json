@@ -1,0 +1,102 @@
+{
+ "_id": "9589538e09da79d5",
+ "_key": "!items!9589538e09da79d5",
+ "name": "Delinquent",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "delinquent",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Everyone moves away when you sit down on the train.</em></p><ul><li><strong>Skills:</strong> Intimidation, Athletics</li><li><strong>Tool or knowledge:</strong> Motorcycles or lockpicks</li><li><strong>Feat:</strong> Bare Hands or Thick Skin</li><li><strong>Things:</strong> A jacket with a story, bandages, a broken phone</li></ul><p><strong>I Know This Feeling.</strong> If somebody has hit you, you have advantage on your next attack against them once per combat.</p><p><em>Who did you never want to hit?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "52ed9db2a464d339": {
+    "_id": "52ed9db2a464d339",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ath",
+      "skills:itm"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "8ff1faa3479ed706": {
+    "_id": "8ff1faa3479ed706",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.daf02a2722afd5c3",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "0d421e9b3cb83871": {
+    "_id": "0d421e9b3cb83871",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.51a144ffa30537f6",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.169d3ed5e3753814",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Motorcycles or lockpicks"
+  }
+ }
+}

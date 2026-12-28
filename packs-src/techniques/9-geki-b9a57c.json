@@ -1,0 +1,51 @@
+{
+ "_id": "b9a57ccc36dddfa6",
+ "_key": "!items!b9a57ccc36dddfa6",
+ "name": "#9 Geki",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "9-geki",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Red light covers the target. Wisdom save, or it is Incapacitated until it takes damage or until the end of its next turn.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "60 feet",
+  "duration": "1 round",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "wis",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "incapacitated"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

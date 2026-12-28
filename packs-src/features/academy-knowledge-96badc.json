@@ -1,0 +1,36 @@
+{
+ "_id": "96badc073b226856",
+ "_key": "!items!96badc073b226856",
+ "name": "Academy Knowledge",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "soul-reaper-academy-knowledge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You are proficient in <strong>Spirit Lore</strong> and one other skill of your choice.</p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "soul-reaper"
+  }
+ }
+}

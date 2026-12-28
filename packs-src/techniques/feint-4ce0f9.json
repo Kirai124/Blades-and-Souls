@@ -1,0 +1,49 @@
+{
+ "_id": "4ce0f93bae82dff4",
+ "_key": "!items!4ce0f93bae82dff4",
+ "name": "Feint",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "feint",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The target makes a Wisdom save. On a failure, your next attack against it this turn has advantage and cannot be answered with Guard or Counter.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "sword",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Weapon",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "wis",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

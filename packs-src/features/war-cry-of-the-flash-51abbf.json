@@ -1,0 +1,36 @@
+{
+ "_id": "51abbf396f55e647",
+ "_key": "!items!51abbf396f55e647",
+ "name": "War Cry of the Flash",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "brawler-style-of-the-thunder-fist-war-cry-of-the-flash",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The extra damage of Charged Skin becomes 3d6. When you activate it, every enemy within 15 feet makes a Constitution saving throw or is Staggered.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler, Style of the Thunder Fist",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

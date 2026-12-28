@@ -1,0 +1,37 @@
+{
+ "_id": "4b8bb52a9a41079a",
+ "_key": "!items!4b8bb52a9a41079a",
+ "name": "Captain's Presence",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "soul-reaper-evolution-4",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The first time you <strong>Exert Pressure</strong> in each combat, it costs no Stamina. Allies who can see you have advantage on saving throws against being frightened or Pressured.</p>\n<p><em>You are ready for your <strong>Bankai</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper, Tier 4",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 11,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "soul-reaper",
+   "tier": 4
+  }
+ }
+}

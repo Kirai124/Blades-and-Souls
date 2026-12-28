@@ -1,0 +1,39 @@
+{
+ "_id": "3edac19a7285909c",
+ "_key": "!items!3edac19a7285909c",
+ "name": "Moon candy",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "system": {
+  "identifier": "moon-candy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 40 Reiryoku</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 2000,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "reiryoku": "40"
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "008ba8dcd7de9a6a",
+ "_key": "!items!008ba8dcd7de9a6a",
+ "name": "Boon: Technique",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-technique",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You learn a Technique of a Rank you can use.</p><p><em>Costs 1 Boon.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 1
+  }
+ }
+}

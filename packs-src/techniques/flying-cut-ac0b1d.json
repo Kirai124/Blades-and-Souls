@@ -1,0 +1,49 @@
+{
+ "_id": "ac0b1df65c8dbedf",
+ "_key": "!items!ac0b1df65c8dbedf",
+ "name": "Flying Cut",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "flying-cut",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You swing, and the cut leaves the blade. Each creature in a line 5 feet wide makes a Dexterity save and takes <strong>5d8 slashing</strong> damage, or half on a success.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "sword",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "60-foot line",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "dex",
+  "half": true,
+  "damage": "5d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

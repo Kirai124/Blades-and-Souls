@@ -1,0 +1,58 @@
+<section class="tab {{tab.cssClass}} bns-releases" data-tab="{{tab.id}}" data-group="{{tab.group}}">
+  {{#if bns.weapon}}
+  <div class="bns-weapon">
+    <img src="{{bns.weapon.img}}" alt="">
+    <div><h3>{{bns.weapon.name}}</h3><p>{{#if aspect}}{{aspect.name}}{{/if}}{{#if nature}} · {{nature.name}}{{/if}}{{#if despair}} · {{despair.name}}{{/if}}</p>{{#if aspect}}<small>{{aspect.gift}}</small>{{/if}}</div>
+    <dl><dt>{{localize "BNS.Signature"}}</dt><dd>{{#if bns.signature}}{{bns.signature}} · {{bns.signatureCost}} R{{else}}Tier 2{{/if}}</dd></dl>
+    <button type="button" class="go" data-action="bnsForge"><i class="fa-solid fa-fire" inert></i> Soul Forge</button>
+  </div>
+  {{else}}<p class="bns-empty">{{localize "BNS.NoSpiritWeaponHint"}}</p>{{/if}}
+  {{#if automated}}<p class="bns-auto"><i class="fa-solid fa-gears" inert></i> {{localize "BNS.WorksNow"}}: {{automated}}</p>{{/if}}
+
+  {{#each stages}}
+  <article class="bns-stage {{#if active}}active{{/if}} {{#if running}}running{{/if}} {{#if off}}off{{/if}}">
+    <header>
+      <div><small>{{label}}</small><h3>{{title}}</h3>{{#if command}}<q>{{command}}</q>{{/if}}</div>
+      <ul class="facts"><li><b>{{cost}}</b> Stamina</li><li><b>{{upkeep}}</b> {{localize "BNS.Upkeep"}}</li><li><b>{{spent}}/{{points}}</b> {{localize "BNS.SoulPoints"}}</li></ul>
+      <button type="button" class="{{#if active}}on{{else}}go{{/if}}" data-action="bnsRelease" data-stage="{{stage}}">{{#if active}}{{localize "BNS.EndRelease"}}{{else}}{{localize "BNS.ReleaseNow"}}{{/if}}</button>
+    </header>
+    {{#if problems.length}}<p class="problem">{{#each problems}}{{#unless @first}} · {{/unless}}{{this}}{{/each}}</p>{{/if}}
+    <div class="bns-seg">{{#each controls}}<a data-action="bnsControl" data-stage="{{../id}}" data-n="{{n}}" class="{{#if on}}on{{/if}}">{{label}}</a>{{/each}}</div>
+    {{#each extras}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
+    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+    {{#each flaws}}<p class="flaw"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
+  </article>
+  {{/each}}
+
+  {{#if arrowheads.length}}
+  <article class="bns-stage running"><header><div><small>{{arrowCost}} Reiryoku</small><h3>Arrowheads</h3></div></header>{{#each arrowheads}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}</article>
+  {{/if}}
+
+  {{#with overlayData}}
+  <article class="bns-stage over {{#if running}}active running{{/if}} {{#unless awakened}}off{{/unless}}">
+    <header><div><small>{{itemName}}</small><h3>{{name}}</h3></div>
+      <ul class="facts"><li><b>2</b> Stamina</li>{{#if running}}<li><b>{{left}}</b> {{localize "BNS.Rounds"}}</li>{{/if}}<li><b>{{points}}</b> {{localize "BNS.SoulPoints"}}</li></ul>
+      <button type="button" data-action="bnsForge" data-item-id="{{id}}">{{localize "BNS.Shape"}}</button>
+      {{#if awakened}}<button type="button" class="go" data-action="bnsOverlay">{{#if running}}{{localize "BNS.EndRelease"}}{{else}}{{localize "BNS.Use"}}{{/if}}</button>{{else}}<button type="button" class="go" data-action="bnsAwaken">{{localize "BNS.Awaken"}}</button>{{/if}}
+    </header>
+    <p class="extra">{{{text}}}</p>
+    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+  </article>
+  {{/with}}
+
+  {{#with bladeData}}
+  <article class="bns-stage blade {{#if running}}active running{{/if}}">
+    <header><div><small>{{localize "BNS.SealedBlade"}} · Tier {{tier}}{{#if aspect}} · {{aspect}}{{/if}}</small><h3>{{name}}</h3></div>
+      <ul class="facts"><li><b>{{dc}}</b> Command DC</li>{{#if running}}<li><b>{{left}}</b> {{localize "BNS.Rounds"}}</li>{{/if}}</ul>
+      <button type="button" data-action="bnsForge" data-item-id="{{id}}">{{localize "BNS.Shape"}}</button>
+      <button type="button" class="go" data-action="bnsBlade">{{#if running}}{{localize "BNS.SealAgain"}}{{else}}{{localize "BNS.Unseal"}}{{/if}}</button>
+    </header>
+    <div class="bns-will"><span>Loyalty · {{loyaltyName}} <span class="bns-pips">{{#each loyalty}}<i class="{{#if on}}on{{/if}}"></i>{{/each}}</span></span>
+      <span>Hunger <span class="bns-pips">{{#each hunger}}<i class="{{#if on}}on{{/if}}"></i>{{/each}}</span></span>
+      <button type="button" data-action="bnsCommand">Command Check</button><button type="button" data-action="bnsBite">Bite</button></div>
+    {{#if wish}}<p class="extra"><b>Wish.</b> {{wish}}</p>{{/if}}{{#if never}}<p class="extra"><b>Never.</b> {{never}}</p>{{/if}}
+    <ul class="bns-effects">{{#each effects}}{{> "systems/blades-and-souls/templates/bleach/effect.hbs" this}}{{/each}}</ul>
+    {{#each evolutions}}<p class="extra"><b>{{name}}.</b> {{{text}}}</p>{{/each}}
+  </article>
+  {{/with}}
+</section>

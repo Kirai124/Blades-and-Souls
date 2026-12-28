@@ -1,0 +1,102 @@
+{
+ "_id": "f6458abf1179ff9c",
+ "_key": "!items!f6458abf1179ff9c",
+ "name": "Pack Beast",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "pack-beast",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Alone, each of you was food. Together, you were a problem.</em></p><ul><li><strong>Skills:</strong> Athletics, Perception</li><li><strong>Tool or knowledge:</strong> Signals without words</li><li><strong>Feat:</strong> Perfect Timing or Squad Leader</li><li><strong>Things:</strong> A tooth from each member of your pack</li></ul><p><strong>Back to Back.</strong> As long as an ally stands next to you, neither of you can be surprised or flanked.</p><p><em>Who from your pack is still alive?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "e2a941572fcd590e": {
+    "_id": "e2a941572fcd590e",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ath",
+      "skills:prc"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "3e3675bbbc47421e": {
+    "_id": "3e3675bbbc47421e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.bf68d5cd4fb77369",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "a07a370d45c3fae7": {
+    "_id": "a07a370d45c3fae7",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.d88f8c39ec28bbdb",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.de6ff082dc578ae7",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "081ca5e0de9003c0",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Hueco Mundo Origins",
+   "tool": "Signals without words"
+  }
+ }
+}

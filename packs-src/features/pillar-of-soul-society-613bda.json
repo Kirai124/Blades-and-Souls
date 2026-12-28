@@ -1,0 +1,37 @@
+{
+ "_id": "613bda3fea4ff2f4",
+ "_key": "!items!613bda3fea4ff2f4",
+ "name": "Pillar of Soul Society",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "soul-reaper-evolution-7",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>No power can push your soul down anymore. Your Current Tier cannot be lowered against your will. Once per long rest, when you use a Release, you regain all of your Stamina.</p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper, Tier 7",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 20,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "soul-reaper",
+   "tier": 7
+  }
+ }
+}

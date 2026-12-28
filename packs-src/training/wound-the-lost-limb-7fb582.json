@@ -1,0 +1,35 @@
+{
+ "_id": "7fb582c10b8d570d",
+ "_key": "!items!7fb582c10b8d570d",
+ "name": "Wound: The Lost Limb",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-the-lost-limb",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>An arm, a leg, an eye. You have disadvantage on everything you need it for</p><p>Get it back, replace it or learn that you do not need it</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

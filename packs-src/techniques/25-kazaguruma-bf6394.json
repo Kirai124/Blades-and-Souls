@@ -1,0 +1,49 @@
+{
+ "_id": "bf6394acfecf8adb",
+ "_key": "!items!bf6394acfecf8adb",
+ "name": "#25 Kazaguruma ★",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "25-kazaguruma",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A small pinwheel of cutting wind. Make a Spirit Attack. On a hit, the target takes <strong>3d8 slashing</strong> damage.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "hado",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": true,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "3d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

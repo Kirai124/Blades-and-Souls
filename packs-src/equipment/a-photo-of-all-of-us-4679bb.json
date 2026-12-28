@@ -1,0 +1,37 @@
+{
+ "_id": "4679bb69e54ad4a2",
+ "_key": "!items!4679bb69e54ad4a2",
+ "name": "A Photo of All of Us",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "a-photo-of-all-of-us",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>It shows your group. Nobody took it</em></p>\n<p>Once per long rest, all of you regain 2 Stamina when you look at it together. If someone in the picture is in mortal danger, their face becomes pale.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

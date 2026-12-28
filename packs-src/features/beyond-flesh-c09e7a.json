@@ -1,0 +1,36 @@
+{
+ "_id": "c09e7adb8e875a31",
+ "_key": "!items!c09e7adb8e875a31",
+ "name": "Beyond Flesh",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-beyond-flesh",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 20, your Strength and Constitution increase by 2, and their maximum becomes 32. You always start a fight with full Momentum.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

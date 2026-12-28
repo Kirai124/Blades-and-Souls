@@ -1,0 +1,37 @@
+{
+ "_id": "358cfe73ec031dae",
+ "_key": "!items!358cfe73ec031dae",
+ "name": "Puppet of My Will",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "quincy-evolution-5",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Even a broken body obeys you, because you move it with strings of spirit particles. You ignore Bound, Staggered and exhaustion for up to 1 minute per long rest. You can also act normally while your body is paralyzed.</p>",
+   "chat": ""
+  },
+  "requirements": "Quincy, Tier 5",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 14,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "736a1152dab0e41c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "quincy",
+   "tier": 5
+  }
+ }
+}

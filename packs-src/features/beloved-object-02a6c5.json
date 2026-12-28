@@ -1,0 +1,36 @@
+{
+ "_id": "02a6c541f09afee3",
+ "_key": "!items!02a6c541f09afee3",
+ "name": "Beloved Object",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "fullbringer-beloved-object",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Choose one object that carries your memories: a pendant, a game console, a pair of boots. It is the source of your Fullbring and is built with the rules in <strong>Chapter 7</strong>. While you hold or wear it, you can use it as a weapon. If it is lost, you can feel its direction. If it is destroyed, you cannot use your Releases until you repair it or accept the loss in your Inner World.</p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e5bb1f2952f14a67",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "fullbringer"
+  }
+ }
+}

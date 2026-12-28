@@ -1,0 +1,12 @@
+{
+ "_id": "dede686222a0254b",
+ "_key": "!folders!dede686222a0254b",
+ "name": "Healing Kido",
+ "type": "Item",
+ "sorting": "a",
+ "sort": 2000,
+ "color": "#1b5c42",
+ "folder": null,
+ "description": "",
+ "flags": {}
+}

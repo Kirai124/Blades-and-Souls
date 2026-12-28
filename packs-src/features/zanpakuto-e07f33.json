@@ -1,0 +1,36 @@
+{
+ "_id": "e07f333fa73b4225",
+ "_key": "!items!e07f333fa73b4225",
+ "name": "Zanpakuto",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "soul-reaper-zanpakuto",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You own a Zanpakuto, built with the rules in <strong>Chapter 7</strong>. It is part of your soul. As a Bonus Action, you can call it to your hand if it is within 100 feet. If it breaks, it grows back during a long rest, unless something has damaged your soul itself.</p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "soul-reaper"
+  }
+ }
+}

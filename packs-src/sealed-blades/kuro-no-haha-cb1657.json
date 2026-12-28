@@ -1,0 +1,110 @@
+{
+ "_id": "cb1657820715c06c",
+ "_key": "!items!cb1657820715c06c",
+ "name": "Kuro-no-Haha",
+ "type": "weapon",
+ "img": "systems/blades-and-souls/assets/icons/sealed.svg",
+ "system": {
+  "identifier": "kuro-no-haha",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Tier 6 scythe, Aspect Shadow</em></p>\n<p><em>\"Mother of Black.\"</em> Every Menos carries a small piece of her. She calls all of them her children, and she wants them back.</p>\n<ul><li><strong>Effects:</strong> Domain, Swarm, Guardian Giant</li><li><strong>Wish:</strong> a family without war</li><li><strong>Special:</strong> Hollows below Tier 4 do not attack you, as long as you treat them with respect.</li></ul>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "equipped": false,
+  "proficient": 1,
+  "type": {
+   "value": "martialM",
+   "baseItem": ""
+  },
+  "properties": [
+   "fin",
+   "two",
+   "rch",
+   "mgc"
+  ],
+  "damage": {
+   "base": {
+    "number": 1,
+    "denomination": 10,
+    "types": [
+     "slashing"
+    ],
+    "bonus": ""
+   },
+   "versatile": {}
+  },
+  "range": {
+   "value": null,
+   "long": null,
+   "reach": 10,
+   "units": "ft"
+  },
+  "activities": {
+   "dnd5eactivity000": {
+    "_id": "dnd5eactivity000",
+    "type": "attack",
+    "activation": {
+     "type": "action",
+     "value": 1,
+     "condition": ""
+    },
+    "attack": {
+     "ability": "",
+     "bonus": "",
+     "critical": {
+      "threshold": null
+     },
+     "flat": false,
+     "type": {
+      "value": "melee",
+      "classification": "weapon"
+     }
+    },
+    "damage": {
+     "critical": {
+      "bonus": ""
+     },
+     "includeBase": true,
+     "parts": []
+    }
+   }
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "flags": {
+  "blades-and-souls": {
+   "category": "weapon",
+   "forge": {
+    "kind": "sealed",
+    "race": "",
+    "form": "glaive-or-scythe",
+    "bladeTier": 6,
+    "aspect": "shadow",
+    "loyalty": 0,
+    "hunger": 0,
+    "legendary": true,
+    "effects": {
+     "blade": [
+      "domain",
+      "swarm",
+      "guardian-giant"
+     ]
+    },
+    "wish": "a family without war"
+   }
+  }
+ }
+}

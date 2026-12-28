@@ -1,0 +1,37 @@
+{
+ "_id": "65e5de54dda63732",
+ "_key": "!items!65e5de54dda63732",
+ "name": "Weight of a Gillian",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "hollow-evolution-2",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Hundreds of voices whisper in your chest, and you are the loudest of them. Your maximum Hit Points increase by <strong>twice your level</strong>, and by 2 for every level you gain.</p>\n<p><em>You are ready for a <strong>Partial Release</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Hollow, Tier 2",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 4,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "48fae86fac0e3a44",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "hollow",
+   "tier": 2
+  }
+ }
+}

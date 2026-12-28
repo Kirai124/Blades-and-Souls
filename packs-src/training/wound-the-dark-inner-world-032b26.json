@@ -1,0 +1,35 @@
+{
+ "_id": "032b2692bf2ad1ec",
+ "_key": "!items!032b2692bf2ad1ec",
+ "name": "Wound: The Dark Inner World",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-the-dark-inner-world",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You cannot enter your Inner World, regain Resolve or gain Bond Marks</p><p>Somebody else has to go in first and leave a light on</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

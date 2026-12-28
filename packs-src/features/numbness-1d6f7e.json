@@ -1,0 +1,35 @@
+{
+ "_id": "1d6f7e83a5e6195a",
+ "_key": "!items!1d6f7e83a5e6195a",
+ "name": "Numbness",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "system": {
+  "identifier": "mixture-numbness",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The target takes 2 less damage per Tier from every hit for 1 minute</p><p><em>Saves use your Spirit Save DC.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Medic, Calling of the Mad Chemist",
+  "type": {
+   "value": "class",
+   "subtype": "mixture"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "a3406ed41d0a2302",
+ "flags": {
+  "blades-and-souls": {
+   "category": "mixture"
+  }
+ }
+}

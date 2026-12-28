@@ -1,0 +1,35 @@
+{
+ "_id": "3b24fa96aab881fe",
+ "_key": "!items!3b24fa96aab881fe",
+ "name": "Loud Heart",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "loud-heart",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Raise Charisma by 1.</li><li>You have 1 additional <strong>Resolve</strong>. You can only spend it when somebody else is in danger.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Tier 2",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

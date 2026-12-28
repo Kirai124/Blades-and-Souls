@@ -1,0 +1,36 @@
+{
+ "_id": "7671921beae3799a",
+ "_key": "!items!7671921beae3799a",
+ "name": "Hungry Flames",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-destruction-hungry-flames",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you roll damage for a Technique, you can reroll every 1 and 2 once.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Destruction",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "fc7cae0995bd5d97",
+ "_key": "!items!fc7cae0995bd5d97",
+ "name": "Sky Ladder",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "system": {
+  "identifier": "sky-ladder",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your High-Speed Step covers three times your speed. You can move up walls, over water and through falling debris.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "movement",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Self",
+  "duration": "1 minute",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9e3e2d00b88aa6a1",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

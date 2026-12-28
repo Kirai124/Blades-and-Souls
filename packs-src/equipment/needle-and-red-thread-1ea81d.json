@@ -1,0 +1,37 @@
+{
+ "_id": "1ea81d93b24997c0",
+ "_key": "!items!1ea81d93b24997c0",
+ "name": "Needle and Red Thread",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "needle-and-red-thread",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>From an old sewing box</em></p>\n<p>You connect two people. As long as both of them want it, they always know where the other one is, and they can share damage equally. If one of them cuts the thread, both feel it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

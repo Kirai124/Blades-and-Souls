@@ -1,0 +1,35 @@
+{
+ "_id": "9617b690fb0b4053",
+ "_key": "!items!9617b690fb0b4053",
+ "name": "Know Your Friends",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/release.svg",
+ "system": {
+  "identifier": "know-your-friends",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>Your area Effects never harm allies you can see.</li><li>They have half cover while they are inside the area.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "First Release",
+  "type": {
+   "value": "feat",
+   "subtype": "release"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "966b41827b379dbc",
+ "flags": {
+  "blades-and-souls": {
+   "category": "release"
+  }
+ }
+}

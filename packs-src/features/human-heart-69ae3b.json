@@ -1,0 +1,36 @@
+{
+ "_id": "69ae3b12b0ca4b81",
+ "_key": "!items!69ae3b12b0ca4b81",
+ "name": "Human Heart",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "fullbringer-human-heart",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You have <strong>2 Resolve</strong> instead of 1. A long rest restores both.</p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e5bb1f2952f14a67",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "fullbringer"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "93261c56068cd34c",
+ "_key": "!items!93261c56068cd34c",
+ "name": "Fushibi",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "fushibi",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You hang a web of invisible sparks over a 20-foot square. The first enemy that enters it takes <strong>2d8 fire</strong> damage. If you hit the web with a fire Hado, it explodes and adds 2 dice to that Hado.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "hado",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "1 minute (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "2d8",
+  "damageType": "fire",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

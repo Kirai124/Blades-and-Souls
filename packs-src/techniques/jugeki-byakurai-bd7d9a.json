@@ -1,0 +1,49 @@
+{
+ "_id": "bd7d9ae1a832f127",
+ "_key": "!items!bd7d9ae1a832f127",
+ "name": "Jugeki Byakurai",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "jugeki-byakurai",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A modified, blood-red Byakurai. Make a Spirit Attack. The target takes <strong>18d8 lightning</strong> damage. It ignores resistance, Hierro and barriers of Rank 4 or lower.</p>",
+   "chat": ""
+  },
+  "rank": 5,
+  "list": "hado",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "200 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": true,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "18d8",
+  "damageType": "lightning",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": true,
+  "ignoreHierro": true,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

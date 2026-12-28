@@ -1,0 +1,36 @@
+{
+ "_id": "f400a0cc382018b6",
+ "_key": "!items!f400a0cc382018b6",
+ "name": "Gun and Blade",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "marksman-discipline-of-the-close-range-gun-and-blade",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You have no disadvantage on ranged attacks next to enemies. After a ranged attack, you can make one melee attack with your weapon or fist as a Bonus Action.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman, Discipline of the Close Range",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

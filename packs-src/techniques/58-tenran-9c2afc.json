@@ -1,0 +1,51 @@
+{
+ "_id": "9c2afccf8f2df80f",
+ "_key": "!items!9c2afccf8f2df80f",
+ "name": "#58 Tenran",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "58-tenran",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You let a storm out of your hand. Strength save. A creature takes <strong>10d8 slashing</strong> damage and is Launched 40 feet, or it takes half damage on a success.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "hado",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "60-foot cone",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "str",
+  "half": true,
+  "damage": "10d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "launched"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "dfffa9a14cac6ed6",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

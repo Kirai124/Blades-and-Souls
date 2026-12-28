@@ -1,0 +1,36 @@
+{
+ "_id": "35aec8d627f33d7f",
+ "_key": "!items!35aec8d627f33d7f",
+ "name": "The Four Arts",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "system": {
+  "identifier": "soul-reaper-the-four-arts",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Every Soul Reaper learns four arts, but one of them comes naturally to you. Choose one:</p>\n<ul><li><strong>Zanjutsu (Sword).</strong> You gain +1 to attack rolls with your Zanpakuto, and its damage die is one step higher.</li><li><strong>Hakuda (Body).</strong> Your unarmed strikes deal 1d8 damage, and you have advantage on checks to grapple.</li><li><strong>Hoho (Step).</strong> Your speed increases by 10 feet. Your first High-Speed Step in each combat costs no Stamina.</li><li><strong>Kido (Spells).</strong> You learn one additional Rank 1 Kido. Your maximum Reiryoku increases by your level.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper",
+  "type": {
+   "value": "race",
+   "subtype": "trait"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "trait",
+   "race": "soul-reaper"
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "_id": "de5bbe83d2d282a3",
+ "_key": "!items!de5bbe83d2d282a3",
+ "name": "Long Way Down",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "marksman-discipline-of-the-single-shot-long-way-down",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Your range is doubled. When you hit a target more than 100 feet away, you deal extra damage equal to your level. You can do this once per turn.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman, Discipline of the Single Shot",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

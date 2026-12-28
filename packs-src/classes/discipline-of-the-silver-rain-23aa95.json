@@ -1,0 +1,114 @@
+{
+ "_id": "23aa954cd3aee741",
+ "_key": "!items!23aa954cd3aee741",
+ "name": "Discipline of the Silver Rain",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "discipline-of-the-silver-rain",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Area: one arrow is polite, a thousand are honest</em></p><ul><li><strong>3: Scatter.</strong> As your Action, you cover a 15-foot circle within your range. Each creature in it makes a Dexterity saving throw or takes your weapon damage plus your Mark Die, or half as much on a success.</li><li><strong>7: Heavy Rain.</strong> The circle becomes 25 feet wide, and you choose who is not hit. You add one more Mark Die to the damage.</li><li><strong>13: Pinned Down.</strong> The ground covered by Scatter is difficult terrain for 1 minute. Enemies inside cannot use High-Speed Step.</li><li><strong>18: Sky of Light.</strong> You use Scatter twice with one Action, on two different places.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "marksman",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "22c6c9468753b04d": {
+    "_id": "22c6c9468753b04d",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.0a61758cf37d8ff8",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "2808f812f80a3e68": {
+    "_id": "2808f812f80a3e68",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8c5313d90f5072ea",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "ed54c92fe2de3414": {
+    "_id": "ed54c92fe2de3414",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.cb442db8be6007c7",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "0c898cfe5e13296f": {
+    "_id": "0c898cfe5e13296f",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.9b4b39d10542872c",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

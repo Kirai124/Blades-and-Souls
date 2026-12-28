@@ -1,0 +1,36 @@
+{
+ "_id": "64a7d969db6c60a9",
+ "_key": "!items!64a7d969db6c60a9",
+ "name": "Borrowed Things",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "borrowed-things",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>During a long rest, you can bond with a stranger's beloved object. For one day, you have one skill, tool or Rank 1 Technique of its owner.</p>",
+   "chat": ""
+  },
+  "requirements": "Fullbringer",
+  "type": {
+   "value": "feat",
+   "subtype": "racial"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "81a42cdd215ee1d6",
+ "flags": {
+  "blades-and-souls": {
+   "category": "racial",
+   "race": "fullbringer"
+  }
+ }
+}

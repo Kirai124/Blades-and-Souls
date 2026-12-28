@@ -1,0 +1,37 @@
+{
+ "_id": "19116e459ef85fde",
+ "_key": "!items!19116e459ef85fde",
+ "name": "Second Art",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "soul-reaper-evolution-3",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Choose another option from <strong>The Four Arts</strong>. If you choose the one you already have, you gain its benefits a second time. For Hakuda, your unarmed strikes then deal 2d8.</p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper, Tier 3",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 7,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "soul-reaper",
+   "tier": 3
+  }
+ }
+}

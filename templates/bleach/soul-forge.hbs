@@ -1,0 +1,158 @@
+<div class="fg">
+  <header class="fg-head">
+    <div class="bns-diamond"><img src="{{#if bladeIcon}}{{bladeIcon}}{{else}}{{icon}}{{/if}}" alt=""></div>
+    <div class="fg-title"><h2>{{title}}</h2><p>{{itemName}}{{#if owner}} · {{owner}}{{/if}}</p></div>
+    <nav class="fg-tabs">
+      {{#each tabs}}<a data-action="stage" data-id="{{id}}" class="{{#if on}}on{{/if}} {{#if off}}off{{/if}}">{{label}}</a>{{/each}}
+    </nav>
+  </header>
+  <div class="fg-body">
+    <ol class="fg-steps">
+      {{#each steps}}<li class="{{#if on}}on{{/if}}" data-action="step" data-id="{{id}}"><b>{{label}}</b><small>{{value}}</small></li>{{/each}}
+    </ol>
+
+    <section class="fg-mid">
+      {{#if is.form}}
+        {{#if inherit}}<div class="fg-row {{#if inherit.on}}on{{/if}}" data-action="set" data-key="{{inherit.key}}" data-id=""><i class="box"></i><div><b>Same form as before</b><small>Your weapon keeps its shape in this Release.</small></div></div>{{/if}}
+        {{#each forms}}
+        <div class="fg-row {{#if on}}on{{/if}}" data-action="form" data-id="{{id}}"><i class="box"></i>
+          <div><b>{{name}}</b><small>{{{special}}}</small></div>
+          <span class="fg-num">{{damage}}{{#if versatile}} / {{versatile}}{{/if}}<small>{{rangeText}}</small></span></div>
+        {{/each}}
+      {{/if}}
+
+      {{#if is.aspect}}
+        {{#each aspects}}
+        <div class="fg-group"><h4>{{label}}</h4>
+          {{#each list}}
+          <div class="fg-row {{#if on}}on{{/if}}" data-action="set" data-key="aspect" data-id="{{id}}"><i class="box"></i>
+            <div><b>{{name}}</b><small>{{gift}}</small><small class="aff">{{affinityText}}</small></div><span class="fg-num small">{{typeLabel}}</span></div>
+          {{/each}}
+        </div>
+        {{/each}}
+        <div class="fg-group"><h4>Your own Aspect</h4>
+          <div class="fg-row {{#if custom.on}}on{{/if}}" data-action="set" data-key="aspect" data-id="custom"><i class="box"></i><div><b>Invent one with your GM</b><small>Rust, paint, chess, homesickness, a single perfect song</small></div></div>
+          {{#if custom.on}}
+          <div class="fg-form">
+            <label>Name<input type="text" data-field="custom.name" value="{{custom.name}}"></label>
+            <label>Damage type<select data-field="custom.type">{{selectOptions damageTypes selected=custom.type}}</select></label>
+            <label class="wide">Gift<input type="text" data-field="custom.gift" value="{{custom.gift}}"></label>
+            <label>Affinity<select data-field="custom.affinity1"><option value=""></option>{{selectOptions effectNames selected=custom.affinity1}}</select></label>
+            <label>Affinity<select data-field="custom.affinity2"><option value=""></option>{{selectOptions effectNames selected=custom.affinity2}}</select></label>
+          </div>
+          {{/if}}
+        </div>
+      {{/if}}
+
+      {{#if is.nature}}
+        {{#each natures}}
+        <div class="fg-row tall {{#if on}}on{{/if}}" data-action="set" data-key="nature" data-id="{{id}}"><i class="box"></i><div><b>{{name}}</b><div class="fg-text">{{{text}}}</div></div></div>
+        {{/each}}
+      {{/if}}
+
+      {{#if is.effects}}
+        <div class="fg-tools">
+          <input type="search" data-search placeholder="Search effects" value="{{search}}">
+          <a class="chip {{#if filter.all}}on{{/if}}" data-action="filter" data-id="all">All</a>
+          <a class="chip {{#if filter.can}}on{{/if}}" data-action="filter" data-id="can">Can buy</a>
+          <a class="chip {{#if filter.chosen}}on{{/if}}" data-action="filter" data-id="chosen">Chosen</a>
+        </div>
+        {{#if locked}}<p class="fg-note">This Release is still asleep ({{needText}}). You can plan it already.</p>{{/if}}
+        {{#each groups}}
+        <div class="fg-group"><h4>{{label}}</h4>
+          {{#each list}}
+          <div class="fg-row {{#if on}}on{{/if}} {{#if locked}}lock{{/if}}" data-name="{{search}}" data-action="effect" data-id="{{id}}"><i class="box {{#if twice}}two{{/if}}"></i>
+            <div><b>{{name}}</b>{{#if twice}} <em>×2</em>{{/if}} <span class="size">{{size}}</span><div class="fg-text">{{{text}}}</div>
+              {{#if choice}}<label class="pick">Damage type <select data-field="choices.second-skin"><option value=""></option>{{selectOptions @root.damageTypes selected=choice.value}}</select></label>{{/if}}
+              {{#if leak}}<a class="chip {{#if leaking}}on{{/if}}" data-action="set" data-key="leak" data-id="{{id}}">Always works, even while sealed</a>{{/if}}
+              {{#if always}}<a class="chip {{#if alwaysOn}}on{{/if}}" data-action="set" data-key="always" data-id="{{id}}">Even While It Sleeps</a>{{/if}}
+            </div>
+            <span class="fg-num">{{#if cheap}}<s>{{cost}}</s> {{low}}{{else}}{{cost}}{{/if}}</span></div>
+          {{/each}}
+        </div>
+        {{else}}<p class="fg-note">Nothing here yet.</p>{{/each}}
+      {{/if}}
+
+      {{#if is.flaws}}
+        <p class="fg-note">Flaws give up to 2 additional Soul Points per Release. They must matter in the fight.</p>
+        {{#each flaws}}
+        <div class="fg-row {{#if on}}on{{/if}}" data-action="flaw" data-id="{{id}}"><i class="box"></i><div><b>{{name}}</b><small>{{{text}}}</small></div><span class="fg-num">+{{points}}</span></div>
+        {{/each}}
+      {{/if}}
+
+      {{#if is.race}}
+        {{#each sections}}
+        <div class="fg-group"><h4>{{label}}</h4>
+          {{#if hint}}<p class="fg-note">{{hint}}</p>{{/if}}
+          {{#if field}}<textarea data-field="{{key}}" rows="2">{{value}}</textarea>
+          {{else}}{{#each list}}
+          <div class="fg-row {{#if on}}on{{/if}}" data-action="pick" data-key="{{../key}}" data-id="{{id}}" data-max="{{../max}}"><i class="box"></i><div><b>{{name}}</b><div class="fg-text">{{{text}}}</div></div></div>
+          {{/each}}{{/if}}
+        </div>
+        {{/each}}
+      {{/if}}
+
+      {{#if is.name}}
+        <div class="fg-form">
+          <label class="wide">Name of the sealed weapon<input type="text" data-field="x" data-item="name" value="{{itemName}}"></label>
+          {{#each names}}
+          <h4 class="wide">{{label}}</h4>
+          <label class="{{#unless first}}wide{{/unless}}">Name<input type="text" data-field="names.{{id}}" value="{{name}}"></label>
+          {{#if first}}<label>Command<input type="text" data-field="command" value="{{@root.forge.command}}" placeholder="Arrive, ..."></label>{{/if}}
+          <label class="wide">Look: how does it change, what happens to the air, what does your enemy hear?<textarea rows="3" data-field="looks.{{id}}">{{look}}</textarea></label>
+          {{/each}}
+        </div>
+      {{/if}}
+
+      {{#if is.will}}
+        <div class="fg-will">
+          <div><h4>Loyalty: {{loyaltyName}}</h4><div class="bns-pips big">{{#each loyaltyPips}}<a data-action="number" data-key="loyalty" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</div></div>
+          <div><h4>Loyalty Marks</h4><div class="bns-pips big gold">{{#each markPips}}<a data-action="number" data-key="loyaltyMarks" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</div></div>
+          <div><h4>Hunger: {{hungerText}}</h4><div class="bns-pips big">{{#each hungerPips}}<a data-action="number" data-key="hunger" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</div></div>
+        </div>
+        <h4>Feed it</h4>
+        <div class="fg-feed">
+          <button type="button" data-action="number" data-key="hunger" data-delta="-3">It killed an equal <b>−3</b></button>
+          <button type="button" data-action="number" data-key="hunger" data-delta="-1">It killed one Tier below, Reiryoku or blood <b>−1</b></button>
+          <button type="button" data-action="number" data-key="hunger" data-delta="-9">What it has dreamed of <b>0</b></button>
+          <button type="button" data-action="number" data-key="hunger" data-delta="1">Failed check, or no fight since the last rest <b>+1</b></button>
+        </div>
+        <div class="fg-form">
+          <label>Name of the Hollow<input type="text" data-field="hollowName" value="{{forge.hollowName}}"></label>
+          <label>Its human name<input type="text" data-field="humanName" value="{{forge.humanName}}"></label>
+          <label class="wide">Character<input type="text" data-field="character" value="{{forge.character}}"></label>
+          <label class="wide">Its wish<input type="text" data-field="wish" value="{{forge.wish}}"></label>
+          <label class="wide">It will never<input type="text" data-field="never" value="{{forge.never}}"></label>
+          <label class="check"><input type="checkbox" data-field="asleep" {{checked forge.asleep}}> The rest of its power is asleep (Command DC +2)</label>
+        </div>
+      {{/if}}
+
+      {{#if is.evolutions}}
+        <p class="fg-note">One Evolution at Blade Tiers 3, 5 and 7. You can have {{evolutionMax}} now.</p>
+        {{#each evolutions}}
+        <div class="fg-row {{#if on}}on{{/if}}" data-action="pick" data-key="evolutions" data-id="{{id}}" data-max="3"><i class="box"></i><div><b>{{name}}</b><small>{{{text}}}</small></div></div>
+        {{/each}}
+      {{/if}}
+    </section>
+
+    <aside class="fg-sum">
+      <small>Soul Points · {{stageLabel}}</small>
+      <div class="fg-points {{#if over}}over{{/if}}"><b>{{spent}}</b><span>/ {{points}}</span></div>
+      <div class="bns-pips">{{#each pips}}<i class="{{#if on}}on{{/if}} {{#if over}}bad{{/if}}"></i>{{/each}}</div>
+      {{#if isGM}}{{#unless is.sealed}}<label class="fg-adjust">Bonus points <input type="text" data-field="adjust.{{stage}}" data-dtype="Number" value="{{#with (lookup forge.adjust stage)}}{{this}}{{/with}}" placeholder="0"></label>{{/unless}}{{/if}}
+      {{#if is.sealed}}
+      <div class="fg-tier"><small>Blade Tier</small><div><button type="button" data-action="number" data-key="bladeTier" data-delta="-1">−</button><b>{{bladeTier}}</b><button type="button" data-action="number" data-key="bladeTier" data-delta="1">+</button></div></div>
+      <dl><dt>Command DC</dt><dd>{{dc}}</dd><dt>Loyalty</dt><dd>{{loyalty}} · {{loyaltyName}}</dd><dt>Hunger</dt><dd>{{forge.hunger}} · {{hungerText}}</dd></dl>
+      {{#if owner}}<button type="button" data-action="command"><i class="fa-solid fa-dice-d20"></i> Command Check</button>{{/if}}
+      {{else}}
+      {{#if command}}<div class="fg-cmd"><small>Command</small><q>{{command}}</q></div>{{/if}}
+      {{/if}}
+      <dl>
+        <dt>Signature</dt><dd>{{signature}}</dd>
+        {{#if aspect}}<dt>Aspect</dt><dd>{{aspect.name}}</dd><dt>Affinity</dt><dd>{{affinity}}</dd><dt>Gift</dt><dd>{{aspect.gift}}</dd>{{/if}}
+        {{#if is.spirit}}<dt>Bond {{bond}} · {{bondName}}</dt><dd><span class="bns-pips">{{#each marks}}<i class="{{#if on}}on{{/if}}"></i>{{/each}}</span></dd>{{/if}}
+      </dl>
+      <button type="button" class="go" data-action="done">Done</button>
+    </aside>
+  </div>
+</div>

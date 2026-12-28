@@ -1,0 +1,49 @@
+{
+ "_id": "73655dc744a81984",
+ "_key": "!items!73655dc744a81984",
+ "name": "Kukan Ten'i",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "kukan-teni",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You exchange two places of up to 60 feet that you know well, together with everything in them. Unwilling creatures can make a Charisma save to stay behind. The punishment is the same.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Unlimited",
+  "duration": "Instant, forbidden",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": true,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "cha",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

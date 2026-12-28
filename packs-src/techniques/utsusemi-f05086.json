@@ -1,0 +1,49 @@
+{
+ "_id": "f0508695383f1f09",
+ "_key": "!items!f0508695383f1f09",
+ "name": "Utsusemi",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "system": {
+  "identifier": "utsusemi",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The cicada leaves its shell. When an attack hits you, only your coat was there. You take no damage and appear within 30 feet. This works <strong>once per combat</strong>.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "movement",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "Self",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9e3e2d00b88aa6a1",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

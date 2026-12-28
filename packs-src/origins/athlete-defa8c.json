@@ -1,0 +1,102 @@
+{
+ "_id": "defa8c99acb5e2ff",
+ "_key": "!items!defa8c99acb5e2ff",
+ "name": "Athlete",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "athlete",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Second place is a nightmare that comes back.</em></p><ul><li><strong>Skills:</strong> Athletics, Acrobatics</li><li><strong>Tool or knowledge:</strong> One sport, including all of its equipment</li><li><strong>Feat:</strong> Restless Feet or Iron Lungs</li><li><strong>Things:</strong> Running shoes, a medal, tape</li></ul><p><strong>One More Lap.</strong> Once per long rest, you ignore the effects of exhaustion for 10 minutes and regain 2 Stamina.</p><p><em>What would you be without your body?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "8d535d90f5665371": {
+    "_id": "8d535d90f5665371",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:acr",
+      "skills:ath"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "dabed6b7563b2b15": {
+    "_id": "dabed6b7563b2b15",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.9bb101096477cd7f",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "6954baf433bde726": {
+    "_id": "6954baf433bde726",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.44e8f9293796e8b7",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f6fcbc72e086d37e",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "One sport, including all of its equipment"
+  }
+ }
+}

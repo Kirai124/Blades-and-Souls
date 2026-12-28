@@ -1,0 +1,43 @@
+{
+ "_id": "99a0d8ce521e76a4",
+ "_key": "!items!99a0d8ce521e76a4",
+ "name": "Spirit-forged Heavy Armor",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "system": {
+  "identifier": "spirit-forged-heavy-armor",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Armor Class 19. Reduces each hit by <strong>7</strong>. You do not add your Tier to your Armor Class while you wear it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 3000,
+   "denomination": "kan"
+  },
+  "armor": {
+   "value": 18,
+   "magicalBonus": 1,
+   "dex": 0
+  },
+  "type": {
+   "value": "heavy",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "f5d2b50b4d77f763",
+ "flags": {
+  "blades-and-souls": {
+   "reduction": 7,
+   "category": "armor"
+  }
+ }
+}

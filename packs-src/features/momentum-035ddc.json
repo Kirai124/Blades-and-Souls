@@ -1,0 +1,36 @@
+{
+ "_id": "035ddcea0609b0c8",
+ "_key": "!items!035ddcea0609b0c8",
+ "name": "Momentum",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-momentum",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 2, every impact makes you faster and heavier. You gain 1 <strong>Momentum</strong>:</p>\n<ul><li>each time you hit with an unarmed strike,</li><li>the first time an attack damages you in a round.</li></ul>\n<p>Each point adds <strong>+1 damage</strong> to your unarmed strikes. If a full round passes without you gaining any, you lose all of it.</p>\n<p><strong>Finisher.</strong> When you hit with an unarmed strike, you can spend all your Momentum. The strike deals an extra <strong>1d8 damage per point</strong>, and the target makes a Strength saving throw as if you had used Heavy Blow with 2 Stamina. You can do this once per turn.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

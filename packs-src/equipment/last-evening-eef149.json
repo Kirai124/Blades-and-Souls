@@ -1,0 +1,43 @@
+{
+ "_id": "eef149df5bfb2150",
+ "_key": "!items!eef149df5bfb2150",
+ "name": "Last evening",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "last-evening",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>3d8 poison damage at the start of each turn, until it succeeds on the save (Constitution save, DC 19)</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 5000,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "poison",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "b5475d40d0126332",
+ "flags": {
+  "blades-and-souls": {
+   "burst": {
+    "damage": "3d8",
+    "type": "poison",
+    "save": "con",
+    "dc": 19,
+    "half": false
+   }
+  }
+ }
+}

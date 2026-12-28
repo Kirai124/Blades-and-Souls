@@ -1,0 +1,36 @@
+{
+ "_id": "a66a3610318ac0fb",
+ "_key": "!items!a66a3610318ac0fb",
+ "name": "The True Soul",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/soul.svg",
+ "system": {
+  "identifier": "the-true-soul",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>For a hybrid whose Sleeping Soul opens its eyes completely</em></p>\n<p>It never was the second one. It was only waiting until you were strong enough.</p>\n<ul><li>You have <strong>all traits and all evolutions</strong> of your second race.</li><li><strong>Inner Conflict</strong> ends if it has not ended yet, and you no longer have the weaknesses of your second race.</li><li>Your Overlay becomes a real <strong>Release</strong> with its own name. It can be active together with your other one, and it has as many Soul Points as your First Release.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Given by the GM",
+  "type": {
+   "value": "feat",
+   "subtype": "transcendent"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "09ea87d2103bfc3b",
+ "flags": {
+  "blades-and-souls": {
+   "category": "transcendent",
+   "gmOnly": true
+  }
+ }
+}

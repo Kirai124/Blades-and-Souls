@@ -1,0 +1,35 @@
+{
+ "_id": "ba9f45f5cdf80440",
+ "_key": "!items!ba9f45f5cdf80440",
+ "name": "Ordeal: Last One Awake",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-last-one-awake",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Five warriors sit around a fire. Whoever sleeps loses</em></p>\n<p>A Constitution save every night, DC 12 and 2 higher each time. The stories you hear are worth more than the victory.</p>\n<p><strong>Special reward:</strong> Everyone at the fire teaches you a Technique of Rank 3 or lower. Choose one.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "_id": "43b9af18ba0bd961",
+ "_key": "!items!43b9af18ba0bd961",
+ "name": "Open Up",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/fullbring.svg",
+ "system": {
+  "identifier": "open-up",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The door in front of you leads to another door you know in the same city. Everybody can walk through.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "fullbring",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Touch",
+  "duration": "1 minute",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "47830f65ad7bfc8e",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "_id": "6d990a6efe8d6253",
+ "_key": "!items!6d990a6efe8d6253",
+ "name": "Last of the Family",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "last-of-the-family",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>There used to be a big table. Now there is only your chair.</em></p><ul><li><strong>Skills:</strong> History, Religion</li><li><strong>Tool or knowledge:</strong> Family rituals and silver tools</li><li><strong>Feat:</strong> Long Shot or One More Round</li><li><strong>Things:</strong> An old cross, a family tree with crossed-out names</li></ul><p><strong>Old Silver.</strong> You own an heirloom. Once per long rest, it saves you: a hit against you deals only half damage, and the heirloom gets a scratch.</p><p><em>Who crossed out the last name?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "b3b4e73f7ca652ad": {
+    "_id": "b3b4e73f7ca652ad",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:his",
+      "skills:rel"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "cc1c102440f03370": {
+    "_id": "cc1c102440f03370",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.67b5f3656cfb159a",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "1f87f8ba739ffc57": {
+    "_id": "1f87f8ba739ffc57",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.e0fa902e6cb4bd10",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.2b862ec8c4b3b24a",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "dad3498b668d0132",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Wandenreich Origins",
+   "tool": "Family rituals and silver tools"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "85d16f137e1c15ff",
+ "_key": "!items!85d16f137e1c15ff",
+ "name": "Healing salve",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "system": {
+  "identifier": "healing-salve",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 2d8 + 2 Hit Points</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 25,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "hp": "2d8 + 2"
+   }
+  }
+ }
+}

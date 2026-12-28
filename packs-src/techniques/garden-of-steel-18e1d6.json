@@ -1,0 +1,49 @@
+{
+ "_id": "18e1d6258207f3bf",
+ "_key": "!items!18e1d6258207f3bf",
+ "name": "Garden of Steel",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "garden-of-steel",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You turn once, and everyone around you bleeds. Each enemy within range makes a Dexterity save and takes <strong>8d8 slashing</strong> damage, or half on a success.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "sword",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "Self, 15 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "dex",
+  "half": true,
+  "damage": "8d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

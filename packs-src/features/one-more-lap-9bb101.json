@@ -1,0 +1,35 @@
+{
+ "_id": "9bb101096477cd7f",
+ "_key": "!items!9bb101096477cd7f",
+ "name": "One More Lap",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-athlete-one-more-lap",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, you ignore the effects of exhaustion for 10 minutes and regain 2 Stamina.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Athlete",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

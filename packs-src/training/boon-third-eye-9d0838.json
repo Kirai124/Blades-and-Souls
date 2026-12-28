@@ -1,0 +1,36 @@
+{
+ "_id": "9d0838da7e9809d2",
+ "_key": "!items!9d0838da7e9809d2",
+ "name": "Boon: Third Eye",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "boon-third-eye",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You add a new option to something your class or race lets you choose from, such as a Sword Form, an Arrowhead or a Mutation.</p><p><em>Costs 2 Boons.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Training Boon",
+  "type": {
+   "value": "feat",
+   "subtype": "boon"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e04e721c354898c7",
+ "flags": {
+  "blades-and-souls": {
+   "category": "boon",
+   "cost": 2
+  }
+ }
+}

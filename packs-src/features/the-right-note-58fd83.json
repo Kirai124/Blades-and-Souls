@@ -1,0 +1,35 @@
+{
+ "_id": "58fd8358aab46ad7",
+ "_key": "!items!58fd8358aab46ad7",
+ "name": "The Right Note",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-musician-the-right-note",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>During a short rest, you can play something. Everyone who listens regains 1 additional Stamina.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Musician",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

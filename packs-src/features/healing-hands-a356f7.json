@@ -1,0 +1,36 @@
+{
+ "_id": "a356f715e79e8bb7",
+ "_key": "!items!a356f715e79e8bb7",
+ "name": "Healing Hands",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "medic-healing-hands",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You carry a <strong>Vital Pool</strong> of healing energy. It refills after a long rest, and you regain half of it after a short rest. As a Bonus Action, you touch a creature and give it Hit Points from your pool, up to the <strong>Per Touch</strong> value in the table. As an Action, you can give twice as much.</p>",
+   "chat": ""
+  },
+  "requirements": "Medic",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9f8c6a0eb985c4ce",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "medic"
+  }
+ }
+}

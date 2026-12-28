@@ -1,0 +1,49 @@
+{
+ "_id": "dea27f354aba8915",
+ "_key": "!items!dea27f354aba8915",
+ "name": "Senka",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "system": {
+  "identifier": "senka",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Only after you used High-Speed Step this turn. You stand behind the target and strike the source of its power. The hit deals <strong>4d8</strong> extra damage, and the target loses 10 Reiryoku.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "movement",
+  "activation": "hit",
+  "time": "Part of a hit",
+  "range": "Weapon",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dex",
+  "save": "",
+  "half": false,
+  "damage": "4d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9e3e2d00b88aa6a1",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

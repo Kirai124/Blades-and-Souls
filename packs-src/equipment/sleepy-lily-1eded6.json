@@ -1,0 +1,35 @@
+{
+ "_id": "1eded66a27f2a184",
+ "_key": "!items!1eded66a27f2a184",
+ "name": "Sleepy lily",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "sleepy-lily",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Speed is halved for 1 minute (Constitution save, DC 13)</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 60,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "poison",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "b5475d40d0126332",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

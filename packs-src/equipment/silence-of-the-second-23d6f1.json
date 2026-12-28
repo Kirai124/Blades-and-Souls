@@ -1,0 +1,35 @@
+{
+ "_id": "23d6f1691fd88396",
+ "_key": "!items!23d6f1691fd88396",
+ "name": "Silence of the Second",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "silence-of-the-second",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>It cannot use Techniques until the end of its next turn (Constitution save, DC 17)</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 1000,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "poison",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "b5475d40d0126332",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

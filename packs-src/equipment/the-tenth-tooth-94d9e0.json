@@ -1,0 +1,37 @@
+{
+ "_id": "94d9e036d1ab1940",
+ "_key": "!items!94d9e036d1ab1940",
+ "name": "The Tenth Tooth",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "the-tenth-tooth",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>A fang on a black cord</em></p>\n<p>Your critical hits deal one additional die for each creature of your Tier you have defeated today, up to five. The tooth grows warmer with each of them.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "_id": "c014d3ea4b30fb43",
+ "_key": "!items!c014d3ea4b30fb43",
+ "name": "Sword Smith's Apprentice",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "sword-smiths-apprentice",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Empty blades are not silent. They are waiting.</em></p><ul><li><strong>Skills:</strong> Perception, Insight</li><li><strong>Tool or knowledge:</strong> Smith's tools</li><li><strong>Feat:</strong> Weapon Devotion or Iron Lungs</li><li><strong>Things:</strong> Hammer, whetstone, a blade that never had an owner</li></ul><p><strong>It Speaks in Steel.</strong> You hold a weapon for one minute and learn how its owner fights and whether it wants to belong to them.</p><p><em>Which weapon should never have been forged?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "70f25dc9448c120b": {
+    "_id": "70f25dc9448c120b",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ins",
+      "skills:prc"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "499f39a9003e4af7": {
+    "_id": "499f39a9003e4af7",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4e5da71da8cf28cc",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "01ce97b562ab1dbc": {
+    "_id": "01ce97b562ab1dbc",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a58aa87d64c9ee24",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.f6fcbc72e086d37e",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Smith's tools"
+  }
+ }
+}

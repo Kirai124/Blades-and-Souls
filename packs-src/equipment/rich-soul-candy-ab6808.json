@@ -1,0 +1,39 @@
+{
+ "_id": "ab68082061a32424",
+ "_key": "!items!ab68082061a32424",
+ "name": "Rich soul candy",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "system": {
+  "identifier": "rich-soul-candy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 15 Reiryoku</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "reiryoku": "15"
+   }
+  }
+ }
+}

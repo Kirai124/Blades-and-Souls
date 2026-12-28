@@ -1,0 +1,35 @@
+{
+ "_id": "b40a854938014e3f",
+ "_key": "!items!b40a854938014e3f",
+ "name": "Hand",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "system": {
+  "identifier": "marksman-shot-hand",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Constitution save or it drops what it holds</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": "calledShot"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6a63e14d9c79c47c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "calledShot"
+  }
+ }
+}

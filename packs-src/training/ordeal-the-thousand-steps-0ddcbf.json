@@ -1,0 +1,35 @@
+{
+ "_id": "0ddcbf9cac02414b",
+ "_key": "!items!0ddcbf9cac02414b",
+ "name": "Ordeal: The Thousand Steps",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-the-thousand-steps",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Climb a stairway with the weight of a house on your back</em></p>\n<p>Three Constitution saves in a row: DC 13, 16, 19. Between them, you can throw away something important to gain advantage.</p>\n<p><strong>Special reward:</strong> Your maximum Stamina increases by 3.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

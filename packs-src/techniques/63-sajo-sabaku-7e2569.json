@@ -1,0 +1,51 @@
+{
+ "_id": "7e2569006c0d3134",
+ "_key": "!items!7e2569006c0d3134",
+ "name": "#63 Sajo Sabaku",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "63-sajo-sabaku",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Thick chains wrap around the target. Strength save, or it is Bound. It has disadvantage on all attempts to break free. You do not need concentration.</p>",
+   "chat": ""
+  },
+  "rank": 4,
+  "list": "bakudo",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "90 feet",
+  "duration": "1 minute",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "str",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "bound"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

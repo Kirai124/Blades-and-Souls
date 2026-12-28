@@ -1,0 +1,51 @@
+{
+ "_id": "72bfbf982c67d8a8",
+ "_key": "!items!72bfbf982c67d8a8",
+ "name": "Blendlicht",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/quincy.svg",
+ "system": {
+  "identifier": "blendlicht",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>An arrow that bursts into white light. Creatures within 10 feet of the target point make a Constitution save or are blinded until the end of their next turn.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "quincy",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dexspirit",
+  "save": "con",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "blinded"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "a58f1565a2cb7b5b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

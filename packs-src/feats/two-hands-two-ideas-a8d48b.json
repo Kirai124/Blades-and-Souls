@@ -1,0 +1,35 @@
+{
+ "_id": "a8d48be0a7b13b5a",
+ "_key": "!items!a8d48be0a7b13b5a",
+ "name": "Two Hands, Two Ideas",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "two-hands-two-ideas",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>While you hold two weapons, you have +1 to your Armor Class.</li><li>When you attack with your second weapon as a Bonus Action, you add your ability modifier to the damage. This includes a <strong>Sealed Blade</strong>.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

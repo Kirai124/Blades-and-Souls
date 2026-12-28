@@ -1,0 +1,49 @@
+{
+ "_id": "88b03e38fc93d68a",
+ "_key": "!items!88b03e38fc93d68a",
+ "name": "Flurry",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "flurry",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You make <strong>two</strong> unarmed strikes against one target. You do not add your modifier to the damage.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "unarmed",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "Unarmed",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

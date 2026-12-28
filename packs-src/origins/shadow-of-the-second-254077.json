@@ -1,0 +1,102 @@
+{
+ "_id": "254077897f1f7a58",
+ "_key": "!items!254077897f1f7a58",
+ "name": "Shadow of the Second",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "shadow-of-the-second",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You learned to be nobody. You were very good at it.</em></p><ul><li><strong>Skills:</strong> Stealth, Deception</li><li><strong>Tool or knowledge:</strong> Poisons or disguises</li><li><strong>Feat:</strong> Quiet Soul or Untouchable</li><li><strong>Things:</strong> Mask, black cloth, a list that you have to burn</li></ul><p><strong>No Name, No Face.</strong> If you do not want to be recognized, people only remember that somebody was there.</p><p><em>Whose name was on your last list?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "bf132f1e5a8bc160": {
+    "_id": "bf132f1e5a8bc160",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:dec",
+      "skills:ste"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "c96e62c59a4ee13e": {
+    "_id": "c96e62c59a4ee13e",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.44e63856243b359e",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "cbe72d7af8326952": {
+    "_id": "cbe72d7af8326952",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.86d1af5be2b06460",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.20ca9aef123dcac8",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Poisons or disguises"
+  }
+ }
+}

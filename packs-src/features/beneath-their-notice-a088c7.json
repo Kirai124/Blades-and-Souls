@@ -1,0 +1,35 @@
+{
+ "_id": "a088c78e68b8744b",
+ "_key": "!items!a088c78e68b8744b",
+ "name": "Beneath Their Notice",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-servant-of-the-white-palace-beneath-their-notice",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Powerful beings talk in front of you as if you were furniture, until you give them a reason to stop.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Servant of the White Palace",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

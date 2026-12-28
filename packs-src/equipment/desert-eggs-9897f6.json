@@ -1,0 +1,35 @@
+{
+ "_id": "9897f6de2e42b4ca",
+ "_key": "!items!9897f6de2e42b4ca",
+ "name": "Desert eggs",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "system": {
+  "identifier": "desert-eggs",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You do not need to eat or drink for a week. You wish you did</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 60,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "food",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "c9cd5be23b1eee98",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

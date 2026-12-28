@@ -1,0 +1,35 @@
+{
+ "_id": "fdf64df0f4892a9e",
+ "_key": "!items!fdf64df0f4892a9e",
+ "name": "Ordeal: The Broken Well",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-the-broken-well",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Lose your power on purpose and climb out as something else</em></p>\n<p>Your soul is cut from its source. You have one hour before you turn into a monster. Six boxes, as in a Training Arc, but each failure counts double.</p>\n<p><strong>Special reward:</strong> Your <strong>Sleeping Soul</strong> wakes up, or you gain one if you have none.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

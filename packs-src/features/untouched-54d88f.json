@@ -1,0 +1,36 @@
+{
+ "_id": "54d88fb6b67e5edb",
+ "_key": "!items!54d88fb6b67e5edb",
+ "name": "Untouched",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-the-moving-star-untouched",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>If you moved at least 20 feet on your turn, attacks against you have disadvantage until your next turn, until one hits you.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of the Moving Star",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

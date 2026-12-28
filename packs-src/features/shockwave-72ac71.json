@@ -1,0 +1,36 @@
+{
+ "_id": "72ac71fdac37fe8d",
+ "_key": "!items!72ac71fdac37fe8d",
+ "name": "Shockwave",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "brawler-shockwave",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>From level 9, your <strong>Heavy Blow</strong> costs 1 Stamina less, but at least 1. When a creature you Launched hits something, every enemy within 10 feet of the impact takes the same damage.</p>",
+   "chat": ""
+  },
+  "requirements": "Brawler",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e7387fb29bf544f4",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "brawler"
+  }
+ }
+}

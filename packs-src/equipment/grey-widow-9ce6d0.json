@@ -1,0 +1,43 @@
+{
+ "_id": "9ce6d0b0c32e6640",
+ "_key": "!items!9ce6d0b0c32e6640",
+ "name": "Grey widow",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "grey-widow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>4d8 poison damage, and no Reactions for one round (Constitution save, DC 15)</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 200,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "poison",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "b5475d40d0126332",
+ "flags": {
+  "blades-and-souls": {
+   "burst": {
+    "damage": "4d8",
+    "type": "poison",
+    "save": "con",
+    "dc": 15,
+    "half": false
+   }
+  }
+ }
+}

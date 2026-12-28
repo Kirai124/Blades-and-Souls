@@ -1,0 +1,35 @@
+{
+ "_id": "de6ff082dc578ae7",
+ "_key": "!items!de6ff082dc578ae7",
+ "name": "Squad Leader",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "system": {
+  "identifier": "squad-leader",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<ul><li>NPCs under your command use your Proficiency Bonus and deal extra damage equal to your Tier once per turn.</li><li>As a Bonus Action, you give one ally who can hear you advantage on their next attack roll.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "",
+  "type": {
+   "value": "feat",
+   "subtype": "general"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "31d2c2f3f6a33b6a",
+ "flags": {
+  "blades-and-souls": {
+   "category": "general"
+  }
+ }
+}

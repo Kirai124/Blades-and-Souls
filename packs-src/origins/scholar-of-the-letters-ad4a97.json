@@ -1,0 +1,102 @@
+{
+ "_id": "ad4a97e9fb8ebc90",
+ "_key": "!items!ad4a97e9fb8ebc90",
+ "name": "Scholar of the Letters",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "scholar-of-the-letters",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You copied the holy books by hand. Then you read the pages that were missing.</em></p><ul><li><strong>Skills:</strong> Arcana, Investigation</li><li><strong>Tool or knowledge:</strong> Old languages and codes</li><li><strong>Feat:</strong> Specialist or Deep Lake</li><li><strong>Things:</strong> Ink, magnifying glass, one torn page</li></ul><p><strong>Between the Lines.</strong> You can read every writing, even if you do not know the language, as long as you have ten minutes.</p><p><em>What was on the missing page?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "a470b42f39d32b98": {
+    "_id": "a470b42f39d32b98",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:arc",
+      "skills:inv"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "8bac2ec59abcb5f5": {
+    "_id": "8bac2ec59abcb5f5",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8e181c1d60b2eaf2",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "6bb360017e27b55e": {
+    "_id": "6bb360017e27b55e",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.a9ee10880c5cd255",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.7ff3f645dda58f16",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "dad3498b668d0132",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Wandenreich Origins",
+   "tool": "Old languages and codes"
+  }
+ }
+}

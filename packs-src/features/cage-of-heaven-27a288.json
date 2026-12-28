@@ -1,0 +1,36 @@
+{
+ "_id": "27a2881d924e8985",
+ "_key": "!items!27a2881d924e8985",
+ "name": "Cage of Heaven",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-walls-cage-of-heaven",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Once per long rest, you seal a creature within 60 feet. It makes a Charisma saving throw. On a failure, it is Bound and Drained for up to 1 minute. It can repeat the saving throw at the end of each of its turns.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of Walls",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

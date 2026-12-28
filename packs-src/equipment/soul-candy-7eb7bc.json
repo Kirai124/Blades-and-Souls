@@ -1,0 +1,39 @@
+{
+ "_id": "7eb7bc056191c573",
+ "_key": "!items!7eb7bc056191c573",
+ "name": "Soul candy",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "system": {
+  "identifier": "soul-candy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Regain 5 Reiryoku. It tastes of nothing</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 30,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "potion",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "21d473f6b970cf74",
+ "flags": {
+  "blades-and-souls": {
+   "restore": {
+    "reiryoku": "5"
+   }
+  }
+ }
+}

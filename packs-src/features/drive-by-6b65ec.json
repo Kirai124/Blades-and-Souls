@@ -1,0 +1,36 @@
+{
+ "_id": "6b65ec9c1454a31f",
+ "_key": "!items!6b65ec9c1454a31f",
+ "name": "Drive-By",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "phantom-art-of-the-comet-drive-by",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you use High-Speed Step, you can move through enemies. Each one makes a Dexterity saving throw (DC 8 + your Proficiency Bonus + your Dexterity modifier) or takes damage equal to one Ambush die + your Dexterity modifier.</p>",
+   "chat": ""
+  },
+  "requirements": "Phantom, Art of the Comet",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e92a78a7b9a6e571",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "phantom"
+  }
+ }
+}

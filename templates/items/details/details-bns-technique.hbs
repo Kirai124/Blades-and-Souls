@@ -1,0 +1,65 @@
+<fieldset>
+    <legend>{{ localize "BNS.Technique" }}</legend>
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.Kind" }}</label>
+        <div class="form-fields">
+            {{ formField fields.list value=source.list choices=bns.lists classes="label-top" rootId=partId }}
+            {{ formField fields.rank value=source.rank classes="label-top" rootId=partId }}
+            {{ formField fields.cost value=source.cost classes="label-top" rootId=partId }}
+        </div>
+    </div>
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.Casting" }}</label>
+        <div class="form-fields">
+            {{ formField fields.activation value=source.activation choices=bns.activations classes="label-top" rootId=partId }}
+            {{ formField fields.time value=source.time classes="label-top" rootId=partId }}
+        </div>
+    </div>
+    {{ formField fields.range value=source.range rootId=partId }}
+    {{ formField fields.duration value=source.duration rootId=partId }}
+    {{ formField fields.concentration value=source.concentration input=inputs.createCheckboxInput rootId=partId }}
+    {{ formField fields.chargeable value=source.chargeable input=inputs.createCheckboxInput rootId=partId }}
+    {{ formField fields.forbidden value=source.forbidden input=inputs.createCheckboxInput rootId=partId }}
+</fieldset>
+<fieldset>
+    <legend>{{ localize "BNS.RollsAndDice" }}</legend>
+    {{ formField fields.ability value=source.ability choices=bns.abilities rootId=partId }}
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.Damage" }}</label>
+        <div class="form-fields">
+            {{ formField fields.damage value=source.damage classes="label-top" placeholder="3d8" rootId=partId }}
+            {{ formField fields.damageType value=source.damageType choices=bns.types classes="label-top" rootId=partId }}
+            {{ formField fields.scaling value=source.scaling choices=bns.scalings classes="label-top" rootId=partId }}
+        </div>
+    </div>
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.Save" }}</label>
+        <div class="form-fields">
+            {{ formField fields.save value=source.save choices=bns.saves classes="label-top" rootId=partId }}
+            {{ formField fields.half value=source.half input=inputs.createCheckboxInput classes="label-top" rootId=partId }}
+        </div>
+    </div>
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.SpiritAttack" }}</label>
+        <div class="form-fields">
+            {{ formField fields.attack value=source.attack input=inputs.createCheckboxInput classes="label-top" rootId=partId }}
+            {{ formField fields.attacks value=source.attacks classes="label-top" rootId=partId }}
+            {{ formField fields.rolls value=source.rolls classes="label-top" rootId=partId }}
+        </div>
+    </div>
+    <div class="form-group split-group">
+        <label>{{ localize "BNS.Healing" }}</label>
+        <div class="form-fields">
+            {{ formField fields.healing value=source.healing classes="label-top" placeholder="2d8 + @spirit" rootId=partId }}
+            {{ formField fields.reduce value=source.reduce classes="label-top" placeholder="4d8" rootId=partId }}
+        </div>
+    </div>
+    <div class="form-group">
+        <label>{{ localize "BNS.Conditions" }}</label>
+        <div class="form-fields"><multi-select name="system.conditions">{{ selectOptions bns.conditions selected=source.conditions }}</multi-select></div>
+    </div>
+    {{ formField fields.ignoreResistance value=source.ignoreResistance input=inputs.createCheckboxInput rootId=partId }}
+    {{ formField fields.ignoreHierro value=source.ignoreHierro input=inputs.createCheckboxInput rootId=partId }}
+    {{ formField fields.unique value=source.unique rootId=partId }}
+    {{ formField fields.note value=source.note rootId=partId }}
+</fieldset>

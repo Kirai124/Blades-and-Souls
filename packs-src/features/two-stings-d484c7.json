@@ -1,0 +1,36 @@
+{
+ "_id": "d484c7d363971012",
+ "_key": "!items!d484c7d363971012",
+ "name": "Two Stings",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "phantom-art-of-the-needle-two-stings",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>If two Ambushes hit the same marked target, the second one scores a critical hit. This can happen once per short rest.</p>",
+   "chat": ""
+  },
+  "requirements": "Phantom, Art of the Needle",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e92a78a7b9a6e571",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "phantom"
+  }
+ }
+}

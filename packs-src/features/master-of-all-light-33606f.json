@@ -1,0 +1,37 @@
+{
+ "_id": "33606f1eac81e61c",
+ "_key": "!items!33606f1eac81e61c",
+ "name": "Master of All Light",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "quincy-evolution-7",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>All free spirit particles within 120 feet are yours. At the start of each of your turns, you regain Reiryoku equal to your Spirit modifier. Enemies in that area cannot use <strong>Draw Breath</strong>.</p>",
+   "chat": ""
+  },
+  "requirements": "Quincy, Tier 7",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 20,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "736a1152dab0e41c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "quincy",
+   "tier": 7
+  }
+ }
+}

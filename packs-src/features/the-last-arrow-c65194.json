@@ -1,0 +1,36 @@
+{
+ "_id": "c65194c36c54d752",
+ "_key": "!items!c65194c36c54d752",
+ "name": "The Last Arrow",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "marksman-the-last-arrow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>At level 20, once per long rest, you spend your Action and all your remaining Reiryoku. One shot hits a marked target anywhere in the same world. It deals 1d10 damage for every 5 Reiryoku you spent, up to 40d10, and cannot be stopped by a Reaction.</p>",
+   "chat": ""
+  },
+  "requirements": "Marksman",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "1f7097c492c07909",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "marksman"
+  }
+ }
+}

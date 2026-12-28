@@ -1,0 +1,35 @@
+{
+ "_id": "73ea9053a6b8dedc",
+ "_key": "!items!73ea9053a6b8dedc",
+ "name": "Cross Step (1 Edge)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "blade-master-cross-step-1-edge",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you hit, you move up to 15 feet without provoking opportunity attacks.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master",
+  "type": {
+   "value": "class",
+   "subtype": "swordForm"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "91ea1877d5c2d0fc",
+ "flags": {
+  "blades-and-souls": {
+   "category": "swordForm"
+  }
+ }
+}

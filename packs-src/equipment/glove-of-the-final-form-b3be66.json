@@ -1,0 +1,37 @@
+{
+ "_id": "b3be66ac822ceffa",
+ "_key": "!items!b3be66ac822ceffa",
+ "name": "Glove of the Final Form",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "system": {
+  "identifier": "glove-of-the-final-form",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>An old Quincy glove. Do not take it off</em></p>\n<p>While you wear it, you cannot regain Reiryoku from the air. If you take it off, your next Release has <strong>5 additional Soul Points</strong>. After that, your maximum Reiryoku is halved until the next long rest.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "rarity": "artifact",
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b79ea6e4b25bad3c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "unique",
+   "bonded": true
+  }
+ }
+}

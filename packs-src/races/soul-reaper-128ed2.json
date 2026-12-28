@@ -1,0 +1,407 @@
+{
+ "_id": "128ed202a86520e9",
+ "_key": "!items!128ed202a86520e9",
+ "name": "Soul Reaper",
+ "type": "race",
+ "img": "systems/blades-and-souls/assets/races/soul-reaper.webp",
+ "system": {
+  "identifier": "soul-reaper",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You carry a sword that knows your name. One day, you will know its name as well.</p>\n<p>Soul Reapers guard the border between life and death. They guide lost souls to Soul Society, cleanse Hollows, and serve in the thirteen divisions of the Gotei 13. Most of them were once human, died, and trained for years. A few awaken in a single terrible night.</p>\n<h4>Who They Are</h4>\n<p>Soul Reapers look like humans, but they age very slowly. A captain may be several hundred years old and look like thirty. They wear a black uniform and carry a Zanpakuto, which grows from their own soul. Ordinary humans cannot see them.</p>\n<h4>How One Awakens</h4>\n<p>Your soul leaves your body, by death, by a strange tool, or because another Soul Reaper gives you their power. What remains is your true self, and a nameless blade in your hand.</p>\n<h4>Play a Soul Reaper If You Want</h4>\n<ul><li>a weapon with its own personality,</li><li>access to Kido, sword and body arts,</li><li>a place in a big organization, or a reason to leave it.</li></ul>",
+   "chat": ""
+  },
+  "movement": {
+   "speeds": {
+    "walk": "30"
+   },
+   "units": "ft",
+   "hover": false,
+   "ignoredDifficultTerrain": []
+  },
+  "type": {
+   "value": "humanoid",
+   "subtype": "Soul Reaper",
+   "custom": ""
+  },
+  "advancement": {
+   "95be3edc1b010465": {
+    "_id": "95be3edc1b010465",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 0,
+    "title": "Ability Scores",
+    "hint": "One score +2, a different one +1."
+   },
+   "6fed2572eb7aaca7": {
+    "_id": "6fed2572eb7aaca7",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "languages:standard:common",
+      "languages:standard:seireigo"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Languages",
+    "hint": "The common tongue of souls and your own."
+   },
+   "5ae0e02df6be40f2": {
+    "_id": "5ae0e02df6be40f2",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [
+      {
+       "count": 1,
+       "pool": [
+        "skills:*"
+       ]
+      }
+     ],
+     "grants": [
+      "skills:slo"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Skills",
+    "hint": ""
+   },
+   "9e150e4bdca6e150": {
+    "_id": "9e150e4bdca6e150",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e07f333fa73b4225",
+       "optional": false,
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.35aec8d627f33d7f",
+       "optional": false,
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8960acaa037f3372",
+       "optional": false,
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.5b609e2e538e12c3",
+       "optional": false,
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.96badc073b226856",
+       "optional": false,
+       "sort": 4
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Racial Traits",
+    "hint": ""
+   },
+   "9195090a6f69cdfb": {
+    "_id": "9195090a6f69cdfb",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.equipment.Item.da5f8695b8ba89d0",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Spirit Weapon",
+    "hint": "Shape it in the Soul Forge."
+   },
+   "02fedb9b6946556f": {
+    "_id": "02fedb9b6946556f",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      },
+      "7": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4b0c115bb9e859b1",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8e5f2cbdc6eb62f6",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.3443e1d894123a5b",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4bed2c9147f0db60",
+       "sort": 3
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "The Four Arts",
+    "hint": ""
+   },
+   "1463381d43841e58": {
+    "_id": "1463381d43841e58",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.9e0e34d6b60cfea3",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 4,
+    "title": "Tier 2: The Voice in the Blade",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "668c46b514ec95c8": {
+    "_id": "668c46b514ec95c8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.19116e459ef85fde",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Tier 3: Second Art",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "bfc6cdc6f16290e5": {
+    "_id": "bfc6cdc6f16290e5",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4b8bb52a9a41079a",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 11,
+    "title": "Tier 4: Captain's Presence",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "c4febca17fcdadfe": {
+    "_id": "c4febca17fcdadfe",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.154485f165cf9dd6",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 14,
+    "title": "Tier 5: Silent Incantation",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "0dfcc75151dbaae8": {
+    "_id": "0dfcc75151dbaae8",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.58c9781902fc4963",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 17,
+    "title": "Tier 6: One Soul, Two Bodies",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "d074d7a6ed1ca5bf": {
+    "_id": "d074d7a6ed1ca5bf",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.613bda3fea4ff2f4",
+       "optional": true,
+       "sort": 0
+      }
+     ],
+     "optional": true,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 20,
+    "title": "Tier 7: Pillar of Soul Society",
+    "hint": "Hybrids choose here: evolution of the first or the second race."
+   },
+   "ceadb7d8169f8223": {
+    "_id": "ceadb7d8169f8223",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 4,
+    "title": "New Tier: 2",
+    "hint": "One score +2, a different one +1."
+   },
+   "696a7946c300202d": {
+    "_id": "696a7946c300202d",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 7,
+    "title": "New Tier: 3",
+    "hint": "One score +2, a different one +1."
+   },
+   "c3de623a197f9b58": {
+    "_id": "c3de623a197f9b58",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 11,
+    "title": "New Tier: 4",
+    "hint": "One score +2, a different one +1."
+   },
+   "5aa186711219c45b": {
+    "_id": "5aa186711219c45b",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 14,
+    "title": "New Tier: 5",
+    "hint": "One score +2, a different one +1."
+   },
+   "8dd411a8044f41e5": {
+    "_id": "8dd411a8044f41e5",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 17,
+    "title": "New Tier: 6",
+    "hint": "One score +2, a different one +1."
+   },
+   "3b3957c89cde26a7": {
+    "_id": "3b3957c89cde26a7",
+    "type": "AbilityScoreImprovement",
+    "configuration": {
+     "cap": 2,
+     "fixed": {},
+     "locked": [],
+     "points": 3
+    },
+    "value": {},
+    "level": 20,
+    "title": "New Tier: 7",
+    "hint": "One score +2, a different one +1."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "ecdbd2a6be65a8c0",
+ "flags": {
+  "blades-and-souls": {
+   "race": "soul-reaper"
+  }
+ }
+}

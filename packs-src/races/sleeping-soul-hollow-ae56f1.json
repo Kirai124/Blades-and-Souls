@@ -1,0 +1,84 @@
+{
+ "_id": "ae56f104baaaf650",
+ "_key": "!items!ae56f104baaaf650",
+ "name": "Sleeping Soul: Hollow",
+ "type": "subrace",
+ "img": "systems/blades-and-souls/assets/races/hollow.webp",
+ "system": {
+  "identifier": "sleeping-soul-hollow",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Signs before it wakes up:</em> A second laugh behind your own. Wounds close too fast. A mask turns up in your room again and again.</p>\n<h4>The Second Awakening</h4>\n<p>When your Sleeping Soul wakes up, its race becomes your second race. From then on:</p>\n<ol><li><strong>You keep your first race</strong> with all of its traits and evolutions.</li><li><strong>You gain one trait</strong> of the second race. Traits that require an object, such as a Zanpakuto, need a scene in which you receive it.</li><li><strong>You share your evolutions.</strong> Each time you reach a new Tier, choose whether you gain the evolution of your first or your second race for that Tier. You never get both.</li><li><strong>You gain Inner Conflict.</strong></li></ol>\n<h4>Inner Conflict</h4>\n<p>Your souls fight over one body. You also have the weaknesses of your second race, such as <strong>Hunger</strong> or <strong>Poisoned by Hollows</strong>. When you roll a 1 on a Clash Check or on a saving throw against Berserk, your other soul takes over until the end of your next turn, and your GM decides what it wants.</p>\n<p>This ends when you defeat or accept your other half in your <strong>Inner World</strong>. After that, you can use its power without fear.</p><h4>Overlay: The Mask</h4><p>You have Hierro. Once per Overlay, you can fire a Cero as a Bonus Action. You pay its cost</p>",
+   "chat": ""
+  },
+  "parentRace": "hollow",
+  "requirements": "Awakens at Tier 3 at the earliest",
+  "tags": "",
+  "awakened": false,
+  "advancement": {
+   "bdac0a688fbb7330": {
+    "_id": "bdac0a688fbb7330",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.07ee33a1e4b0c82c",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.910c51fc67e84d49",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.573910cd011d88e4",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.fe8865610009bea4",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e86e009e93b3ef4a",
+       "sort": 4
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.aac1746eb088e9c9",
+       "sort": 5
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "Trait of the second race",
+    "hint": "Choose when the soul awakens. You also gain its weaknesses."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "747a4a9474b7ec14",
+ "flags": {
+  "blades-and-souls": {
+   "race": "hollow"
+  }
+ }
+}

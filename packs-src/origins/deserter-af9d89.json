@@ -1,0 +1,102 @@
+{
+ "_id": "af9d8920852121c1",
+ "_key": "!items!af9d8920852121c1",
+ "name": "Deserter",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "deserter",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You simply kept walking. Nobody has ever done that before.</em></p><ul><li><strong>Skills:</strong> Deception, Survival</li><li><strong>Tool or knowledge:</strong> Forged papers</li><li><strong>Feat:</strong> Restless Feet or Fate Likes You</li><li><strong>Things:</strong> A coat with the emblem torn off, a one-way ticket</li></ul><p><strong>Already Gone.</strong> You feel it when somebody is looking for you, and you know roughly how far away they are.</p><p><em>What did you take with you?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "1d2494862563b245": {
+    "_id": "1d2494862563b245",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:dec",
+      "skills:sur"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "151add815ee1dc35": {
+    "_id": "151add815ee1dc35",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.6e53d16e7ee42faa",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "6954baf433bde726": {
+    "_id": "6954baf433bde726",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.44e8f9293796e8b7",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.658144ebdb274a19",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "dad3498b668d0132",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Wandenreich Origins",
+   "tool": "Forged papers"
+  }
+ }
+}

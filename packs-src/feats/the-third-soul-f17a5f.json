@@ -1,0 +1,36 @@
+{
+ "_id": "f17a5f5a6a10cbcd",
+ "_key": "!items!f17a5f5a6a10cbcd",
+ "name": "The Third Soul",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/soul.svg",
+ "system": {
+  "identifier": "the-third-soul",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>For a hybrid who has made peace with both halves</em></p>\n<p>There has always been one more voice, so quiet that you thought it was your own.</p>\n<ul><li>You gain a <strong>third race</strong> with one of its traits and one of its evolutions.</li><li>You gain its <strong>Overlay</strong>. You can use both of your Overlays at the same time.</li><li>Nobody knows what to call you now. There is no word for it.</li></ul>",
+   "chat": ""
+  },
+  "requirements": "Given by the GM",
+  "type": {
+   "value": "feat",
+   "subtype": "transcendent"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "09ea87d2103bfc3b",
+ "flags": {
+  "blades-and-souls": {
+   "category": "transcendent",
+   "gmOnly": true
+  }
+ }
+}

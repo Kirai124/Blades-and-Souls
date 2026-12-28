@@ -1,0 +1,10 @@
+<section class="bns-npcbar">
+  <div class="bns-diamond"><img src="{{bns.raceIcon}}" alt=""></div>
+  <label>{{localize "BNS.Race"}}<select name="system.attributes.soul.race">{{selectOptions bnsRaces selected=source.attributes.soul.race}}</select></label>
+  <label>{{localize "BNS.ReiatsuTier"}}<input type="text" name="system.attributes.tier.value" data-dtype="Number" value="{{source.attributes.tier.value}}" placeholder="{{bns.tier.base}}"></label>
+  <span class="now"><b>{{bns.tier.current}}</b> {{bns.tier.name}}</span>
+  <label>{{localize "BNS.Reiryoku"}}<span><input type="text" name="system.attributes.reiryoku.value" data-dtype="Number" value="{{bns.reiryoku.value}}"> / {{#if editable}}<input type="text" name="system.attributes.reiryoku.max" data-dtype="Number" value="{{source.attributes.reiryoku.max}}" placeholder="{{bns.reiryoku.calculatedMax}}">{{else}}{{bns.reiryoku.effectiveMax}}{{/if}}</span></label>
+  <label>{{localize "BNS.Stamina"}}<span><input type="text" name="system.attributes.stamina.value" data-dtype="Number" value="{{bns.stamina.value}}"> / {{#if editable}}<input type="text" name="system.attributes.stamina.max" data-dtype="Number" value="{{source.attributes.stamina.max}}" placeholder="{{bns.stamina.calculatedMax}}">{{else}}{{bns.stamina.effectiveMax}}{{/if}}</span></label>
+  <span class="dc">DC <b>{{bns.dc}}</b> · {{bns.attack}}</span>
+  <button type="button" data-action="bnsReset" data-tooltip="BNS.FillUp" aria-label="{{localize 'BNS.FillUp'}}"><i class="fa-solid fa-rotate" inert></i></button>
+</section>

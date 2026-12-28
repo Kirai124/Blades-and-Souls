@@ -1,0 +1,49 @@
+{
+ "_id": "1ceb3c93e81c1ec2",
+ "_key": "!items!1ceb3c93e81c1ec2",
+ "name": "Nadegiri",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "system": {
+  "identifier": "nadegiri",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>So clean that the enemy does not feel it. The hit deals <strong>11d8</strong> extra damage and ignores resistance. If the target then has fewer Hit Points than ten times your Tier, it drops to 0.</p>",
+   "chat": ""
+  },
+  "rank": 6,
+  "list": "sword",
+  "activation": "hit",
+  "time": "Part of a hit",
+  "range": "Weapon",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "",
+  "half": false,
+  "damage": "11d8",
+  "damageType": "slashing",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": true,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "938be86135108a6b",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

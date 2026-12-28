@@ -1,0 +1,102 @@
+{
+ "_id": "591986b99bf85a41",
+ "_key": "!items!591986b99bf85a41",
+ "name": "Servant of the White Palace",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "servant-of-the-white-palace",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You poured the tea while they planned the war.</em></p><ul><li><strong>Skills:</strong> Deception, History</li><li><strong>Tool or knowledge:</strong> Etiquette and cooking for monsters</li><li><strong>Feat:</strong> Old Friends Everywhere or Quiet Soul</li><li><strong>Things:</strong> White uniform, a tray, a stolen key</li></ul><p><strong>Beneath Their Notice.</strong> Powerful beings talk in front of you as if you were furniture, until you give them a reason to stop.</p><p><em>What did you overhear?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "8f6bf6074f7d7b07": {
+    "_id": "8f6bf6074f7d7b07",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:dec",
+      "skills:his"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "bdaac1e4148e8129": {
+    "_id": "bdaac1e4148e8129",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.a088c78e68b8744b",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "f96199cba0714b35": {
+    "_id": "f96199cba0714b35",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3731de9311772b10",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.86d1af5be2b06460",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "081ca5e0de9003c0",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Hueco Mundo Origins",
+   "tool": "Etiquette and cooking for monsters"
+  }
+ }
+}

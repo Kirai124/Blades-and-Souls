@@ -1,0 +1,51 @@
+{
+ "_id": "cbe27d1d5d8b505e",
+ "_key": "!items!cbe27d1d5d8b505e",
+ "name": "Whirling Kick",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "system": {
+  "identifier": "whirling-kick",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Each creature makes a Dexterity save. It takes <strong>5d8 bludgeoning</strong> damage and falls prone, or it takes half damage on a success.</p>",
+   "chat": ""
+  },
+  "rank": 2,
+  "list": "unarmed",
+  "activation": "action",
+  "time": "1 Action",
+  "range": "15-foot cone",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": true,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "strdex",
+  "save": "dex",
+  "half": true,
+  "damage": "5d8",
+  "damageType": "bludgeoning",
+  "healing": "",
+  "reduce": "",
+  "conditions": [
+   "prone"
+  ],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "74a3907f7981a779",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

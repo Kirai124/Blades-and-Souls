@@ -1,0 +1,43 @@
+{
+ "_id": "00924a68f04e3abc",
+ "_key": "!items!00924a68f04e3abc",
+ "name": "Great bang pearl",
+ "type": "consumable",
+ "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "system": {
+  "identifier": "great-bang-pearl",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>As above, but DC 17 and 12d8</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "weight": {
+   "value": 0,
+   "units": "lb"
+  },
+  "price": {
+   "value": 800,
+   "denomination": "kan"
+  },
+  "type": {
+   "value": "trinket",
+   "subtype": ""
+  }
+ },
+ "effects": [],
+ "folder": "864ccf50c9872564",
+ "flags": {
+  "blades-and-souls": {
+   "burst": {
+    "damage": "12d8",
+    "type": "fire",
+    "save": "dex",
+    "dc": 17,
+    "half": true
+   }
+  }
+ }
+}

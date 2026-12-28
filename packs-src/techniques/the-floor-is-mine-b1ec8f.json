@@ -1,0 +1,49 @@
+{
+ "_id": "b1ec8f9481f6b18b",
+ "_key": "!items!b1ec8f9481f6b18b",
+ "name": "The Floor Is Mine",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/fullbring.svg",
+ "system": {
+  "identifier": "the-floor-is-mine",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>The ground in a 15-foot radius holds on to the feet of your enemies. It is difficult terrain for them, and they cannot use High-Speed Step to leave it.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "fullbring",
+  "activation": "bonus",
+  "time": "1 Bonus Action",
+  "range": "60 feet",
+  "duration": "1 minute (C)",
+  "concentration": true,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "47830f65ad7bfc8e",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

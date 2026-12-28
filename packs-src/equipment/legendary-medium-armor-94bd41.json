@@ -1,0 +1,43 @@
+{
+ "_id": "94bd4110a3f98f53",
+ "_key": "!items!94bd4110a3f98f53",
+ "name": "Legendary Medium Armor",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "system": {
+  "identifier": "legendary-medium-armor",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>Armor Class 19 + Dexterity modifier. Reduces each hit by <strong>13</strong>. You do not add your Tier to your Armor Class while you wear it.</p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 0,
+   "denomination": "kan"
+  },
+  "armor": {
+   "value": 15,
+   "magicalBonus": 4,
+   "dex": 3
+  },
+  "type": {
+   "value": "medium",
+   "baseItem": ""
+  },
+  "properties": [
+   "mgc"
+  ],
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "f5d2b50b4d77f763",
+ "flags": {
+  "blades-and-souls": {
+   "reduction": 13,
+   "category": "armor"
+  }
+ }
+}

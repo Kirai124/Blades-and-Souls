@@ -1,0 +1,35 @@
+{
+ "_id": "987c3353d1aa87a8",
+ "_key": "!items!987c3353d1aa87a8",
+ "name": "Ordeal: Dinner with the Enemy",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "system": {
+  "identifier": "ordeal-dinner-with-the-enemy",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Eat, drink and talk with someone who wants you dead</em></p>\n<p>Neither of you is allowed to draw a weapon before sunrise. Three social checks, DC 16. You have to tell the truth once.</p>\n<p><strong>Special reward:</strong> One enemy who respects you.</p>",
+   "chat": ""
+  },
+  "requirements": "Ordeal",
+  "type": {
+   "value": "feat",
+   "subtype": "ordeal"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "eef499f7d26c121f",
+ "flags": {
+  "blades-and-souls": {
+   "category": "ordeal"
+  }
+ }
+}

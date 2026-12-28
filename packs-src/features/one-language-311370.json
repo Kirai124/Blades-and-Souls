@@ -1,0 +1,36 @@
+{
+ "_id": "311370e188c83705",
+ "_key": "!items!311370e188c83705",
+ "name": "One Language",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "blade-master-path-of-the-spell-sword-one-language",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can use Strength or Dexterity instead of your Spirit Ability for your Techniques.</p>",
+   "chat": ""
+  },
+  "requirements": "Blade Master, Path of the Spell Sword",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "9776fd5ff33eb443",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "blade-master"
+  }
+ }
+}

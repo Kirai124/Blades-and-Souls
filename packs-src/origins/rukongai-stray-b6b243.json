@@ -1,0 +1,102 @@
+{
+ "_id": "b6b24346c10aec7d",
+ "_key": "!items!b6b24346c10aec7d",
+ "name": "Rukongai Stray",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "rukongai-stray",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>The higher the number of your district, the lower your chance to grow up.</em></p><ul><li><strong>Skills:</strong> Stealth, Survival</li><li><strong>Tool or knowledge:</strong> Lockpicks and cheating at dice</li><li><strong>Feat:</strong> One More Round or First to Move</li><li><strong>Things:</strong> A knife made of roof metal, a stone with a hole</li></ul><p><strong>Hungry Eyes.</strong> You always know the shortest way out of a place and who is watching you there.</p><p><em>Who shared their bread with you?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "31514b705b04b6b3": {
+    "_id": "31514b705b04b6b3",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:ste",
+      "skills:sur"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "01ddd0994a7993e0": {
+    "_id": "01ddd0994a7993e0",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.87e3f586b87f3b92",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "1ded8d31e7b63944": {
+    "_id": "1ded8d31e7b63944",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.2b862ec8c4b3b24a",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.6c11f8262876464f",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "3a18eb7541ee93b5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Soul Society Origins",
+   "tool": "Lockpicks and cheating at dice"
+  }
+ }
+}

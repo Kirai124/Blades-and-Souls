@@ -1,0 +1,35 @@
+{
+ "_id": "3c1857640da3f67c",
+ "_key": "!items!3c1857640da3f67c",
+ "name": "Group Work",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-student-group-work",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you help someone with a skill check, they add your Proficiency Bonus to the result instead of gaining advantage, if this is better.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Student",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

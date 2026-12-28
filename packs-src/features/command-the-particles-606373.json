@@ -1,0 +1,37 @@
+{
+ "_id": "606373246d6ffd6d",
+ "_key": "!items!606373246d6ffd6d",
+ "name": "Command the Particles",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "quincy-evolution-4",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>As an Action, you tear apart a barrier, a construct or an ongoing Technique within 60 feet. Make a Clash Check against its creator. If you win, it ends, and you regain Reiryoku equal to its cost.</p>\n<p><em>You are ready for your <strong>Vollstandig</strong> and your <strong>Schrift</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Quincy, Tier 4",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 11,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "736a1152dab0e41c",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "quincy",
+   "tier": 4
+  }
+ }
+}

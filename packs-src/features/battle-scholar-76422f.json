@@ -1,0 +1,36 @@
+{
+ "_id": "76422fed345ed615",
+ "_key": "!items!76422fed345ed615",
+ "name": "Battle Scholar",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "spirit-caster-school-of-the-drawn-blade-battle-scholar",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You are proficient with all weapons and can use your Spirit Ability for weapon attacks. When you cast a Technique as your Action, you can make one weapon attack as a Bonus Action.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster, School of the Drawn Blade",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "908f4a004a4f0414",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "spirit-caster"
+  }
+ }
+}

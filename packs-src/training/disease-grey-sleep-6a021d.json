@@ -1,0 +1,35 @@
+{
+ "_id": "6a021df794c9bd2a",
+ "_key": "!items!6a021df794c9bd2a",
+ "name": "Disease: Grey Sleep",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "system": {
+  "identifier": "disease-grey-sleep",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>DC 16. Nobody knows where it comes from</em></p>\n<p>You sleep one hour longer each night. After three failures, you do not wake up anymore. In your dream, everything is perfect.</p>\n<p><strong>Cure:</strong> Somebody has to enter your Inner World and give you a reason to leave it.</p>",
+   "chat": ""
+  },
+  "requirements": "Spiritual Disease",
+  "type": {
+   "value": "feat",
+   "subtype": "disease"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "719353deb2eb54d5",
+ "flags": {
+  "blades-and-souls": {
+   "category": "disease"
+  }
+ }
+}

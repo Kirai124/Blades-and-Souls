@@ -1,0 +1,80 @@
+{
+ "_id": "a576b3c0ff6d7088",
+ "_key": "!items!a576b3c0ff6d7088",
+ "name": "Sleeping Soul: Fullbringer",
+ "type": "subrace",
+ "img": "systems/blades-and-souls/assets/races/fullbringer.webp",
+ "system": {
+  "identifier": "sleeping-soul-fullbringer",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Signs before it wakes up:</em> Objects react to your mood. One of them feels warm when you are afraid.</p>\n<h4>The Second Awakening</h4>\n<p>When your Sleeping Soul wakes up, its race becomes your second race. From then on:</p>\n<ol><li><strong>You keep your first race</strong> with all of its traits and evolutions.</li><li><strong>You gain one trait</strong> of the second race. Traits that require an object, such as a Zanpakuto, need a scene in which you receive it.</li><li><strong>You share your evolutions.</strong> Each time you reach a new Tier, choose whether you gain the evolution of your first or your second race for that Tier. You never get both.</li><li><strong>You gain Inner Conflict.</strong></li></ol>\n<h4>Inner Conflict</h4>\n<p>Your souls fight over one body. You also have the weaknesses of your second race, such as <strong>Hunger</strong> or <strong>Poisoned by Hollows</strong>. When you roll a 1 on a Clash Check or on a saving throw against Berserk, your other soul takes over until the end of your next turn, and your GM decides what it wants.</p>\n<p>This ends when you defeat or accept your other half in your <strong>Inner World</strong>. After that, you can use its power without fear.</p><h4>Overlay: The Living World</h4><p>Walls, streets and doors help you. Your movement does not provoke attacks, and you have half cover next to any object</p>",
+   "chat": ""
+  },
+  "parentRace": "fullbringer",
+  "requirements": "Awakens at Tier 3 at the earliest",
+  "tags": "",
+  "awakened": false,
+  "advancement": {
+   "6a8e9430af039e15": {
+    "_id": "6a8e9430af039e15",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.02a6c541f09afee3",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.efce438e3cc0c8f5",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.69ae3b12b0ca4b81",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.bd1aab5b28c1176a",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.cf44e33f502bab95",
+       "sort": 4
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "Trait of the second race",
+    "hint": "Choose when the soul awakens. You also gain its weaknesses."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "747a4a9474b7ec14",
+ "flags": {
+  "blades-and-souls": {
+   "race": "fullbringer"
+  }
+ }
+}

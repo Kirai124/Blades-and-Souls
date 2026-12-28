@@ -1,0 +1,36 @@
+{
+ "_id": "f221eb15c0aee8ec",
+ "_key": "!items!f221eb15c0aee8ec",
+ "name": "Unburdened",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "system": {
+  "identifier": "phantom-unburdened",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>While you wear no armor and no shield, your speed increases as shown in the table, and you gain <strong>+1 to your Armor Class</strong>. This becomes +2 at level 10.</p>",
+   "chat": ""
+  },
+  "requirements": "Phantom",
+  "type": {
+   "value": "class",
+   "subtype": ""
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "e92a78a7b9a6e571",
+ "flags": {
+  "blades-and-souls": {
+   "category": "class",
+   "class": "phantom"
+  }
+ }
+}

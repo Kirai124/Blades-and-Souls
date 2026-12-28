@@ -1,0 +1,37 @@
+{
+ "_id": "9e0e34d6b60cfea3",
+ "_key": "!items!9e0e34d6b60cfea3",
+ "name": "The Voice in the Blade",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "system": {
+  "identifier": "soul-reaper-evolution-2",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can hear your Zanpakuto spirit. Once per long rest, you can ask it for help when you make an ability check or a saving throw, and gain advantage on the roll. It may comment on your decision.</p>\n<p><em>You are ready for your <strong>Shikai</strong>.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Soul Reaper, Tier 2",
+  "type": {
+   "value": "race",
+   "subtype": "evolution"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": 4,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "7830be1be6e86b24",
+ "flags": {
+  "blades-and-souls": {
+   "category": "evolution",
+   "race": "soul-reaper",
+   "tier": 2
+  }
+ }
+}

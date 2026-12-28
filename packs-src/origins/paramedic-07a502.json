@@ -1,0 +1,102 @@
+{
+ "_id": "07a502134414c279",
+ "_key": "!items!07a502134414c279",
+ "name": "Paramedic",
+ "type": "background",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "paramedic",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>You were always there two minutes too late or just in time.</em></p><ul><li><strong>Skills:</strong> Medicine, Perception</li><li><strong>Tool or knowledge:</strong> Healer's kit and driving under pressure</li><li><strong>Feat:</strong> Steady Mind or Unshaken</li><li><strong>Things:</strong> Healer's kit, scissors, a cold coffee</li></ul><p><strong>Stay with Me.</strong> With one Action, you can stabilize a creature without a roll. It regains 1 Hit Point if you know its name.</p><p><em>Whom could you not save?</em></p>",
+   "chat": ""
+  },
+  "advancement": {
+   "4387fc29bfa7808e": {
+    "_id": "4387fc29bfa7808e",
+    "type": "Trait",
+    "configuration": {
+     "allowReplacements": false,
+     "choices": [],
+     "grants": [
+      "skills:med",
+      "skills:prc"
+     ],
+     "mode": "default"
+    },
+    "value": {},
+    "level": 0,
+    "title": "Origin Skills",
+    "hint": ""
+   },
+   "594d1a0e8576fcc7": {
+    "_id": "594d1a0e8576fcc7",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.4380ccf5610ea506",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 0,
+    "title": "Perk",
+    "hint": ""
+   },
+   "2b4354efa94789f0": {
+    "_id": "2b4354efa94789f0",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.3ec418feeeae43c7",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.feats.Item.398a7dbd71c46ee6",
+       "sort": 1
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "First Feat",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "c859859320077a13",
+ "flags": {
+  "blades-and-souls": {
+   "category": "Human World Origins",
+   "tool": "Healer's kit and driving under pressure"
+  }
+ }
+}

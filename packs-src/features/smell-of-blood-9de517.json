@@ -1,0 +1,35 @@
+{
+ "_id": "9de517a1b1c37267",
+ "_key": "!items!9de517a1b1c37267",
+ "name": "Smell of Blood",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "system": {
+  "identifier": "perk-lone-hunter-smell-of-blood",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You can follow a wounded creature for a whole day, even between the worlds.</p>",
+   "chat": ""
+  },
+  "requirements": "Origin: Lone Hunter",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "184852bb72476af2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "perk"
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "_id": "583491ad6013e09a",
+ "_key": "!items!583491ad6013e09a",
+ "name": "School of Walls",
+ "type": "subclass",
+ "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "system": {
+  "identifier": "school-of-walls",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Defense: the way of binding</em></p><ul><li><strong>3: Spirit Wall.</strong> As a Reaction, when a creature within 60 feet takes damage, spend 3 Reiryoku or more. You reduce the damage by twice the amount you spent, up to 5 Reiryoku per Tier.</li><li><strong>7: Tight Chains.</strong> Creatures you have Bound have disadvantage on the roll to break free.</li><li><strong>13: Layered Barriers.</strong> Allies within 10 feet of you add your Spirit modifier to one saving throw of their choice per round.</li><li><strong>18: Cage of Heaven.</strong> Once per long rest, you seal a creature within 60 feet. It makes a Charisma saving throw. On a failure, it is Bound and Drained for up to 1 minute. It can repeat the saving throw at the end of each of its turns.</li></ul>",
+   "chat": ""
+  },
+  "classIdentifier": "spirit-caster",
+  "spellcasting": {
+   "progression": "none",
+   "ability": "",
+   "preparation": {
+    "formula": ""
+   }
+  },
+  "advancement": {
+   "fca92423ab2beb78": {
+    "_id": "fca92423ab2beb78",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.323e073a3cc2ddd7",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 3,
+    "title": "Features",
+    "hint": ""
+   },
+   "7cdde701f237b461": {
+    "_id": "7cdde701f237b461",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.20f89974bc511a64",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 7,
+    "title": "Features",
+    "hint": ""
+   },
+   "0a002660c05ae9d5": {
+    "_id": "0a002660c05ae9d5",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.0362d6cbb895c915",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 13,
+    "title": "Features",
+    "hint": ""
+   },
+   "a970668032377263": {
+    "_id": "a970668032377263",
+    "type": "ItemGrant",
+    "configuration": {
+     "items": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.27a2881d924e8985",
+       "optional": false,
+       "sort": 0
+      }
+     ],
+     "optional": false,
+     "sorting": "m",
+     "spell": null
+    },
+    "value": {},
+    "level": 18,
+    "title": "Features",
+    "hint": ""
+   }
+  }
+ },
+ "effects": [],
+ "folder": "bd4a8fe8350e5127",
+ "flags": {
+  "blades-and-souls": {
+   "category": "subclass"
+  }
+ }
+}

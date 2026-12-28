@@ -1,0 +1,35 @@
+{
+ "_id": "d6e8e236d5ee3e39",
+ "_key": "!items!d6e8e236d5ee3e39",
+ "name": "Wound: Cracked Mask",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "system": {
+  "identifier": "wound-cracked-mask",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you drop below half of your Hit Points, make a Wisdom save (DC 10 + your Tier) or you are Berserk until the end of your next turn</p><p>Something is trying to get out. Ask what it wants</p>",
+   "chat": ""
+  },
+  "requirements": "Lasting Wound",
+  "type": {
+   "value": "feat",
+   "subtype": "wound"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "6aaf1d292c7cb3c2",
+ "flags": {
+  "blades-and-souls": {
+   "category": "wound"
+  }
+ }
+}

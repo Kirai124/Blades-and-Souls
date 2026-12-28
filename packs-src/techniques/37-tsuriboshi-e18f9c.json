@@ -1,0 +1,49 @@
+{
+ "_id": "e18f9cfe7aac0301",
+ "_key": "!items!e18f9cfe7aac0301",
+ "name": "#37 Tsuriboshi",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/bakudo.svg",
+ "system": {
+  "identifier": "37-tsuriboshi",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A star-shaped net of light catches up to ten falling or Launched creatures. They take no damage. It holds as much weight as a house.</p>",
+   "chat": ""
+  },
+  "rank": 3,
+  "list": "bakudo",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "120 feet",
+  "duration": "1 minute",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "spirit",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9d4509d52f40db96",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}

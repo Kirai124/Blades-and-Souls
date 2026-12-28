@@ -1,0 +1,35 @@
+{
+ "_id": "abff5d246ee2c926",
+ "_key": "!items!abff5d246ee2c926",
+ "name": "Swift (2 Points)",
+ "type": "feat",
+ "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "system": {
+  "identifier": "spirit-caster-swift-2-points",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>You cast a Technique with a casting time of 1 Action as a Bonus Action.</p>",
+   "chat": ""
+  },
+  "requirements": "Spirit Caster",
+  "type": {
+   "value": "class",
+   "subtype": "shaping"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "folder": "63f2451ee4504517",
+ "flags": {
+  "blades-and-souls": {
+   "category": "shaping"
+  }
+ }
+}

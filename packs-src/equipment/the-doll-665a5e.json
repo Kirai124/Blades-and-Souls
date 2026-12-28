@@ -1,0 +1,36 @@
+{
+ "_id": "665a5ecb0ff00f45",
+ "_key": "!items!665a5ecb0ff00f45",
+ "name": "The Doll",
+ "type": "equipment",
+ "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "system": {
+  "identifier": "the-doll",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>A human-sized white figure. When you stab it with your Zanpakuto, your spirit appears in the real world for <strong>three days</strong>. This is the tool for the shortest road to a Bankai (Chapter 11).</p><p><em>Needs a bond.</em></p>",
+   "chat": ""
+  },
+  "quantity": 1,
+  "price": {
+   "value": 10000,
+   "denomination": "kan"
+  },
+  "attunement": "required",
+  "type": {
+   "value": "trinket",
+   "baseItem": ""
+  },
+  "equipped": false
+ },
+ "effects": [],
+ "folder": "b3d0003ebb42a28c",
+ "flags": {
+  "blades-and-souls": {
+   "bonded": true,
+   "category": "tool"
+  }
+ }
+}

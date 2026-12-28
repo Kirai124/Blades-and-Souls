@@ -1,0 +1,80 @@
+{
+ "_id": "72e511abeed07473",
+ "_key": "!items!72e511abeed07473",
+ "name": "Sleeping Soul: Soul Reaper",
+ "type": "subrace",
+ "img": "systems/blades-and-souls/assets/races/soul-reaper.webp",
+ "system": {
+  "identifier": "sleeping-soul-soul-reaper",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Signs before it wakes up:</em> You see the dead. A sword stands in your Inner World, and it is not yours.</p>\n<h4>The Second Awakening</h4>\n<p>When your Sleeping Soul wakes up, its race becomes your second race. From then on:</p>\n<ol><li><strong>You keep your first race</strong> with all of its traits and evolutions.</li><li><strong>You gain one trait</strong> of the second race. Traits that require an object, such as a Zanpakuto, need a scene in which you receive it.</li><li><strong>You share your evolutions.</strong> Each time you reach a new Tier, choose whether you gain the evolution of your first or your second race for that Tier. You never get both.</li><li><strong>You gain Inner Conflict.</strong></li></ol>\n<h4>Inner Conflict</h4>\n<p>Your souls fight over one body. You also have the weaknesses of your second race, such as <strong>Hunger</strong> or <strong>Poisoned by Hollows</strong>. When you roll a 1 on a Clash Check or on a saving throw against Berserk, your other soul takes over until the end of your next turn, and your GM decides what it wants.</p>\n<p>This ends when you defeat or accept your other half in your <strong>Inner World</strong>. After that, you can use its power without fear.</p><h4>Overlay: The Second Blade</h4><p>A blade appears in your free hand. When you take the Attack action, you can make one attack with it as a Bonus Action</p>",
+   "chat": ""
+  },
+  "parentRace": "soul-reaper",
+  "requirements": "Awakens at Tier 3 at the earliest",
+  "tags": "",
+  "awakened": false,
+  "advancement": {
+   "793ef65e60cb67a3": {
+    "_id": "793ef65e60cb67a3",
+    "type": "ItemChoice",
+    "configuration": {
+     "allowDrops": true,
+     "choices": {
+      "0": {
+       "count": 1,
+       "replacement": false
+      }
+     },
+     "pool": [
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.e07f333fa73b4225",
+       "sort": 0
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.35aec8d627f33d7f",
+       "sort": 1
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.8960acaa037f3372",
+       "sort": 2
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.5b609e2e538e12c3",
+       "sort": 3
+      },
+      {
+       "uuid": "Compendium.blades-and-souls.features.Item.96badc073b226856",
+       "sort": 4
+      }
+     ],
+     "restriction": {
+      "level": "",
+      "list": [],
+      "subtype": "",
+      "type": ""
+     },
+     "sorting": "a",
+     "spell": null,
+     "type": "feat"
+    },
+    "value": {
+     "added": {},
+     "replaced": {}
+    },
+    "title": "Trait of the second race",
+    "hint": "Choose when the soul awakens. You also gain its weaknesses."
+   }
+  }
+ },
+ "effects": [],
+ "folder": "747a4a9474b7ec14",
+ "flags": {
+  "blades-and-souls": {
+   "race": "soul-reaper"
+  }
+ }
+}

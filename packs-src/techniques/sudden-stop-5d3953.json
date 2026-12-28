@@ -1,0 +1,49 @@
+{
+ "_id": "5d39536e8c202e9d",
+ "_key": "!items!5d39536e8c202e9d",
+ "name": "Sudden Stop",
+ "type": "technique",
+ "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "system": {
+  "identifier": "sudden-stop",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p>When you are Launched, pulled or knocked down, you simply do not move. You stay on your feet.</p>",
+   "chat": ""
+  },
+  "rank": 1,
+  "list": "movement",
+  "activation": "reaction",
+  "time": "1 Reaction",
+  "range": "Self",
+  "duration": "Instant",
+  "concentration": false,
+  "chargeable": false,
+  "scaling": "",
+  "forbidden": false,
+  "stars": [],
+  "unique": "",
+  "cost": null,
+  "attack": false,
+  "attacks": 1,
+  "ability": "dex",
+  "save": "",
+  "half": false,
+  "damage": "",
+  "damageType": "",
+  "healing": "",
+  "reduce": "",
+  "conditions": [],
+  "rolls": 1,
+  "ignoreResistance": false,
+  "ignoreHierro": false,
+  "note": ""
+ },
+ "effects": [],
+ "folder": "9e3e2d00b88aa6a1",
+ "flags": {
+  "blades-and-souls": {}
+ }
+}
