@@ -3,7 +3,7 @@
  "_key": "!items!a3f3b093b8c52f23",
  "name": "Slow Death",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/consumables/potions/potion-jar-corked-labeled-poison-skull-green.webp",
  "system": {
   "identifier": "mixture-slow-death",
   "source": {

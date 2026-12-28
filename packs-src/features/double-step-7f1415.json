@@ -3,7 +3,7 @@
  "_key": "!items!7f14159652d63201",
  "name": "Double Step",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/skills/movement/arrows-up-trio-red.webp",
  "system": {
   "identifier": "phantom-double-step",
   "source": {

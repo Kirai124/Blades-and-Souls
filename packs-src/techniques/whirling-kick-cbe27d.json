@@ -3,7 +3,7 @@
  "_key": "!items!cbe27d1d5d8b505e",
  "name": "Whirling Kick",
  "type": "technique",
- "img": "systems/blades-and-souls/assets/icons/unarmed.svg",
+ "img": "icons/skills/movement/feet-bladed-boots-fire.webp",
  "system": {
   "identifier": "whirling-kick",
   "source": {

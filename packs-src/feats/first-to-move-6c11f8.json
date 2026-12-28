@@ -3,7 +3,7 @@
  "_key": "!items!6c11f8262876464f",
  "name": "First to Move",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
  "system": {
   "identifier": "first-to-move",
   "source": {

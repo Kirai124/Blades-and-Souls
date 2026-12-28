@@ -3,7 +3,7 @@
  "_key": "!items!4bed2c9147f0db60",
  "name": "Kido (Spells)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/magic/symbols/runes-star-blue.webp",
  "system": {
   "identifier": "art-kido",
   "source": {

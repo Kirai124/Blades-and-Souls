@@ -3,7 +3,7 @@
  "_key": "!items!2b862ec8c4b3b24a",
  "name": "One More Round",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/skills/wounds/injury-pain-body-orange.webp",
  "system": {
   "identifier": "one-more-round",
   "source": {

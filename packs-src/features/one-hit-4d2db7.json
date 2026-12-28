@@ -3,7 +3,7 @@
  "_key": "!items!4d2db7362d07d4b4",
  "name": "One Hit",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
  "system": {
   "identifier": "brawler-style-of-the-breaker-one-hit",
   "source": {

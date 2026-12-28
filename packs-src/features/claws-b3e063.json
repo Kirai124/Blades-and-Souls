@@ -3,7 +3,7 @@
  "_key": "!items!b3e06370d04a0979",
  "name": "Claws",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
  "system": {
   "identifier": "mutation-claws",
   "source": {

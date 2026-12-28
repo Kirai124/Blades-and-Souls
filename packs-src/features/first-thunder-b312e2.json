@@ -3,7 +3,7 @@
  "_key": "!items!b312e24e882208d2",
  "name": "First Thunder",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/magic/lightning/bolt-strike-blue.webp",
  "system": {
   "identifier": "blade-master-path-of-the-storm-first-thunder",
   "source": {

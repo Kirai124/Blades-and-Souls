@@ -3,7 +3,7 @@
  "_key": "!items!a58aa87d64c9ee24",
  "name": "Weapon Devotion",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/skills/melee/hand-grip-sword-red.webp",
  "system": {
   "identifier": "weapon-devotion",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!a771c497ed0b27ea",
  "name": "Healer's Calm",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/magic/nature/lotus-glow-pink.webp",
  "system": {
   "identifier": "medic-healers-calm",
   "source": {

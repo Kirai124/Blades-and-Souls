@@ -3,7 +3,7 @@
  "_key": "!items!894fb8f9f8b346da",
  "name": "Bottomless lunch box",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/containers/boxes/box-gift-blue.webp",
  "system": {
   "identifier": "bottomless-lunch-box",
   "source": {

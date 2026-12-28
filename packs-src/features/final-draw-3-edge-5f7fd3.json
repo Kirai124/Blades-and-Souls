@@ -3,7 +3,7 @@
  "_key": "!items!5f7fd3238fc4ab6c",
  "name": "Final Draw (3 Edge)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "img": "icons/skills/melee/sword-engraved-glow-purple.webp",
  "system": {
   "identifier": "blade-master-final-draw-3-edge",
   "source": {

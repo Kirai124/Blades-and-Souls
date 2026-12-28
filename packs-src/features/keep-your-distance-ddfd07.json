@@ -3,7 +3,7 @@
  "_key": "!items!ddfd07c1f9e4d38d",
  "name": "Keep Your Distance",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/skills/social/wave-halt-stop.webp",
  "system": {
   "identifier": "marksman-keep-your-distance",
   "source": {

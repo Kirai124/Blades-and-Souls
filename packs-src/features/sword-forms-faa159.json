@@ -3,7 +3,7 @@
  "_key": "!items!faa1593425452f51",
  "name": "Sword Forms",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
  "system": {
   "identifier": "blade-master-sword-forms",
   "source": {

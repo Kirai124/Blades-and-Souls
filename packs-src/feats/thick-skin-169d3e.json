@@ -3,7 +3,7 @@
  "_key": "!items!169d3ed5e3753814",
  "name": "Thick Skin",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/equipment/chest/breastplate-scale-leather.webp",
  "system": {
   "identifier": "thick-skin",
   "source": {

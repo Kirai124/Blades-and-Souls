@@ -3,7 +3,7 @@
  "_key": "!items!8ce9c660a4c812d8",
  "name": "Perfect Aim",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/skills/ranged/target-bullseye-arrow-white.webp",
  "system": {
   "identifier": "marksman-perfect-aim",
   "source": {

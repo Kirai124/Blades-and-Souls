@@ -3,7 +3,7 @@
  "_key": "!items!0d5f2fcdedf20b51",
  "name": "Salt oil",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/consumables/potions/potion-bottle-corked-white.webp",
  "system": {
   "identifier": "salt-oil",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!7c0e97e43f13610f",
  "name": "Gula, the Polite Guest",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/sealed.svg",
+ "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
  "system": {
   "identifier": "gula-the-polite-guest",
   "source": {

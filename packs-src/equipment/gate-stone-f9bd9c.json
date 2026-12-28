@@ -3,7 +3,7 @@
  "_key": "!items!f9bd9c0a6b983009",
  "name": "Gate stone",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/magic/symbols/runes-carved-stone-green.webp",
  "system": {
   "identifier": "gate-stone",
   "source": {

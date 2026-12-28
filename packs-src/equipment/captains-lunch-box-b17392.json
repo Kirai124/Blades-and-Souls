@@ -3,7 +3,7 @@
  "_key": "!items!b1739223b47e5ec0",
  "name": "Captain's lunch box",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "img": "icons/consumables/food/cooked-ribs-rack-glazed-bones-brown-white.webp",
  "system": {
   "identifier": "captains-lunch-box",
   "source": {

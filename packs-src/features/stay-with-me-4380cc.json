@@ -3,7 +3,7 @@
  "_key": "!items!4380ccf5610ea506",
  "name": "Stay with Me",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/magic/life/heart-hand-gold-green.webp",
  "system": {
   "identifier": "perk-paramedic-stay-with-me",
   "source": {

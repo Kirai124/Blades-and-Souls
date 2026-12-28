@@ -3,7 +3,7 @@
  "_key": "!items!f400a0cc382018b6",
  "name": "Gun and Blade",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/weapons/guns/gun-topbarrel.webp",
  "system": {
   "identifier": "marksman-discipline-of-the-close-range-gun-and-blade",
   "source": {

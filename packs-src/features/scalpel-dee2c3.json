@@ -3,7 +3,7 @@
  "_key": "!items!dee2c3d7c86b5e95",
  "name": "Scalpel",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/skills/melee/strike-blade-knife-blue-red.webp",
  "system": {
   "identifier": "medic-calling-of-the-battle-surgeon-scalpel",
   "source": {

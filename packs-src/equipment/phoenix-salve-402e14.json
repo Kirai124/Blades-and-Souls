@@ -3,7 +3,7 @@
  "_key": "!items!402e14511262ac08",
  "name": "Phoenix salve",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/consumables/potions/potion-jar-corked-orange.webp",
  "system": {
   "identifier": "phoenix-salve",
   "source": {

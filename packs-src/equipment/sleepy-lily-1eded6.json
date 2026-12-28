@@ -3,7 +3,7 @@
  "_key": "!items!1eded66a27f2a184",
  "name": "Sleepy lily",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/commodities/flowers/lotus-pink.webp",
  "system": {
   "identifier": "sleepy-lily",
   "source": {

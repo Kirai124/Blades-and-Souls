@@ -3,7 +3,7 @@
  "_key": "!items!a9bfdce70b2be521",
  "name": "Shop Helper",
  "type": "background",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/containers/boxes/box-gift-blue.webp",
  "system": {
   "identifier": "shop-helper",
   "source": {

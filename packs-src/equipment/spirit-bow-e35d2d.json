@@ -3,7 +3,7 @@
  "_key": "!items!e35d2d8c0412397b",
  "name": "Spirit Bow",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
  "system": {
   "identifier": "spirit-bow",
   "source": {

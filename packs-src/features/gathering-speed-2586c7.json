@@ -3,7 +3,7 @@
  "_key": "!items!2586c7a4c99c9ff2",
  "name": "Gathering Speed",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/magic/movement/chevrons-down-yellow.webp",
  "system": {
   "identifier": "phantom-art-of-the-comet-gathering-speed",
   "source": {

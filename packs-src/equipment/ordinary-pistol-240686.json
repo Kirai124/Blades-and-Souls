@@ -3,7 +3,7 @@
  "_key": "!items!240686988a5828fd",
  "name": "Ordinary Pistol",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "img": "icons/weapons/guns/gun-topbarrel.webp",
  "system": {
   "identifier": "ordinary-pistol",
   "source": {

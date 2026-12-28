@@ -3,7 +3,7 @@
  "_key": "!items!93fb35b422148984",
  "name": "The Unfinished Book",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "img": "icons/sundries/books/book-black-grey.webp",
  "system": {
   "identifier": "the-unfinished-book",
   "source": {

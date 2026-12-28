@@ -3,7 +3,7 @@
  "_key": "!items!3b24fa96aab881fe",
  "name": "Loud Heart",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/magic/life/heart-glowing-red.webp",
  "system": {
   "identifier": "loud-heart",
   "source": {

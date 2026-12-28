@@ -3,7 +3,7 @@
  "_key": "!items!72263087bb817e16",
  "name": "Flash paper",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "img": "icons/sundries/documents/document-symbol-circle-gold-red.webp",
  "system": {
   "identifier": "flash-paper",
   "source": {

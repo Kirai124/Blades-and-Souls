@@ -3,7 +3,7 @@
  "_key": "!items!febf8d0bb684a978",
  "name": "Boon: Bond",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
  "system": {
   "identifier": "boon-bond",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!9de517a1b1c37267",
  "name": "Smell of Blood",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/skills/wounds/blood-spurt-spray-red.webp",
  "system": {
   "identifier": "perk-lone-hunter-smell-of-blood",
   "source": {

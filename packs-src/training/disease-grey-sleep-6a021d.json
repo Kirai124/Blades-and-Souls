@@ -3,7 +3,7 @@
  "_key": "!items!6a021df794c9bd2a",
  "name": "Disease: Grey Sleep",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/creatures/eyes/humanoid-single-blind.webp",
  "system": {
   "identifier": "disease-grey-sleep",
   "source": {

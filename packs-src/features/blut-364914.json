@@ -3,7 +3,7 @@
  "_key": "!items!3649145a50435a2b",
  "name": "Blut",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/evolution.svg",
+ "img": "icons/skills/wounds/blood-cells-vessel-blue.webp",
  "system": {
   "identifier": "quincy-evolution-3",
   "source": {

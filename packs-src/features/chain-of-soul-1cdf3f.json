@@ -3,7 +3,7 @@
  "_key": "!items!1cdf3ff332dbc1b0",
  "name": "Chain of Soul",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "img": "icons/tools/fasteners/chain-steel-grey.webp",
  "system": {
   "identifier": "marksman-shot-chain-of-soul",
   "source": {

@@ -43,6 +43,8 @@ if ( !system.styles?.includes(`${SYSTEM_ID}.css`) ) {
 for ( const type of ["technique", "subrace"] ) {
   if ( !(type in (system.documentTypes?.Item ?? {})) ) failures.push(`Missing Item document type in system.json: ${type}`);
 }
+// Pictures that Foundry itself ships with
+const coreIcons = new Set(fs.readFileSync(path.join(ROOT, "scripts", "core-icons.txt"), "utf8").split("\n"));
 let compendiumDocuments = 0;
 let compendiumReferences = 0;
 const compendiumIds = new Map();
@@ -61,7 +63,7 @@ for ( const pack of system.packs ?? [] ) {
     compendiumDocuments++;
     sources.push([`${pack.name}/${file}`, text]);
     const own = doc.img.match(/^systems\/blades-and-souls\/(.*)$/)?.[1];
-    if ( !own || !fs.existsSync(path.join(ROOT, own)) ) failures.push(`Missing image in ${pack.name}/${file}: ${doc.img}`);
+    if ( doc.img.startsWith("icons/") ? !coreIcons.has(doc.img) : (!own || !fs.existsSync(path.join(ROOT, own))) ) failures.push(`Missing image in ${pack.name}/${file}: ${doc.img}`);
   }
   compendiumIds.set(pack.name, ids);
 }

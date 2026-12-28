@@ -3,7 +3,7 @@
  "_key": "!items!23d6f1691fd88396",
  "name": "Silence of the Second",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/consumables/potions/potion-vial-corked-labeled-purple.webp",
  "system": {
   "identifier": "silence-of-the-second",
   "source": {

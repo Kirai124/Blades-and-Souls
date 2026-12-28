@@ -3,7 +3,7 @@
  "_key": "!items!07a502134414c279",
  "name": "Paramedic",
  "type": "background",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/magic/life/cross-worn-green.webp",
  "system": {
   "identifier": "paramedic",
   "source": {

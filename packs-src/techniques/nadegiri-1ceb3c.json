@@ -3,7 +3,7 @@
  "_key": "!items!1ceb3c93e81c1ec2",
  "name": "Nadegiri",
  "type": "technique",
- "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
  "system": {
   "identifier": "nadegiri",
   "source": {

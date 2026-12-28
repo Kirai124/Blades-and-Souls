@@ -3,7 +3,7 @@
  "_key": "!items!49a8f7c0029feb3b",
  "name": "Memory powder",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "img": "icons/commodities/materials/bowl-powder-pink.webp",
  "system": {
   "identifier": "memory-powder",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!151c99a727a17a93",
  "name": "Heavy (1 Point)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "img": "icons/magic/fire/explosion-fireball-large-orange.webp",
  "system": {
   "identifier": "spirit-caster-heavy-1-point",
   "source": {

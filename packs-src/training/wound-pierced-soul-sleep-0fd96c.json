@@ -3,7 +3,7 @@
  "_key": "!items!0fd96c911744117f",
  "name": "Wound: Pierced Soul Sleep",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "img": "icons/skills/wounds/injury-pain-impaled-hand-blood.webp",
  "system": {
   "identifier": "wound-pierced-soul-sleep",
   "source": {

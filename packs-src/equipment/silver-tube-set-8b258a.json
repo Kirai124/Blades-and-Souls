@@ -3,7 +3,7 @@
  "_key": "!items!8b258a271ab2cd92",
  "name": "Silver tube set",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/commodities/tech/tube-chamber-lightning.webp",
  "system": {
   "identifier": "silver-tube-set",
   "source": {

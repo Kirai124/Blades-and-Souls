@@ -3,7 +3,7 @@
  "_key": "!items!d2239992b807404b",
  "name": "Sharper Signature",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/release.svg",
+ "img": "icons/skills/melee/blade-tip-energy-green.webp",
  "system": {
   "identifier": "sharper-signature",
   "source": {

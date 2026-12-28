@@ -3,7 +3,7 @@
  "_key": "!items!2b10d206f3ab6a70",
  "name": "Far (1 Point)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/hado.svg",
+ "img": "icons/skills/movement/arrow-upward-blue.webp",
  "system": {
   "identifier": "spirit-caster-far-1-point",
   "source": {

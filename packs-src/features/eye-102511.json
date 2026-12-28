@@ -3,7 +3,7 @@
  "_key": "!items!1025119851d58e93",
  "name": "Eye",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/bow.svg",
+ "img": "icons/creatures/eyes/human-single-blue.webp",
  "system": {
   "identifier": "marksman-shot-eye",
   "source": {

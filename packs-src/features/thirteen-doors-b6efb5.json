@@ -3,7 +3,7 @@
  "_key": "!items!b6efb5668997f52a",
  "name": "Thirteen Doors",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/environment/settlement/city-wall.webp",
  "system": {
   "identifier": "perk-gotei-recruit-thirteen-doors",
   "source": {

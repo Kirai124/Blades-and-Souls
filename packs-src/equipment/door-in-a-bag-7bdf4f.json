@@ -3,7 +3,7 @@
  "_key": "!items!7bdf4facd8aa6783",
  "name": "Door in a bag",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "img": "icons/containers/bags/sack-twisted-skull-purple.webp",
  "system": {
   "identifier": "door-in-a-bag",
   "source": {

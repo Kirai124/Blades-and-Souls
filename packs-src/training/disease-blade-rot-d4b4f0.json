@@ -3,7 +3,7 @@
  "_key": "!items!d4b4f083896d3dc2",
  "name": "Disease: Blade Rot",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/skills/melee/sword-damaged-chipped-green.webp",
  "system": {
   "identifier": "disease-blade-rot",
   "source": {

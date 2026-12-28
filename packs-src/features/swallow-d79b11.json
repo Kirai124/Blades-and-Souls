@@ -3,7 +3,7 @@
  "_key": "!items!d79b11d414f85fb5",
  "name": "Swallow",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "img": "icons/creatures/abilities/mouth-teeth-lamprey-red.webp",
  "system": {
   "identifier": "mutation-swallow",
   "source": {

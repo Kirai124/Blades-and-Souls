@@ -3,7 +3,7 @@
  "_key": "!items!e35d86e04cf12c6e",
  "name": "Disease: Sand Lung",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/magic/death/skull-sand-white-yellow.webp",
  "system": {
   "identifier": "disease-sand-lung",
   "source": {

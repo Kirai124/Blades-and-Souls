@@ -3,7 +3,7 @@
  "_key": "!items!f0821e2bdb1aeba8",
  "name": "Stand Your Ground",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/environment/settlement/watchtower-stone.webp",
  "system": {
   "identifier": "stand-your-ground",
   "source": {

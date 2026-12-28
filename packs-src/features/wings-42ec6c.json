@@ -3,7 +3,7 @@
  "_key": "!items!42ec6c2d8a21d798",
  "name": "Wings",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "img": "icons/creatures/abilities/wing-batlike-white-blue.webp",
  "system": {
   "identifier": "mutation-wings",
   "source": {

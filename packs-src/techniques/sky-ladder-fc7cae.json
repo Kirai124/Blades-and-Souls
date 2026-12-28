@@ -3,7 +3,7 @@
  "_key": "!items!fc7cae0995bd5d97",
  "name": "Sky Ladder",
  "type": "technique",
- "img": "systems/blades-and-souls/assets/icons/movement.svg",
+ "img": "icons/magic/control/buff-flight-wings-blue.webp",
  "system": {
   "identifier": "sky-ladder",
   "source": {

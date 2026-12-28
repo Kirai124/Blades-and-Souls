@@ -3,7 +3,7 @@
  "_key": "!items!36e6f5726e23e4c6",
  "name": "Mask fragment",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/commodities/bones/bone-fragments-grey.webp",
  "system": {
   "identifier": "mask-fragment",
   "source": {

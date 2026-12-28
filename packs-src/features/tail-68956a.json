@@ -3,7 +3,7 @@
  "_key": "!items!68956a5f15e56856",
  "name": "Tail",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/mutation.svg",
+ "img": "icons/creatures/abilities/tail-strike-bone-orange.webp",
  "system": {
   "identifier": "mutation-tail",
   "source": {

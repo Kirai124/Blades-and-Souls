@@ -3,7 +3,7 @@
  "_key": "!items!26f386105e578efe",
  "name": "Smelling salts",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/commodities/gems/powder-raw-white.webp",
  "system": {
   "identifier": "smelling-salts",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!9330d742574a0569",
  "name": "Rice balls of a friend",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "img": "icons/consumables/grains/sack-oats-glowing-white.webp",
  "system": {
   "identifier": "rice-balls-of-a-friend",
   "source": {

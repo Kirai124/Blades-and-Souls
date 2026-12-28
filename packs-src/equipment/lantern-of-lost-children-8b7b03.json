@@ -3,7 +3,7 @@
  "_key": "!items!8b7b03a904ef6231",
  "name": "Lantern of Lost Children",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "img": "icons/sundries/lights/lantern-iron-lit-yellow.webp",
  "system": {
   "identifier": "lantern-of-lost-children",
   "source": {

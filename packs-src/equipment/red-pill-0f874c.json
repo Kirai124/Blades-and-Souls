@@ -3,7 +3,7 @@
  "_key": "!items!0f874c4c295b9071",
  "name": "Red pill",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "img": "icons/commodities/gems/gem-rough-oval-red.webp",
  "system": {
   "identifier": "red-pill",
   "source": {

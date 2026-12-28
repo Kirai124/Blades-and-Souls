@@ -3,7 +3,7 @@
  "_key": "!items!defa8c99acb5e2ff",
  "name": "Athlete",
  "type": "background",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/skills/movement/figure-running-gray.webp",
  "system": {
   "identifier": "athlete",
   "source": {

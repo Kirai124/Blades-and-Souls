@@ -3,7 +3,7 @@
  "_key": "!items!971ccc718e1970f3",
  "name": "Break Guard (2 Edge)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "img": "icons/skills/melee/shield-damaged-broken-orange.webp",
  "system": {
   "identifier": "blade-master-break-guard-2-edge",
   "source": {

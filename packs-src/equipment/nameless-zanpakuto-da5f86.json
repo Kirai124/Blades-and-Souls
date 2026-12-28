@@ -3,7 +3,7 @@
  "_key": "!items!da5f8695b8ba89d0",
  "name": "Nameless Zanpakuto",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/katana.svg",
+ "img": "icons/weapons/swords/sword-katana.webp",
  "system": {
   "identifier": "nameless-zanpakuto",
   "source": {

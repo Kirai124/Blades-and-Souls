@@ -3,7 +3,7 @@
  "_key": "!items!1b03b508930facdc",
  "name": "Ordinary Katana",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/blade.svg",
+ "img": "icons/weapons/swords/sword-katana.webp",
  "system": {
   "identifier": "ordinary-katana",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!4a30881faec57dda",
  "name": "Bell without a Clapper",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "img": "icons/tools/instruments/bell-silver.webp",
  "system": {
   "identifier": "bell-without-a-clapper",
   "source": {

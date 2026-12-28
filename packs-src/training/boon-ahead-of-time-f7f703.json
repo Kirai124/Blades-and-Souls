@@ -3,7 +3,7 @@
  "_key": "!items!f7f70360c55362f2",
  "name": "Boon: Ahead of Time",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/magic/time/hourglass-tilted-glowing-gold.webp",
  "system": {
   "identifier": "boon-ahead-of-time",
   "source": {

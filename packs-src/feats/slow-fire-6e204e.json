@@ -3,7 +3,7 @@
  "_key": "!items!6e204e3cd0b36da2",
  "name": "Slow Fire",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/release.svg",
+ "img": "icons/magic/fire/flame-burning-campfire-orange.webp",
  "system": {
   "identifier": "slow-fire",
   "source": {

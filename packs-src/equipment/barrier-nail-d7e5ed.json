@@ -3,7 +3,7 @@
  "_key": "!items!d7e5ed63235ad70d",
  "name": "Barrier nail",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "img": "icons/tools/fasteners/nail-steel.webp",
  "system": {
   "identifier": "barrier-nail",
   "source": {

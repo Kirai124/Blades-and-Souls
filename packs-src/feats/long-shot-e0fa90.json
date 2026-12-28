@@ -3,7 +3,7 @@
  "_key": "!items!e0fa902e6cb4bd10",
  "name": "Long Shot",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/skills/ranged/arrow-flying-ornate-gold.webp",
  "system": {
   "identifier": "long-shot",
   "source": {

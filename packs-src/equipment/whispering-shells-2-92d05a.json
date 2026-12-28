@@ -3,7 +3,7 @@
  "_key": "!items!92d05ad58a14c949",
  "name": "Whispering shells (2)",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/environment/creatures/shell-conch-blue.webp",
  "system": {
   "identifier": "whispering-shells-2",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!93618f5c58f04a79",
  "name": "Eye of the Hawk",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/creatures/birds/raptor-hawk-flying.webp",
  "system": {
   "identifier": "marksman-eye-of-the-hawk",
   "source": {

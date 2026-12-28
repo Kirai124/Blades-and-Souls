@@ -3,7 +3,7 @@
  "_key": "!items!3091a3af59fe875e",
  "name": "Chain hook",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/weapons/fist/hook.webp",
  "system": {
   "identifier": "chain-hook",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!323e073a3cc2ddd7",
  "name": "Spirit Wall",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/magic/defensive/shield-barrier-glowing-blue.webp",
  "system": {
   "identifier": "spirit-caster-school-of-walls-spirit-wall",
   "source": {

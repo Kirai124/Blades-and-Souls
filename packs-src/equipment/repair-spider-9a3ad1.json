@@ -3,7 +3,7 @@
  "_key": "!items!9a3ad101286df2b8",
  "name": "Repair spider",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/creatures/invertebrates/spider-beetle-runed-green.webp",
  "system": {
   "identifier": "repair-spider",
   "source": {

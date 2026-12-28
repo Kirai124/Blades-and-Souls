@@ -3,7 +3,7 @@
  "_key": "!items!06a3f6c8e93d6e78",
  "name": "Disease: Mirror Plague",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/equipment/head/mask-plague-leather-brown.webp",
  "system": {
   "identifier": "disease-mirror-plague",
   "source": {

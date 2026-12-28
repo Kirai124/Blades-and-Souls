@@ -3,7 +3,7 @@
  "_key": "!items!ca09c65fc22b0efa",
  "name": "Ordinary Rapier",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/blade.svg",
+ "img": "icons/weapons/swords/sword-guard-engraved.webp",
  "system": {
   "identifier": "ordinary-rapier",
   "source": {

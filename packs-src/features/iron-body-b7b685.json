@@ -3,7 +3,7 @@
  "_key": "!items!b7b68511cbdfa1c0",
  "name": "Iron Body",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/equipment/chest/breastplate-cuirass-steel-grey.webp",
  "system": {
   "identifier": "brawler-iron-body",
   "source": {

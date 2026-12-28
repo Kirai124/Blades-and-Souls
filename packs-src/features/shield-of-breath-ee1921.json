@@ -3,7 +3,7 @@
  "_key": "!items!ee192122fdb14b37",
  "name": "Shield of Breath",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/magic/air/air-pressure-shield-blue.webp",
  "system": {
   "identifier": "medic-calling-of-the-shelter-shield-of-breath",
   "source": {

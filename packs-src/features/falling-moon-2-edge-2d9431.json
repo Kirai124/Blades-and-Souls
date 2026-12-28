@@ -3,7 +3,7 @@
  "_key": "!items!2d94319fab5bffee",
  "name": "Falling Moon (2 Edge)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "img": "icons/skills/melee/strike-scythe-fire-green.webp",
  "system": {
   "identifier": "blade-master-falling-moon-2-edge",
   "source": {

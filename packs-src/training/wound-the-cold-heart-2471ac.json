@@ -3,7 +3,7 @@
  "_key": "!items!2471ac2868cdc3f9",
  "name": "Wound: The Cold Heart",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "img": "icons/magic/water/heart-ice-freeze.webp",
  "system": {
   "identifier": "wound-the-cold-heart",
   "source": {

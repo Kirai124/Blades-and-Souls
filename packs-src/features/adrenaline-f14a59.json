@@ -3,7 +3,7 @@
  "_key": "!items!f14a59c961b699bd",
  "name": "Adrenaline",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/consumables/potions/potion-tube-corked-glowing-red.webp",
  "system": {
   "identifier": "mixture-adrenaline",
   "source": {

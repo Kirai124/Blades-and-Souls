@@ -3,7 +3,7 @@
  "_key": "!items!879f3b07d4276ab8",
  "name": "Low Cut (1 Edge)",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/sword.svg",
+ "img": "icons/skills/melee/strike-blade-hooked-orange-blue.webp",
  "system": {
   "identifier": "blade-master-low-cut-1-edge",
   "source": {

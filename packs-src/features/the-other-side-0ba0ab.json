@@ -3,7 +3,7 @@
  "_key": "!items!0ba0ab4fe276389a",
  "name": "The Other Side",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/environment/wilderness/portal.webp",
  "system": {
   "identifier": "perk-child-of-the-shadows-the-other-side",
   "source": {

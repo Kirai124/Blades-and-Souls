@@ -3,7 +3,7 @@
  "_key": "!items!a4aac1b9dd0514e5",
  "name": "Quick Release",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/release.svg",
+ "img": "icons/skills/melee/sword-twirl-orange.webp",
  "system": {
   "identifier": "quick-release",
   "source": {

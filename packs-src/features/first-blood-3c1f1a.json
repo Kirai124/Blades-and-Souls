@@ -3,7 +3,7 @@
  "_key": "!items!3c1f1ab589d90800",
  "name": "First Blood",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
  "system": {
   "identifier": "phantom-art-of-the-needle-first-blood",
   "source": {

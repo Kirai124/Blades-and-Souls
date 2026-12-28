@@ -3,7 +3,7 @@
  "_key": "!items!a463571b640d504b",
  "name": "Boon: Growth",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/magic/nature/plant-seed-hands-glow-yellow.webp",
  "system": {
   "identifier": "boon-growth",
   "source": {

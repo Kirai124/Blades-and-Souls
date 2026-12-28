@@ -3,7 +3,7 @@
  "_key": "!items!f027e530ca8aed83",
  "name": "Masterwork Light Armor",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "img": "icons/equipment/chest/breastplate-layered-leather-green.webp",
  "system": {
   "identifier": "masterwork-light-armor",
   "source": {

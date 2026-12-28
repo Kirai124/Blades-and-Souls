@@ -3,7 +3,7 @@
  "_key": "!items!75fa7c9247f4cce7",
  "name": "Second Heartbeat",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/magic/life/heart-red-blue.webp",
  "system": {
   "identifier": "second-heartbeat",
   "source": {

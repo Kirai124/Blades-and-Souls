@@ -3,7 +3,7 @@
  "_key": "!items!f415c9b50372c868",
  "name": "Boon: Talent",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/commodities/treasure/medal-ribbon-gold-blue.webp",
  "system": {
   "identifier": "boon-talent",
   "source": {

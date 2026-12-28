@@ -3,7 +3,7 @@
  "_key": "!items!77c7c004a83731a2",
  "name": "Smoke ball",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/bomb.svg",
+ "img": "icons/commodities/tech/smoke-bomb-purple.webp",
  "system": {
   "identifier": "smoke-ball",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!ba9fe2049da680b7",
  "name": "Steady Hand",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/equipment/hand/glove-tooled-leather-red.webp",
  "system": {
   "identifier": "marksman-steady-hand",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!d4085e54c3e3b2ee",
  "name": "Stance of the Blade",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/skills/melee/hand-grip-sword-orange.webp",
  "system": {
   "identifier": "blade-master-stance-of-the-blade",
   "source": {

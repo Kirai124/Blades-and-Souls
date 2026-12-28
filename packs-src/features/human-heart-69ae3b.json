@@ -3,7 +3,7 @@
  "_key": "!items!69ae3b12b0ca4b81",
  "name": "Human Heart",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/magic/life/heart-pink.webp",
  "system": {
   "identifier": "fullbringer-human-heart",
   "source": {

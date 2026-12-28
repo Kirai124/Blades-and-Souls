@@ -3,7 +3,7 @@
  "_key": "!items!3eb2f5528f708571",
  "name": "Blade Whisperer",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/release.svg",
+ "img": "icons/skills/melee/sword-stuck-glowing-pink.webp",
  "system": {
   "identifier": "blade-whisperer",
   "source": {

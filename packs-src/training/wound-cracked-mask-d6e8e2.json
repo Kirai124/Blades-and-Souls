@@ -3,7 +3,7 @@
  "_key": "!items!d6e8e236d5ee3e39",
  "name": "Wound: Cracked Mask",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "img": "icons/commodities/bones/skull-hollow-grey.webp",
  "system": {
   "identifier": "wound-cracked-mask",
   "source": {

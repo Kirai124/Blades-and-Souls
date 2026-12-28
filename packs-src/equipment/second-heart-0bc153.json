@@ -3,7 +3,7 @@
  "_key": "!items!0bc153b7fbefc21a",
  "name": "Second heart",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/consumables/meat/heart-organ-red.webp",
  "system": {
   "identifier": "second-heart",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!e29fe6444fb271bc",
  "name": "Path of the Wall",
  "type": "subclass",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/skills/melee/shield-block-gray-orange.webp",
  "system": {
   "identifier": "path-of-the-wall",
   "source": {

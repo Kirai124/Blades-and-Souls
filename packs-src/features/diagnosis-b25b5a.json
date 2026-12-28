@@ -3,7 +3,7 @@
  "_key": "!items!b25b5ab215507782",
  "name": "Diagnosis",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/tools/scribal/magnifying-glass.webp",
  "system": {
   "identifier": "medic-diagnosis",
   "source": {

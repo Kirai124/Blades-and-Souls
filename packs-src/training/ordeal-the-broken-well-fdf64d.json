@@ -3,7 +3,7 @@
  "_key": "!items!fdf64df0f4892a9e",
  "name": "Ordeal: The Broken Well",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/environment/wilderness/mine-interior-dungeon-door.webp",
  "system": {
   "identifier": "ordeal-the-broken-well",
   "source": {

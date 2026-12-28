@@ -3,7 +3,7 @@
  "_key": "!items!24f609eba71ffdca",
  "name": "Boon: Soul",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/magic/unholy/orb-rays-blue.webp",
  "system": {
   "identifier": "boon-soul",
   "source": {

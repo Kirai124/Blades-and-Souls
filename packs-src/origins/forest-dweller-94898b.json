@@ -3,7 +3,7 @@
  "_key": "!items!94898be59cc56e1b",
  "name": "Forest Dweller",
  "type": "background",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/environment/wilderness/terrain-forest-gray.webp",
  "system": {
   "identifier": "forest-dweller",
   "source": {

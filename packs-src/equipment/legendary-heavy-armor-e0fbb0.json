@@ -3,7 +3,7 @@
  "_key": "!items!e0fbb0b6513bc9a7",
  "name": "Legendary Heavy Armor",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "img": "icons/equipment/chest/breastplate-layered-gilded-black.webp",
  "system": {
   "identifier": "legendary-heavy-armor",
   "source": {

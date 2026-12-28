@@ -3,7 +3,7 @@
  "_key": "!items!b69dd7a5c9a14d6a",
  "name": "Bitter root",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/consumables/plants/herb-tied-bundle-dried-yellow.webp",
  "system": {
   "identifier": "bitter-root",
   "source": {

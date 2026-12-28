@@ -3,7 +3,7 @@
  "_key": "!items!a4f716095928ad0a",
  "name": "Gather Reishi",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/magic/light/orb-shadow-blue.webp",
  "system": {
   "identifier": "quincy-gather-reishi",
   "source": {

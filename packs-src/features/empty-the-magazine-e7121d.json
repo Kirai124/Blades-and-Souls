@@ -3,7 +3,7 @@
  "_key": "!items!e7121df453d07737",
  "name": "Empty the Magazine",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/subclass.svg",
+ "img": "icons/containers/ammunition/bullets-belt.webp",
  "system": {
   "identifier": "marksman-discipline-of-the-close-range-empty-the-magazine",
   "source": {

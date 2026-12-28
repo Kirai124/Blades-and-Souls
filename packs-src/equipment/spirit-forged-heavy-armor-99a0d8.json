@@ -3,7 +3,7 @@
  "_key": "!items!99a0d8ce521e76a4",
  "name": "Spirit-forged Heavy Armor",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "img": "icons/equipment/chest/breastplate-helmet-metal.webp",
  "system": {
   "identifier": "spirit-forged-heavy-armor",
   "source": {

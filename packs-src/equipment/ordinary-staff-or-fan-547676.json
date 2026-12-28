@@ -3,7 +3,7 @@
  "_key": "!items!54767636938ee2b2",
  "name": "Ordinary Staff or fan",
  "type": "weapon",
- "img": "systems/blades-and-souls/assets/icons/blade.svg",
+ "img": "icons/weapons/staves/staff-simple-brown.webp",
  "system": {
   "identifier": "ordinary-staff-or-fan",
   "source": {

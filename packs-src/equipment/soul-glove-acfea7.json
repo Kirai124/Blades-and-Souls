@@ -3,7 +3,7 @@
  "_key": "!items!acfea7f59cc2c195",
  "name": "Soul glove",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/equipment/hand/glove-tooled-leather-red-purple.webp",
  "system": {
   "identifier": "soul-glove",
   "source": {

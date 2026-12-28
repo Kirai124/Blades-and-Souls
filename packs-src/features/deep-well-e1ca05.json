@@ -3,7 +3,7 @@
  "_key": "!items!e1ca055963790b95",
  "name": "Deep Well",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/magic/water/orb-water-bubbles-blue.webp",
  "system": {
   "identifier": "medic-deep-well",
   "source": {

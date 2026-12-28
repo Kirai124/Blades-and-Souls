@@ -3,7 +3,7 @@
  "_key": "!items!ab5608ac1b3ad4f0",
  "name": "Hell butterfly",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/tool.svg",
+ "img": "icons/commodities/biological/wing-insect-blue.webp",
  "system": {
   "identifier": "hell-butterfly",
   "source": {

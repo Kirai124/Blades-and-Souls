@@ -3,7 +3,7 @@
  "_key": "!items!591986b99bf85a41",
  "name": "Servant of the White Palace",
  "type": "background",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/environment/settlement/palast.webp",
  "system": {
   "identifier": "servant-of-the-white-palace",
   "source": {

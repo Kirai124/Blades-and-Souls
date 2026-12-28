@@ -3,7 +3,7 @@
  "_key": "!items!b242eb2b45f3e46f",
  "name": "Coat Number Zero",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "img": "icons/equipment/chest/coat-collared-red-gold.webp",
  "system": {
   "identifier": "coat-number-zero",
   "source": {

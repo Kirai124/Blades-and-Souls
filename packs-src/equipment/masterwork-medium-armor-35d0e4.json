@@ -3,7 +3,7 @@
  "_key": "!items!35d0e40f79e8aabe",
  "name": "Masterwork Medium Armor",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/armor.svg",
+ "img": "icons/equipment/chest/breastplate-layered-steel-green.webp",
  "system": {
   "identifier": "masterwork-medium-armor",
   "source": {

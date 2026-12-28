@@ -3,7 +3,7 @@
  "_key": "!items!84f8669780f3cba1",
  "name": "Soul Destroyer",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/magic/unholy/strike-body-explode-disintegrate.webp",
  "system": {
   "identifier": "quincy-soul-destroyer",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!81fada0c840c2814",
  "name": "Poisoned by Hollows",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
  "system": {
   "identifier": "quincy-poisoned-by-hollows",
   "source": {

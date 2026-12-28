@@ -3,7 +3,7 @@
  "_key": "!items!829fdc9e373b5f80",
  "name": "Silver Quiver",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/containers/ammunition/arrows-quiver-black.webp",
  "system": {
   "identifier": "silver-quiver",
   "source": {

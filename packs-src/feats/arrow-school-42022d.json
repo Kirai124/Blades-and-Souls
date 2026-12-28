@@ -3,7 +3,7 @@
  "_key": "!items!42022dfa2ebd24f3",
  "name": "Arrow School",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feat.svg",
+ "img": "icons/skills/ranged/target-bullseye-arrow-glowing.webp",
  "system": {
   "identifier": "arrow-school",
   "source": {

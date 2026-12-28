@@ -3,7 +3,7 @@
  "_key": "!items!c65194c36c54d752",
  "name": "The Last Arrow",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/magic/fire/projectile-arrow-fire-purple.webp",
  "system": {
   "identifier": "marksman-the-last-arrow",
   "source": {

@@ -3,7 +3,7 @@
  "_key": "!items!6e2453d7b1c85f4d",
  "name": "The Hat of the Man Who Left",
  "type": "equipment",
- "img": "systems/blades-and-souls/assets/icons/relic.svg",
+ "img": "icons/equipment/head/hat-belted-simple.webp",
  "system": {
   "identifier": "the-hat-of-the-man-who-left",
   "source": {

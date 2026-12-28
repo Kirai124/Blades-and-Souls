@@ -3,7 +3,7 @@
  "_key": "!items!448d61e1af4310ca",
  "name": "Disease: Reishi Hunger",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/disease.svg",
+ "img": "icons/creatures/abilities/mouth-teeth-rows-needles-purple.webp",
  "system": {
   "identifier": "disease-reishi-hunger",
   "source": {

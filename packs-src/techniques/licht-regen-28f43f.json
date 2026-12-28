@@ -3,7 +3,7 @@
  "_key": "!items!28f43fbfcbbad3ee",
  "name": "Licht Regen",
  "type": "technique",
- "img": "systems/blades-and-souls/assets/icons/quincy.svg",
+ "img": "icons/skills/ranged/arrows-flying-salvo-blue.webp",
  "system": {
   "identifier": "licht-regen",
   "source": {

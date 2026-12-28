@@ -3,7 +3,7 @@
  "_key": "!items!e15638e21e1e0b6f",
  "name": "Boon: Knowledge",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/boon.svg",
+ "img": "icons/sundries/books/book-open-purple.webp",
  "system": {
   "identifier": "boon-knowledge",
   "source": {

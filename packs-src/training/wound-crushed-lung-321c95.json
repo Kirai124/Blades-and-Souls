@@ -3,7 +3,7 @@
  "_key": "!items!321c95ea6534d4a2",
  "name": "Wound: Crushed Lung",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/wound.svg",
+ "img": "icons/commodities/biological/organ-liver-red.webp",
  "system": {
   "identifier": "wound-crushed-lung",
   "source": {

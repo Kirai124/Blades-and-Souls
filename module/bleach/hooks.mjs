@@ -7,7 +7,7 @@ import { SoulForge } from "./soul-forge.mjs";
 import { limitOf, queueChoice } from "./features.mjs";
 import { renderFollowUps } from "./followups.mjs";
 import { createWeapon } from "./create.mjs";
-import { isOwnPicture, pictureStage, playVoice, showPicture } from "./media.mjs";
+import { isOwnPicture, pictureStage, playVoice, refreshArt, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
 
@@ -294,9 +294,16 @@ export function registerSettings() {
   game.settings.register(ID, "releaseFx", { name: "BNS.SettingFx", hint: "BNS.SettingFxHint", scope: "client", config: true, type: Boolean, default: true });
   game.settings.register(ID, "voiceLines", { name: "BNS.SettingVoice", hint: "BNS.SettingVoiceHint", scope: "client", config: true, type: Boolean, default: true });
   game.settings.register(ID, "autoTurns", { name: "BNS.SettingTurns", hint: "BNS.SettingTurnsHint", scope: "world", config: true, type: Boolean, default: true });
+  game.settings.register(ID, "artVersion", { scope: "world", config: false, type: Number, default: 0 });
 }
 
+const ART_VERSION = 1;
+
 export function registerHooks() {
+  if ( (game.users?.activeGM?.isSelf) && (game.settings.get(ID, "artVersion") < ART_VERSION) ) {
+    refreshArt().then(() => game.settings.set(ID, "artVersion", ART_VERSION))
+      .catch(error => console.warn("Blades and Souls | The new pictures could not be set", error));
+  }
   Hooks.on("dnd5e.getItemContextOptions", (item, options) => {
     if ( !(forgeOf(item) || (item.type === "subrace")) || !item.actor ) return;
     options.unshift({

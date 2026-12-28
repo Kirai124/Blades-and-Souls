@@ -3,7 +3,7 @@
  "_key": "!items!85d16f137e1c15ff",
  "name": "Healing salve",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/salve.svg",
+ "img": "icons/consumables/potions/potion-jar-corked-green.webp",
  "system": {
   "identifier": "healing-salve",
   "source": {

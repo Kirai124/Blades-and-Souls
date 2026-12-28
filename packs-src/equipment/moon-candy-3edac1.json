@@ -3,7 +3,7 @@
  "_key": "!items!3edac19a7285909c",
  "name": "Moon candy",
  "type": "consumable",
- "img": "systems/blades-and-souls/assets/icons/candy.svg",
+ "img": "icons/commodities/gems/pearl-natural.webp",
  "system": {
   "identifier": "moon-candy",
   "source": {

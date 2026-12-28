@@ -3,7 +3,7 @@
  "_key": "!items!26891f1784ca2dab",
  "name": "Spirit Bow",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/trait.svg",
+ "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
  "system": {
   "identifier": "quincy-spirit-bow",
   "source": {

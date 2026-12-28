@@ -3,7 +3,7 @@
  "_key": "!items!a3345659fa3217fb",
  "name": "Two Patients",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/magic/life/cross-embers-glow-yellow-purple.webp",
  "system": {
   "identifier": "medic-two-patients",
   "source": {

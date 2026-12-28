@@ -3,7 +3,7 @@
  "_key": "!items!9b2901a716944b8c",
  "name": "Reverse Flow",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/feature.svg",
+ "img": "icons/magic/water/pseudopod-swirl-blue.webp",
  "system": {
   "identifier": "medic-reverse-flow",
   "source": {

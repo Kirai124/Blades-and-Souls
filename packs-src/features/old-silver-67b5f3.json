@@ -3,7 +3,7 @@
  "_key": "!items!67b5f3656cfb159a",
  "name": "Old Silver",
  "type": "feat",
- "img": "systems/blades-and-souls/assets/icons/origin.svg",
+ "img": "icons/commodities/treasure/token-silver-blue.webp",
  "system": {
   "identifier": "perk-last-of-the-family-old-silver",
   "source": {
