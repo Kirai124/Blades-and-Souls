@@ -494,7 +494,8 @@ export default class AttributesFields {
     const joat = flags.jackOfAllTrades && isLegacy;
     const ra = this.parent._isRemarkableAthlete(abilityId);
     const alert = flags.initiativeAlert && !isLegacy;
-    init.prof = new Proficiency(prof, alert ? 1 : (joat || ra) ? 0.5 : 0, !ra);
+    // Blades and Souls: characters always add their proficiency bonus to initiative
+    init.prof = new Proficiency(prof, (alert || this.isCharacter) ? 1 : (joat || ra) ? 0.5 : 0, !ra);
 
     // Adjust rolling mode
     if ( (flags.remarkableAthlete && !isLegacy) || this.parent.hasConditionEffect("initiativeAdvantage") ) {
