@@ -39,6 +39,7 @@
     </header>
     <p class="extra">{{{text}}}</p>
     <ul class="bns-effects">{{#each effects}}{{> "dnd5e.bns-effect" this}}{{/each}}</ul>
+    {{#if hidden}}<p class="bns-asleep"><a data-action="bnsForge" data-item-id="{{id}}" data-step="hidden"><i class="fa-solid fa-eye-slash" inert></i> GM: hidden form, {{hidden.label}}</a></p>{{/if}}
   </article>
   {{/with}}
 

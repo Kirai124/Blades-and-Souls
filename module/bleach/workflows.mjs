@@ -1,12 +1,13 @@
 import * as R from "./rules.mjs";
 import {
   activeEffects, aspectOf, BOND_NAMES, choiceFor, CONTROL_NAMES, DATA, findForge, flawsOf, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES,
-  raceOf, sleepingSoul
+  isLost, raceOf, sleepingSoul
 } from "./state.mjs";
 import { useOf } from "./effects.mjs";
 import { ask, d20, damagesOf, diceText, esc, natural, postCard, postDamage, sign, targetUuids, warn } from "./chat.mjs";
 import { syncWeapons } from "./forge-sync.mjs";
 import { currentPicture, isOwnPicture } from "./media.mjs";
+import { callName, endLost } from "./lost-form.mjs";
 
 const A = actor => actor.system.attributes;
 
@@ -24,7 +25,7 @@ export async function spend(actor, key, amount, { quiet=false }={}) {
   amount = Math.max(0, Math.floor(Number(amount) || 0));
   if ( !amount ) return true;
   const r = A(actor)[key];
-  if ( !r ) return true;
+  if ( !r || (isLost(actor) && ["reiryoku", "stamina"].includes(key)) ) return true;
   const have = available(actor, key);
   if ( have < amount ) {
     const missing = amount - have;
@@ -522,6 +523,7 @@ export async function toggleOverlay(actor) {
   const a = A(actor);
   const soul = sleepingSoul(actor);
   if ( !soul ) return warn(game.i18n.localize("BNS.NoSleepingSoul"));
+  if ( isLost(actor) ) return warn("It does not listen to you.");
   const data = DATA.overlays.get(soul.system.parentRace);
   if ( a.release.overlay > 0 ) {
     await actor.update({ "system.attributes.release.overlay": 0 });
@@ -932,6 +934,8 @@ export async function onCardAction(message, el) {
     return;
   }
   if ( d.bns === "feature" ) return (await fromUuid(d.uuid))?.use();
+  if ( d.bns === "lostCall" ) return callName(source);
+  if ( d.bns === "lostEnd" ) return game.user.isGM ? endLost(source, { reason: "" }) : null;
   const targets = cardTargets(message);
   if ( !targets.length ) return warn(game.i18n.localize("BNS.NoTargets"));
   const conditions = (d.conditions ?? "").split(",").filter(Boolean);

@@ -130,6 +130,7 @@ export function releasesContext(sheet, context) {
   context.despair = despairs.length ? { name: despairs.map(d => d.name).join(" and ") } : null;
   context.weaponPicture = isOwnPicture(s.weapon?.img);
   if ( s.soul && (s.awake || peek) ) context.overlayData = {
+    hidden: game.user.isGM ? { label: (l => l?.active ? "awake" : !l?.on ? "not prepared" : l.used ? "used" : "ready")(forgeOf(s.soul)?.lost) } : null,
     name: s.overlay?.name, text: s.overlay?.text, awakened: s.soul.system.awakened, id: s.soul.id, itemName: s.soul.name, running: s.release.overlay > 0, left: s.release.overlay,
     points: R.overlayPoints(s.tier.base), effects: unique(forgeOf(s.soul)?.effects?.overlay).map(id => row(id, s.soul, s.release.overlay > 0)).filter(Boolean)
   };
@@ -195,7 +196,7 @@ export const BLEACH_ACTIONS = {
   bnsEffect: own(function(event, target, actor) { return W.useEffect(actor, target.dataset.id, target.dataset.itemId); }),
   bnsForge(event, target) {
     const id = target.dataset.itemId;
-    if ( id ) return SoulForge.open(this.actor.items.get(id));
+    if ( id ) return SoulForge.open(this.actor.items.get(id), target.dataset.step);
     return openForge(this.actor, target.dataset.kind || "spirit");
   },
   bnsOverlay: own(function(event, target, actor) { return W.toggleOverlay(actor); }),

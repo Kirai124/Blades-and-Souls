@@ -1,5 +1,5 @@
 import * as R from "./rules.mjs";
-import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, RACES, raceOf } from "./state.mjs";
+import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, isLost, RACES, raceOf } from "./state.mjs";
 import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
 import { syncWeapons } from "./forge-sync.mjs";
 import { postCard } from "./chat.mjs";
@@ -8,6 +8,7 @@ import { limitOf, queueChoice } from "./features.mjs";
 import { renderFollowUps } from "./followups.mjs";
 import { createWeapon } from "./create.mjs";
 import { addImportButton } from "./importer.mjs";
+import { lostCatches, lostTurn, registerLost } from "./lost-form.mjs";
 import { isOwnPicture, pictureStage, playVoice, refreshArt, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
@@ -123,7 +124,7 @@ async function onApplied(target, amount, options) {
   // Resistance against Hollow Techniques, once per combat
   if ( options.bnsAntibody && c?.started ) await markCombat(target, "antibody");
   // Feats that catch a fall
-  if ( target.system.attributes.hp.value <= 0 ) {
+  if ( (target.system.attributes.hp.value <= 0) && !lostCatches(target) ) {
     const saves = target.items.filter(i => ["one-more-round", "brawler-refuse-to-fall", "last-spark"].includes(i.system.identifier));
     const ready = saves.filter(i => { const l = limitOf(i); return !l || (l.spent < l.max); });
     if ( ready.length ) await postCard(target, {
@@ -210,6 +211,7 @@ export async function startTurn(actor, combat) {
   const r = a.release;
   const lines = [];
   const p = "system.attributes.release.";
+  const lost = isLost(actor);
   if ( combat.round > 1 && r.stage < 3 ) u[`${p}heat`] = r.heat + 1;
   if ( r.stage ) u[`${p}turns`] = r.turns + 1;
   if ( !foundry.utils.isEmpty(u) ) await actor.update(u);
@@ -219,7 +221,7 @@ export async function startTurn(actor, combat) {
     const id = R.STAGES[r.stage];
     const turns = r.turns + 1;
     const rounds = r.rounds - 1;
-    const upkeep = r.firstTime ? 0 : R.releaseUpkeep(id, r.control[id], turns);
+    const upkeep = (r.firstTime || lost) ? 0 : R.releaseUpkeep(id, r.control[id], turns);
     if ( rounds <= 0 ) { await endRelease(actor, { reason: game.i18n.localize("BNS.TimeOver"), fallback: true }); }
     else if ( upkeep && !(await spend(actor, "stamina", upkeep, { quiet: true })) ) {
       await endRelease(actor, { reason: game.i18n.localize("BNS.NoUpkeep"), fallback: true });
@@ -232,7 +234,8 @@ export async function startTurn(actor, combat) {
     }
   }
   const now = actor.system.attributes;
-  if ( now.release.overlay > 0 ) {
+  if ( lost ) { const line = await lostTurn(actor); if ( line ) lines.push(line); }
+  else if ( now.release.overlay > 0 ) {
     const left = now.release.overlay - 1;
     await actor.update({ [`${p}overlay`]: left });
     lines.push(left ? `Overlay: ${left}` : game.i18n.localize("BNS.OverlayEnds"));
@@ -347,7 +350,7 @@ export function registerHooks() {
 
   // Drained follows the Reiryoku, weapons follow the state of their owner
   Hooks.on("updateActor", async (actor, changes, options) => {
-    if ( !isLeader() || options.bnsSync || !actor.system.attributes?.reiryoku ) return;
+    if ( !isLeader() || options.bnsSync || !actor.system.attributes?.reiryoku || isLost(actor) ) return;
     const flat = foundry.utils.flattenObject(changes);
     if ( "system.attributes.reiryoku.value" in flat ) {
       const empty = (actor.system.attributes.reiryoku.value <= 0) && (actor.system.attributes.reiryoku.effectiveMax > 0);
@@ -377,6 +380,7 @@ export function registerHooks() {
     if ( !(result?.longRest ?? (result?.type === "long")) || !actor.isOwner ) return;
     for ( const i of actor.items ) if ( i.getFlag(ID, "earlyUsed") ) await i.unsetFlag(ID, "earlyUsed");
   });
+  registerLost();
   // Finished characters from a file
   Hooks.on("renderActorDirectory", addImportButton);
   // Own blades: a button above the list of items

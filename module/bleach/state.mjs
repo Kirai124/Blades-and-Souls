@@ -113,6 +113,9 @@ export function raceOf(actor) {
   }
   return forgeOf(findForge(actor, "spirit"))?.race || "";
 }
+/** Is the hidden form of a hybrid in control right now? */
+export function isLost(actor) { return !!forgeOf(sleepingSoul(actor))?.lost?.active; }
+
 export function sleepingSoul(actor) {
   for ( const i of actor?.items ?? [] ) if ( i.type === "subrace" ) return i;
   return null;

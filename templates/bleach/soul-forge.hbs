@@ -125,6 +125,44 @@
         </div>
       {{/if}}
 
+      {{#if lost}}
+        <p class="fg-note">Only you can see this page. When it happens, everybody hears the scream, the screen breaks, a voice asks its question, and the token changes. In the Lost Form, the character stands up with half of its Hit Points, two Tiers higher and Berserk, for five rounds.</p>
+        <div class="fg-form">
+          <label class="check"><input type="checkbox" data-field="lost.on" {{checked lost.on}}> The hidden form is ready</label>
+          <label class="wide">When does it happen?<select data-field="lost.trigger">{{selectOptions lost.triggers selected=lost.trigger}}</select></label>
+          {{#if lost.friends}}<label class="wide">Who has to fall?<select data-field="lost.friend"><option value=""></option>{{selectOptions lost.friends selected=lost.friend}}</select></label>{{/if}}
+          <label>Name of the form<input type="text" data-field="lost.name" value="{{lost.saved.name}}" placeholder="{{lost.defaults.name}}"></label>
+          <label>What the voice says<input type="text" data-field="lost.line" value="{{lost.saved.line}}" placeholder="{{lost.defaults.line}}"></label>
+          <label class="check"><input type="checkbox" data-field="lost.fragment" {{checked lost.fragment}}> The first time, only a fragment: it catches the blow at 1 Hit Point. The next fall brings the full form</label>
+          {{#if lost.fragment}}<label class="wide">What the voice says the first time<input type="text" data-field="lost.fragmentLine" value="{{lost.saved.fragmentLine}}" placeholder="{{lost.defaults.fragment}}"></label>{{/if}}
+          <div class="fg-media">
+            {{#if lost.token}}<img src="{{lost.token}}" alt="" data-action="showPicture">{{else}}<span class="empty"><i class="fa-solid fa-circle-user" inert></i></span>{{/if}}
+            <div><b>Token</b><small>Every token of this character changes to it and changes back at the end.</small>
+              <span><button type="button" data-action="lostFile" data-id="token">{{#if lost.token}}Change{{else}}Choose{{/if}}</button>{{#if lost.token}}<button type="button" data-action="lostClear" data-id="token">Remove</button>{{/if}}</span></div>
+          </div>
+          <div class="fg-media">
+            {{#if lost.portrait}}<img src="{{lost.portrait}}" alt="" data-action="showPicture">{{else}}<span class="empty"><i class="fa-solid fa-image" inert></i></span>{{/if}}
+            <div><b>Portrait</b><small>For the sheet, the chat and the screen. Without it, the token is used.</small>
+              <span><button type="button" data-action="lostFile" data-id="portrait">{{#if lost.portrait}}Change{{else}}Choose{{/if}}</button>{{#if lost.portrait}}<button type="button" data-action="lostClear" data-id="portrait">Remove</button>{{/if}}</span></div>
+          </div>
+          <div class="fg-media">
+            <span class="empty {{#if lost.sound}}full{{/if}}"><i class="fa-solid fa-volume-high" inert></i></span>
+            <div><b>Scream</b><small>{{#if lost.sound}}{{lost.soundName}}{{else}}The screen breaks for as long as it lasts.{{/if}}</small>
+              <span><button type="button" data-action="lostFile" data-id="sound">{{#if lost.sound}}Change{{else}}Choose{{/if}}</button>{{#if lost.sound}}<button type="button" data-action="lostPlay" data-id="sound">Listen</button><button type="button" data-action="lostClear" data-id="sound">Remove</button>{{/if}}</span></div>
+          </div>
+          <div class="fg-media">
+            <span class="empty {{#if lost.voice}}full{{/if}}"><i class="fa-solid fa-comment" inert></i></span>
+            <div><b>Voice</b><small>{{#if lost.voice}}{{lost.voiceName}}{{else}}Speaks the sentence after the scream.{{/if}}</small>
+              <span><button type="button" data-action="lostFile" data-id="voice">{{#if lost.voice}}Change{{else}}Choose{{/if}}</button>{{#if lost.voice}}<button type="button" data-action="lostPlay" data-id="voice">Listen</button><button type="button" data-action="lostClear" data-id="voice">Remove</button>{{/if}}</span></div>
+          </div>
+        </div>
+        <div class="fg-feed">
+          <button type="button" data-action="lostDo" data-id="preview">Preview, only on my screen</button>
+          {{#if lost.hasActor}}{{#if lost.active}}<button type="button" data-action="lostDo" data-id="end">End it now</button>{{else}}<button type="button" data-action="lostDo" data-id="now">Let it happen now, for everybody</button>{{/if}}{{/if}}
+          {{#if lost.used}}{{#unless lost.active}}<button type="button" data-action="lostDo" data-id="ready">It was used. Make it ready again</button>{{/unless}}{{/if}}
+        </div>
+      {{/if}}
+
       {{#if is.will}}
         <div class="fg-will">
           <div><h4>Loyalty: {{loyaltyName}}</h4><div class="bns-pips big">{{#each loyaltyPips}}<a data-action="number" data-key="loyalty" data-n="{{n}}" class="{{#if on}}on{{/if}}"></a>{{/each}}</div></div>

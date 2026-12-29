@@ -6,6 +6,7 @@ import { syncWeapons, weaponUpdate } from "./forge-sync.mjs";
 import { commandCheck, setHunger } from "./workflows.mjs";
 import { warn } from "./chat.mjs";
 import { bladeText } from "./create.mjs";
+import { awakenLost, endLost, LOST_TRIGGERS, lostOf, previewLost } from "./lost-form.mjs";
 import { currentPicture, defaultPicture, isOwnPicture, pickFile, playVoice, showPicture } from "./media.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -39,20 +40,22 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
       step: SoulForge.#onStep, stage: SoulForge.#onStage, filter: SoulForge.#onFilter, form: SoulForge.#onForm, set: SoulForge.#onSet,
       pick: SoulForge.#onPick, effect: SoulForge.#onEffect, flaw: SoulForge.#onFlaw, number: SoulForge.#onNumber, command: SoulForge.#onCommand,
       picture: SoulForge.#onPicture, clearPicture: SoulForge.#onClearPicture, showPicture: SoulForge.#onShowPicture,
-      voice: SoulForge.#onVoice, clearVoice: SoulForge.#onClearVoice, playVoice: SoulForge.#onPlayVoice, done: SoulForge.#onDone
+      voice: SoulForge.#onVoice, clearVoice: SoulForge.#onClearVoice, playVoice: SoulForge.#onPlayVoice, done: SoulForge.#onDone,
+      lostFile: SoulForge.#onLostFile, lostClear: SoulForge.#onLostClear, lostPlay: SoulForge.#onLostPlay, lostDo: SoulForge.#onLostDo
     }
   };
 
   static PARTS = { forge: { template: `systems/${ID}/templates/bleach/soul-forge.hbs`, scrollable: [".fg-mid", ".fg-steps", ".fg-sum"] } };
 
   /** Open the window of an item. */
-  static open(item) {
+  static open(item, step="") {
     if ( !item ) return;
     if ( !item.isOwner ) return warn(game.i18n.localize("BNS.NotYours"));
     const id = `soul-forge-${item.uuid.replaceAll(".", "-")}`;
     const known = foundry.applications.instances.get(id);
-    if ( known ) return known.render({ force: true });
-    return new SoulForge({ id, item }).render({ force: true });
+    const app = known ?? new SoulForge({ id, item });
+    if ( step ) app.step = step;
+    return app.render({ force: true });
   }
 
   get title() {
@@ -123,9 +126,10 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
       flaws: ["Flaws", flaws ? `${flaws} chosen` : "None"],
       name: this.kind === "spirit" ? ["Name, picture, voice", f.names?.first || "—"] : [this.kind === "sealed" ? "Picture and voice" : "Voice", this.#mediaCount(f)],
       will: ["Will and Hunger", `Loyalty ${f.loyalty ?? 0} · Hunger ${f.hunger ?? 0}`],
-      evolutions: ["Evolutions", `${(f.evolutions ?? []).length} chosen`]
+      evolutions: ["Evolutions", `${(f.evolutions ?? []).length} chosen`],
+      hidden: ["Hidden form", `GM only · ${f.lost?.active ? "awake" : !f.lost?.on ? "off" : f.lost.used ? "used" : "ready"}`]
     };
-    const list = { spirit: ["form", "aspect", "nature", "effects", "flaws", "race", "name"], sealed: ["form", "aspect", "effects", "flaws", "will", "evolutions", "name"], overlay: ["aspect", "effects", "name"] }[this.kind];
+    const list = { spirit: ["form", "aspect", "nature", "effects", "flaws", "race", "name"], sealed: ["form", "aspect", "effects", "flaws", "will", "evolutions", "name"], overlay: ["aspect", "effects", "name", ...(game.user.isGM ? ["hidden"] : [])] }[this.kind];
     return list.map(id => ({ id, label: steps[id][0], value: steps[id][1], on: this.step === id }));
   }
 
@@ -198,6 +202,14 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
     }
     if ( step === "flaws" ) context.flaws = FORGE.flaws.map(x => ({ ...x, on: (f.flaws?.[stage] ?? []).includes(x.id) }));
     if ( step === "race" ) context.sections = this.#raceSections(f);
+    if ( (step === "hidden") && game.user.isGM ) {
+      const lost = lostOf(this.actor, this.item);
+      const file = id => decodeURIComponent((lost[id] ?? "").split("/").pop());
+      context.lost = {
+        ...lost, item: null, saved: f.lost ?? {}, triggers: LOST_TRIGGERS, soundName: file("sound"), voiceName: file("voice"), hasActor: !!this.actor,
+        friends: lost.trigger === "friend" ? Object.fromEntries(game.actors.filter(x => (x !== this.actor) && (x.type === "character" || x.id === lost.friend)).map(x => [x.id, x.name])) : null
+      };
+    }
     if ( step === "name" ) {
       const media = id => ({ picture: isOwnPicture(f.images?.[id]) ? f.images[id] : "", voice: f.voices?.[id] ?? "", voiceName: decodeURIComponent((f.voices?.[id] ?? "").split("/").pop()) });
       context.sealedPicture = this.kind === "overlay" ? null : { picture: isOwnPicture(f.images?.sealed || this.item.img) ? (f.images?.sealed || this.item.img) : "" };
@@ -344,6 +356,25 @@ export class SoulForge extends HandlebarsApplicationMixin(ApplicationV2) {
   #mediaCount(f) {
     const n = [...Object.values(f.images ?? {}).filter(isOwnPicture), ...Object.values(f.voices ?? {}).filter(Boolean)].length;
     return n ? `${n} added` : "None";
+  }
+
+  /* The hidden form. Only the GM ever sees this page. */
+  static #onLostFile(event, target) {
+    const { id } = target.dataset;
+    const first = this.forge.lost?.on === undefined ? { "lost.on": true } : {};
+    return pickFile(["sound", "voice"].includes(id) ? "audio" : "image", this.forge.lost?.[id], src => this.save({ [`lost.${id}`]: src, ...first }));
+  }
+  static #onLostClear(event, target) { return this.save({ [`lost.${target.dataset.id}`]: "" }); }
+  static async #onLostPlay(event, target) {
+    if ( !(await playVoice(this.forge.lost?.[target.dataset.id])) ) warn(game.i18n.localize("BNS.VoiceFailed"));
+  }
+  static #onLostDo(event, target) {
+    if ( !game.user.isGM ) return;
+    const { id } = target.dataset;
+    if ( id === "preview" ) return previewLost(this.actor, this.item);
+    if ( id === "ready" ) return this.save({ "lost.used": false });
+    if ( !this.actor ) return;
+    return id === "end" ? endLost(this.actor) : awakenLost(this.actor);
   }
 
   static #onDone() { return this.close(); }
