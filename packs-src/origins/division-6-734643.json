@@ -1,0 +1,36 @@
+{
+ "_id": "7346437dc5e1e226",
+ "_key": "!items!7346437dc5e1e226",
+ "name": "06 · Sixth Division",
+ "type": "feat",
+ "img": "icons/sundries/books/book-tooled-brass-brown.webp",
+ "system": {
+  "identifier": "division-6",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Rules, noble families</em></p><p><strong>You know:</strong> Etiquette and the history of the clans.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 6000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}

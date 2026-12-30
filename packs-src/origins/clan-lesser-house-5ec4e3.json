@@ -1,0 +1,36 @@
+{
+ "_id": "5ec4e36547a20ec3",
+ "_key": "!items!5ec4e36547a20ec3",
+ "name": "A Lesser House",
+ "type": "feat",
+ "img": "icons/sundries/flags/banner-standard-brown.webp",
+ "system": {
+  "identifier": "clan-lesser-house",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Whatever you like</em></p><p><strong>Small but Proud.</strong> Invent a tradition. When you follow it, you have advantage on one roll per session.</p><p><strong>What the name costs.</strong> Every noble also has a duty. Choose one:</p><ul><li>You are supposed to marry someone. You have met them once.</li><li>You have to win back something that your family has lost.</li><li>You are the replacement for someone who was better than you.</li><li>You know what your grandfather did, and you have promised to be silent.</li><li>You must never use your real power in public.</li></ul><p><em>Choose any Origin first. Then drag the clan onto the sheet: it replaces the perk of your Origin.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Any Origin",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 5000,
+ "folder": "d66f369064b55264",
+ "flags": {
+  "blades-and-souls": {
+   "category": "clan"
+  }
+ }
+}

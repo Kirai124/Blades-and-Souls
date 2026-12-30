@@ -234,6 +234,7 @@ export function collectBonuses(actor) {
   if ( hasFeature(actor, "iron-lungs") ) b.stamina += 3 + [3, 5, 7].filter(t => base >= t).length;
   if ( hasFeature(actor, "restless-feet") ) b.speed += 10;
   if ( hasFeature(actor, "thick-skin") ) b.hp += 2 * level;
+  if ( hasFeature(actor, "division-11") ) b.hp += 2 * level;
   if ( hasFeature(actor, "hollow-evolution-2") ) b.hp += 2 * level;
   if ( hasFeature(actor, "first-to-move") ) b.initiative += 5;
   if ( hasFeature(actor, "duelists-eye") ) b.clash += 2;

@@ -409,3 +409,14 @@ export async function toggleAllIn(actor, item=null) {
   return postCard(actor, { title: "All In", item, chips: on ? [`Next attack −${prof}`, `Damage +${2 * prof} on a hit`] : ["Not this time"] });
 }
 
+/** A noble clan replaces the perk of the Origin, and nobody has two clans or two divisions. */
+export async function replaceOrigin(item) {
+  const category = item.getFlag(ID, "category");
+  if ( !item.actor || !["clan", "division"].includes(category) ) return;
+  const old = item.actor.items.filter(i => (i.id !== item.id) && ((i.getFlag(ID, "category") === category)
+    || ((category === "clan") && (i.getFlag(ID, "category") === "perk"))));
+  if ( !old.length ) return;
+  const names = old.map(i => i.name).join(", ");
+  await item.actor.deleteEmbeddedDocuments("Item", old.map(i => i.id));
+  ui.notifications.info(`${item.name} replaces: ${names}`);
+}

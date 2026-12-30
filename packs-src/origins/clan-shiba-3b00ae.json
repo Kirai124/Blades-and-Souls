@@ -1,0 +1,36 @@
+{
+ "_id": "3b00ae61a68e78c0",
+ "_key": "!items!3b00ae61a68e78c0",
+ "name": "Shiba Clan",
+ "type": "feat",
+ "img": "icons/sundries/flags/banner-worn-blue.webp",
+ "system": {
+  "identifier": "clan-shiba",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Fallen, loud and loved by the people</em></p><p><strong>Open House.</strong> In the Rukongai, you always find a bed, a meal and someone who will lie for you.</p><p><strong>What the name costs.</strong> Every noble also has a duty. Choose one:</p><ul><li>You are supposed to marry someone. You have met them once.</li><li>You have to win back something that your family has lost.</li><li>You are the replacement for someone who was better than you.</li><li>You know what your grandfather did, and you have promised to be silent.</li><li>You must never use your real power in public.</li></ul><p><em>Choose any Origin first. Then drag the clan onto the sheet: it replaces the perk of your Origin.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Any Origin",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 3000,
+ "folder": "d66f369064b55264",
+ "flags": {
+  "blades-and-souls": {
+   "category": "clan"
+  }
+ }
+}

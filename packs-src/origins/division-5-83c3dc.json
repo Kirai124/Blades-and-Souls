@@ -1,0 +1,36 @@
+{
+ "_id": "83c3dc8248e8957d",
+ "_key": "!items!83c3dc8248e8957d",
+ "name": "05 · Fifth Division",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-brown.webp",
+ "system": {
+  "identifier": "division-5",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Balance and good teachers</em></p><p><strong>You know:</strong> One additional language.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 5000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}

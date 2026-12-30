@@ -4,7 +4,7 @@ import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHu
 import { syncWeapons } from "./forge-sync.mjs";
 import { postCard } from "./chat.mjs";
 import { SoulForge } from "./soul-forge.mjs";
-import { limitOf, queueChoice } from "./features.mjs";
+import { limitOf, queueChoice, replaceOrigin } from "./features.mjs";
 import { renderFollowUps } from "./followups.mjs";
 import { createWeapon } from "./create.mjs";
 import { addImportButton } from "./importer.mjs";
@@ -372,6 +372,7 @@ export function registerHooks() {
     if ( (userId !== game.user.id) || !item.actor || options.bnsImport ) return;
     if ( forgeOf(item) && (item.type === "weapon") ) await syncWeapons(item.actor);
     queueChoice(item);
+    await replaceOrigin(item);
     if ( (item.type === "race") && item.actor.system.attributes?.reiryoku ) await refill(item.actor);
     if ( (item.type === "class") && item.actor.system.attributes?.reiryoku ) await refill(item.actor);
   });

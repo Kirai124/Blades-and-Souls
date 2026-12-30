@@ -1,0 +1,36 @@
+{
+ "_id": "d950db3b7ac79720",
+ "_key": "!items!d950db3b7ac79720",
+ "name": "07 · Seventh Division",
+ "type": "feat",
+ "img": "icons/creatures/abilities/paw-print-orange.webp",
+ "system": {
+  "identifier": "division-7",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Loyalty, animals, hard work</em></p><p><strong>You know:</strong> Handling animals.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 7000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}

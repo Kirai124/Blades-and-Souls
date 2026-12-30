@@ -3,7 +3,7 @@
 Ein Bleach-System für Foundry VTT auf Basis von D&D 5e. Fanprojekt, nicht offiziell.
 Regeln und Zahlen kommen aus dem Spielerhandbuch „Blades and Souls“.
 
-**Foundry:** Version 14 · **Stand:** 0.4.3 (Testversion)
+**Foundry:** Version 14 · **Stand:** 0.4.4 (Testversion)
 
 ## Installieren
 
@@ -37,6 +37,7 @@ https://raw.githubusercontent.com/Kirai124/Blades-and-Souls/main/system.json
 - Feats und Merkmale: passive Boni zählen von selbst, Auswahl per Fenster, Nutzungen pro Rast mit Zähler
 - Nach jedem Waffenangriff: Buttons für alles, was bei einem Treffer folgen kann
 - Versteckte Seite für den GM im Overlay eines Hybriden (*Hidden form*)
+- Noble Clans und Divisions (Kompendium *Origins*): auf den Bogen ziehen, ein Clan ersetzt den Perk der Origin
 - Fertige Charaktere aus einer JSON-Datei: *Actors → Import character*, oder Rechtsklick auf einen Actor → *Import Data*
 - Eigene Sealed Blades: *Items → New blade* oder im Reiter *Releases*
 - Clash, Exert Pressure, Draw Breath, Maneuver, Rasten, Rundenbeginn

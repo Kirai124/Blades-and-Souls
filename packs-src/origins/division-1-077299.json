@@ -1,0 +1,36 @@
+{
+ "_id": "077299cfff3384c3",
+ "_key": "!items!077299cfff3384c3",
+ "name": "01 · First Division",
+ "type": "feat",
+ "img": "icons/environment/settlement/city-wall.webp",
+ "system": {
+  "identifier": "division-1",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Command, tradition, order</em></p><p><strong>You know:</strong> Laws and official seals.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 1000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}

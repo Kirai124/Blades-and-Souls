@@ -1,0 +1,36 @@
+{
+ "_id": "1b0e25bc98a9a421",
+ "_key": "!items!1b0e25bc98a9a421",
+ "name": "09 · Ninth Division",
+ "type": "feat",
+ "img": "icons/sundries/flags/banner-green.webp",
+ "system": {
+  "identifier": "division-9",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Newspaper, music, justice</em></p><p><strong>You know:</strong> Printing and interviews.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 9000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}

@@ -669,12 +669,15 @@ export async function useManeuver(actor, key) {
   }
   const reasons = [];
   if ( key === "step" ) {
-    const free = actor.bleach.freeStep ? "Living Armor"
+    // Shihoin Clan: the first step of a combat is free and goes twice as far, before anything else pays for it
+    const goddess = hasFeature(actor, "clan-shihoin") && game.combat && combatFree(actor, "goddessSteps");
+    const free = goddess ? "Goddess Steps: twice the distance" : actor.bleach.freeStep ? "Living Armor"
       : activeEffects(actor).some(e => e.effect.id === "light-step") && !turnState(actor).used.includes("step") ? "Light Step"
         : hasFeature(actor, "art-hoho") && game.combat && (actor.getFlag(ID, "stepCombat") !== game.combat.id) ? "Hoho"
           : hasFeature(actor, "first-to-move") && (game.combat?.round === 1) ? "First to Move"
             : hasFeature(actor, "phantom-weightless") && game.combat?.started && !turnState(actor).used.includes("step") ? "Weightless" : "";
     if ( free ) { cost = 0; reasons.push(free); }
+    if ( goddess ) await markCombat(actor, "goddessSteps");
     if ( free === "Hoho" ) await actor.setFlag(ID, "stepCombat", game.combat.id);
     await markTurn(actor, "step");
   }

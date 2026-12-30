@@ -1,0 +1,36 @@
+{
+ "_id": "f2b44cfad29f5a5a",
+ "_key": "!items!f2b44cfad29f5a5a",
+ "name": "Tsunayashiro Clan",
+ "type": "feat",
+ "img": "icons/sundries/flags/banner-purple.webp",
+ "system": {
+  "identifier": "clan-tsunayashiro",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Archivists. Nobody trusts them, and they know why</em></p><p><strong>What Really Happened.</strong> Once per session, you remember a detail of an old event that the official books have left out.</p><p><strong>What the name costs.</strong> Every noble also has a duty. Choose one:</p><ul><li>You are supposed to marry someone. You have met them once.</li><li>You have to win back something that your family has lost.</li><li>You are the replacement for someone who was better than you.</li><li>You know what your grandfather did, and you have promised to be silent.</li><li>You must never use your real power in public.</li></ul><p><em>Choose any Origin first. Then drag the clan onto the sheet: it replaces the perk of your Origin.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Any Origin",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 4000,
+ "folder": "d66f369064b55264",
+ "flags": {
+  "blades-and-souls": {
+   "category": "clan"
+  }
+ }
+}

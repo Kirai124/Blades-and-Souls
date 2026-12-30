@@ -1,0 +1,36 @@
+{
+ "_id": "b855696224c909d7",
+ "_key": "!items!b855696224c909d7",
+ "name": "03 · Third Division",
+ "type": "feat",
+ "img": "icons/tools/hand/hammer-and-nail.webp",
+ "system": {
+  "identifier": "division-3",
+  "source": {
+   "custom": "Blades and Souls"
+  },
+  "description": {
+   "value": "<p><em>Known for: Craft and new ideas</em></p><p><strong>You know:</strong> One type of artisan's tools.</p><p>You have advantage on Charisma checks with people from your own division.</p><p><em>For Gotei Recruits, and for everybody who joins a division during the story. In your campaign, a lot may have changed.</em></p>",
+   "chat": ""
+  },
+  "requirements": "Gotei Recruit, or a member of the division",
+  "type": {
+   "value": "background",
+   "subtype": "perk"
+  },
+  "prerequisites": {
+   "items": [],
+   "level": null,
+   "repeatable": false
+  },
+  "properties": []
+ },
+ "effects": [],
+ "sort": 3000,
+ "folder": "480c7ff0233454cf",
+ "flags": {
+  "blades-and-souls": {
+   "category": "division"
+  }
+ }
+}
