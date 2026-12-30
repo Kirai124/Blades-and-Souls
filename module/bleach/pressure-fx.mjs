@@ -111,13 +111,17 @@ function draw(g, w, h, fx, strength, streaks) {
   g.globalAlpha = 1;
 }
 
+let humming = null;
+
 export async function pressureFx(data) {
-  if ( game.settings.get(ID, "voiceLines") ) playVoice(`systems/${ID}/assets/sounds/pressure.ogg`);
+  humming?.stop?.();
+  humming = null;
+  if ( game.settings.get(ID, "voiceLines") ) playVoice(`systems/${ID}/assets/sounds/pressure.ogg`).then(sound => { humming = sound; });
   if ( !game.settings.get(ID, "releaseFx") ) return;
   document.querySelectorAll(".bns-pressure").forEach(el => el.remove());
   const tier = Math.clamp(Number(data.tier) || 1, 1, 8);
   const fx = { ...data, hits: data.hits ?? [], power: Math.clamp(0.4 + (tier * 0.1), 0.5, 1) };
-  const length = 3200 + (tier * 300);
+  const length = 8000 + (tier * 250);
   const el = document.createElement("div");
   el.className = "bns-pressure";
   el.style.setProperty("--all", `${length}ms`);
@@ -142,6 +146,7 @@ export async function pressureFx(data) {
   document.body.append(el);
   document.body.classList.add("bns-pressed");
   document.body.style.setProperty("--bns-pressed", `${length}ms`);
+  document.body.style.setProperty("--bns-sway", `${length / 12}ms`);
   const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   const start = performance.now();
   await new Promise(resolve => {
@@ -152,7 +157,7 @@ export async function pressureFx(data) {
       if ( (t - last >= STEP) && !(still && (last >= 700)) ) {
         last = t;
         // It comes in quickly, stays, and lets go slowly
-        const strength = Math.clamp(Math.min(t / 600, (length - t) / 900), 0, 1);
+        const strength = Math.clamp(Math.min(t / 800, (length - t) / 1600), 0, 1);
         if ( Math.random() < 0.3 ) for ( const s of streaks ) if ( Math.random() < 0.15 ) s.x = rnd(0, w);
         draw(g, w, h, fx, still ? 1 : strength, streaks);
       }

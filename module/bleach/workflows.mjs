@@ -759,18 +759,21 @@ export async function exertPressure(actor) {
   const fear = activeEffects(actor).some(e => e.effect.id === "fear");
   const self = actor.getActiveTokens()[0];
   let tokens = Array.from(game.user.targets);
-  if ( !tokens.length && self ) tokens = canvas.tokens.placeables.filter(t => (t !== self) && t.actor
-    && (t.document.disposition !== self.document.disposition) && (canvas.grid.measurePath([self.center, t.center]).distance <= range));
-  const hit = [];
+  // Without targets it hits everybody in range, friends as well. Tokens the GM has hidden stay a secret.
+  if ( !tokens.length && self ) tokens = canvas.tokens.placeables.filter(t => (t !== self) && t.actor?.system.attributes?.tier
+    && !t.document.hidden && (canvas.grid.measurePath([self.center, t.center]).distance <= range));
+  const hit = [], stand = [];
   for ( const t of tokens ) {
     const other = t.actor?.system?.attributes?.tier?.current ?? 0;
     const gap = a.tier.current - other;
     const conditions = gap > 0 ? R.pressureEffect(gap) : (fear && gap === 0) ? ["pressured"] : [];
     if ( conditions.length ) hit.push({ uuid: t.document.uuid, name: t.name, conditions, gap });
+    else stand.push(t.name);
   }
   return postCard(actor, {
     title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", `DC ${dc}`],
-    body: hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`,
+    body: (hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`)
+      + (stand.length ? `<p>${game.i18n.localize("BNS.PressureStand")} ${stand.map(esc).join(", ")}</p>` : ""),
     buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, pressureFx: pressureScene(actor, self, hit) }
   });
 }

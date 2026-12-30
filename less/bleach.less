@@ -456,10 +456,10 @@ body.bns-shaken #board { animation: bns-lost-shake .45s linear infinite; filter:
     img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; border: 0; filter: grayscale(1) sepia(.18) contrast(1.35) brightness(.62); } }
   &.right .face { left: auto; right: 0; mask-image: linear-gradient(270deg, #000 45%, transparent 96%); }
 }
-body.bns-pressed #board { animation: bns-pressed var(--bns-pressed, 4s) ease both; }
-@keyframes bns-face { 0%, 48% { opacity: 0; transform: translateX(-5vw) scale(1.12); } 60% { opacity: .95; } 86% { opacity: .95; } 100% { opacity: 0; transform: translateX(1vw) scale(1.04); } }
-@keyframes bns-pressed { 0%, 100% { filter: none; transform: none; } 13%, 80% { filter: grayscale(.92) sepia(.22) contrast(1.55) brightness(.42); }
-  22% { transform: translate(-3px, 2px); } 34% { transform: translate(3px, 3px); } 46% { transform: translate(-2px, 4px); } 58% { transform: translate(3px, 1px); } 70% { transform: translate(-3px, 3px); } }
-@media (prefers-reduced-motion: reduce) { .bns-pressure .face { animation-name: bns-lost-all; } @keyframes bns-pressed { 0%, 100% { filter: none; } 13%, 80% { filter: grayscale(.92) sepia(.22) contrast(1.55) brightness(.42); } } }
+body.bns-pressed #board { animation: bns-pressed var(--bns-pressed, 9s) ease both, bns-sway var(--bns-sway, .75s) ease-in-out 12; }
+@keyframes bns-face { 0%, 34% { opacity: 0; transform: translateX(-5vw) scale(1.16); } 42% { opacity: .95; } 86% { opacity: .95; } 100% { opacity: 0; transform: translateX(1vw) scale(1.02); } }
+@keyframes bns-pressed { 0%, 100% { filter: none; } 8%, 84% { filter: grayscale(.92) sepia(.22) contrast(1.55) brightness(.42); } }
+@keyframes bns-sway { 0%, 100% { transform: none; } 20% { transform: translate(-4px, 3px); } 45% { transform: translate(4px, 5px); } 65% { transform: translate(-3px, 2px); } 85% { transform: translate(3px, 4px); } }
+@media (prefers-reduced-motion: reduce) { .bns-pressure .face { animation-name: bns-lost-all; } body.bns-pressed #board { animation: bns-pressed var(--bns-pressed, 9s) ease both; } }
 @media (prefers-reduced-motion: reduce) { body.bns-shaken #board, .bns-lost .slices img, .bns-lost .scan, .bns-lost p { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .bns-fx, .bns-fx * { animation-duration: .01s; } .bns-fx { animation: none; } }
