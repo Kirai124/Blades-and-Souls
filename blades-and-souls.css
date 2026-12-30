@@ -19941,6 +19941,15 @@ damage-application .bns-gap,
   animation: bns-lost-fall 2.6s ease-out both;
   background: #050305;
 }
+.bns-lost.boss .veil {
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--ac), transparent 55%), #050305 78%);
+}
+.bns-lost.boss .slices img {
+  filter: grayscale(0.7) contrast(1.4) brightness(0.7) drop-shadow(-8px 0 var(--ac));
+}
+.bns-lost.boss .slices img:nth-child(even) {
+  filter: grayscale(0.7) contrast(1.4) brightness(0.7) drop-shadow(8px 0 var(--ac2));
+}
 body.bns-shaken #board {
   animation: bns-lost-shake 0.45s linear infinite;
   filter: grayscale(0.8) contrast(1.25);

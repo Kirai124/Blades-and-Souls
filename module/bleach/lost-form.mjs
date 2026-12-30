@@ -214,7 +214,7 @@ export async function callName(source) {
 /*  The scene on the screen                     */
 /* -------------------------------------------- */
 
-/** Dark, a scream, a question. No bright flashes. */
+/** Dark, a scream, a question. No bright flashes. A boss only shakes the screen, then its Release begins. */
 export async function lostFx(scene) {
   const visible = game.settings.get(ID, "releaseFx");
   const audible = game.settings.get(ID, "voiceLines");
@@ -230,7 +230,9 @@ export async function lostFx(scene) {
   let el;
   if ( visible ) {
     el = document.createElement("div");
-    el.className = "bns-lost";
+    const boss = scene.phase === "boss";
+    el.className = boss ? "bns-lost boss" : "bns-lost";
+    if ( scene.race ) el.dataset.race = scene.race;
     el.style.setProperty("--scream", `${scene.scream}s`);
     el.style.setProperty("--all", `${scene.scream + scene.speak}s`);
     el.innerHTML = `<div class="veil"></div><div class="slices"></div><div class="scan"></div><p></p>`;
@@ -246,6 +248,7 @@ export async function lostFx(scene) {
     setTimeout(() => el.remove(), (scene.scream + scene.speak) * 1000);
   }
   await wait(scene.scream * 1000);
+  if ( scene.phase === "boss" ) return; // The name comes with the Release itself
   if ( audible && scene.voice ) playVoice(scene.voice);
   if ( !el?.isConnected ) return;
   // The question appears letter by letter, as if somebody said it

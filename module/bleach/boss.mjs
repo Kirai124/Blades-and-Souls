@@ -1,6 +1,6 @@
 import { postCard } from "./chat.mjs";
-import { findForge, forgeOf, ID } from "./state.mjs";
-import { paintToken, tokensOf } from "./lost-form.mjs";
+import { findForge, forgeOf, ID, raceOf } from "./state.mjs";
+import { lostFx, paintToken, soundLength, tokensOf } from "./lost-form.mjs";
 import { activateRelease } from "./workflows.mjs";
 
 /**
@@ -9,6 +9,7 @@ import { activateRelease } from "./workflows.mjs";
  */
 
 const rising = new Set();
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 const gms = () => ChatMessage.getWhisperRecipients("GM").map(u => u.id);
 
 /** The settings of a boss, or null for everybody else. */
@@ -16,7 +17,7 @@ export function bossOf(actor) {
   if ( actor?.type !== "npc" ) return null;
   const saved = actor.flags?.[ID]?.boss ?? {};
   const forge = forgeOf(findForge(actor, "spirit"));
-  return { on: !!saved.on, at: Math.clamp(Number(saved.at) || 50, 1, 99), token: saved.token || "", portrait: saved.portrait || "", used: !!saved.used, before: saved.before ?? null,
+  return { on: !!saved.on, at: Math.clamp(Number(saved.at) || 50, 1, 99), token: saved.token || "", portrait: saved.portrait || "", sound: saved.sound || "", used: !!saved.used, before: saved.before ?? null,
     ready: !!forge && ((actor.system.attributes.tier?.base ?? 0) >= 4) };
 }
 
@@ -39,9 +40,15 @@ export async function riseBoss(actor) {
   if ( rising.has(actor.uuid) ) return;
   rising.add(actor.uuid);
   try {
+    // The screens of all players shake before the new form appears
+    const boss = bossOf(actor);
+    const scream = Math.clamp((await soundLength(boss.sound)) || 3, 2.6, 12);
+    const scene = { phase: "boss", race: raceOf(actor) || "none", sound: boss.sound, img: boss.portrait || boss.token || actor.img, scream, speak: 0.4 };
+    await actor.update({ [`flags.${ID}.boss.used`]: true }, { bnsBoss: scene });
+    await wait((scream * 1000) - 200);
+    if ( actor.system.attributes.hp.value <= 0 ) return;
     const conditions = actor.effects.filter(e => e.statuses.size && !e.disabled).map(e => e.id);
     if ( conditions.length ) await actor.deleteEmbeddedDocuments("ActiveEffect", conditions);
-    await actor.update({ [`flags.${ID}.boss.used`]: true });
     await activateRelease(actor, 2, { quick: true });
     await postCard(actor, { title: `${actor.name}: second phase`, whisper: gms(), body: "<p>All conditions have ended. The Release costs nothing and lasts until the end of the fight.</p>" });
   }
@@ -70,7 +77,8 @@ export async function paintBoss(actor) {
 }
 
 export function registerBoss() {
-  Hooks.on("updateActor", async (actor, changes) => {
+  Hooks.on("updateActor", async (actor, changes, options) => {
+    if ( options.bnsBoss ) lostFx(options.bnsBoss);
     if ( !(game.users.activeGM?.isSelf) || (actor.type !== "npc") ) return;
     const flat = foundry.utils.flattenObject(changes);
     if ( "system.attributes.release.stage" in flat ) await paintBoss(actor);

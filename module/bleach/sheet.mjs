@@ -255,7 +255,7 @@ export const BLEACH_ACTIONS = {
   },
   bnsBoss: own(function(event, target, actor) { return game.user.isGM && actor.update({ [`flags.${ID}.boss.on`]: !bossOf(actor)?.on, [`flags.${ID}.boss.used`]: false }); }),
   bnsBossAt: own(function(event, target, actor) { return game.user.isGM && actor.update({ [`flags.${ID}.boss.at`]: Math.clamp((bossOf(actor)?.at ?? 50) + Number(target.dataset.delta), 5, 95) }); }),
-  bnsBossPicture: own(function(event, target, actor) { const key = target.dataset.key; return game.user.isGM && pickFile("image", bossOf(actor)?.[key], src => actor.update({ [`flags.${ID}.boss.${key}`]: src })); }),
+  bnsBossPicture: own(function(event, target, actor) { const key = target.dataset.key; return game.user.isGM && pickFile(key === "sound" ? "audio" : "image", bossOf(actor)?.[key], src => actor.update({ [`flags.${ID}.boss.${key}`]: src })); }),
   bnsBossNow: own(function(event, target, actor) { return game.user.isGM && riseBoss(actor); }),
   bnsAsleep(event, target) { this._bnsAsleep = !this._bnsAsleep; this.render({ parts: ["releases"] }); },
   bnsUnlock: own(function(event, target) {

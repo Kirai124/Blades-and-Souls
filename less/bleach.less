@@ -433,6 +433,8 @@ damage-application .bns-gap, .bns-gap { display: block; padding: 3px 7px; margin
     img:nth-child(4) { clip-path: inset(73% 0 0 0); --x: 18px; animation-duration: 1.3s; filter: grayscale(1) contrast(1.6) brightness(.55) drop-shadow(8px 0 #0a5c66); } }
   p { position: relative; max-width: 80vw; margin: 0; text-align: center; color: #efe8dc; font: 800 clamp(30px, 5vw, 76px)/1.15 var(--bns-display); text-shadow: -4px 0 rgb(25 211 208 / .7), 4px 0 rgb(224 27 44 / .8), 0 0 30px #000; animation: bns-lost-jitter .7s steps(2) infinite; }
   &.fall { animation: bns-lost-fall 2.6s ease-out both; background: #050305; }
+  &.boss { .veil { background: radial-gradient(ellipse at center, color-mix(in srgb, var(--ac), transparent 55%), #050305 78%); }
+    .slices img { filter: grayscale(.7) contrast(1.4) brightness(.7) drop-shadow(-8px 0 var(--ac)); } .slices img:nth-child(even) { filter: grayscale(.7) contrast(1.4) brightness(.7) drop-shadow(8px 0 var(--ac2)); } }
 }
 body.bns-shaken #board { animation: bns-lost-shake .45s linear infinite; filter: grayscale(.8) contrast(1.25); }
 @keyframes bns-lost-all { 0% { opacity: 0; } 4%, 91% { opacity: 1; } 100% { opacity: 0; } }
