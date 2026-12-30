@@ -111,23 +111,126 @@ function draw(g, w, h, fx, strength, streaks) {
   g.globalAlpha = 1;
 }
 
-let humming = null;
+/* -------------------------------------------- */
+/*  Pressure the GM holds                       */
+/* -------------------------------------------- */
 
-export async function pressureFx(data) {
-  humming?.stop?.();
-  humming = null;
-  if ( game.settings.get(ID, "voiceLines") ) playVoice(`systems/${ID}/assets/sounds/pressure.ogg`).then(sound => { humming = sound; });
-  if ( !game.settings.get(ID, "releaseFx") ) return;
+/** The Pressure that stays until the GM ends it, or null. Every computer knows it, also after a reload. */
+export function heldPressure() {
+  const held = game.settings.get(ID, "heldPressure");
+  return held?.id ? held : null;
+}
+export async function holdPressure(scene, actor) {
+  await endPressure();
+  return game.settings.set(ID, "heldPressure", { ...scene, id: foundry.utils.randomID(), actor: actor.uuid, name: actor.name });
+}
+/** Conditions of a Pressure end. Whoever lies on the ground still has to stand up. */
+export async function clearPressure(actor) {
+  const pressed = actor?.getFlag(ID, "pressed");
+  if ( !pressed ) return;
+  await actor.unsetFlag(ID, "pressed");
+  for ( const c of pressed.conditions ?? [] ) {
+    if ( (c === "prone") || !actor.statuses.has(c) || ((c === "unconscious") && (actor.system.attributes.hp.value <= 0)) ) continue;
+    await actor.toggleStatusEffect(c, { active: false });
+  }
+}
+/** Is the Pressure on this creature the one the GM is holding right now? */
+const isHeld = pressed => !!pressed?.held && (pressed.held === heldPressure()?.id);
+export async function endPressure() {
+  const held = heldPressure();
+  if ( !held || !game.user.isGM ) return;
+  await game.settings.set(ID, "heldPressure", {});
+  for ( const h of held.hits ?? [] ) {
+    const actor = (await fromUuid(h.uuid))?.actor;
+    if ( actor?.getFlag(ID, "pressed")?.held === held.id ) await clearPressure(actor);
+  }
+}
+/** At the start of the turn of the one who exerted it, or at the end of the fight. */
+export async function expirePressure(combat, source=null) {
+  for ( const c of combat?.combatants ?? [] ) {
+    const pressed = c.actor?.getFlag(ID, "pressed");
+    if ( pressed && (!source || (pressed.by === source.uuid)) && !isHeld(pressed) ) await clearPressure(c.actor);
+  }
+}
+
+/** The setting has changed: start or end the scene on this computer. */
+export function onHeldPressure(held, { resume=false }={}) {
+  document.querySelectorAll(".bns-pressure-end").forEach(el => el.remove());
+  if ( !held?.id ) return letGo();
+  if ( game.user.isGM ) {
+    const button = document.createElement("button");
+    Object.assign(button, { type: "button", className: "bns-pressure-end" });
+    button.innerHTML = `<i class="fa-solid fa-stop" inert></i> <span></span>`;
+    button.querySelector("span").textContent = `End Pressure: ${held.name}`;
+    button.addEventListener("click", () => { button.disabled = true; endPressure(); });
+    document.body.append(button);
+  }
+  return pressureFx(held, { hold: true, resume });
+}
+
+/* -------------------------------------------- */
+/*  Sound                                       */
+/* -------------------------------------------- */
+
+const LOOP_VOLUME = 0.5; // Quieter than the beginning, so everybody can hear the GM speak
+let sounds = [];
+let soundRun = 0;
+
+async function silence(duration=0) {
+  soundRun++;
+  const old = sounds;
+  sounds = [];
+  await Promise.all(old.map(async sound => {
+    try { if ( duration ) await Promise.race([sound.fade(0, { duration }), new Promise(r => setTimeout(r, duration + 200))]); sound.stop(); }
+    catch ( error ) { console.warn("Blades and Souls | The sound could not be stopped", error); }
+  }));
+}
+async function rumble({ hold, resume }) {
+  silence(resume ? 0 : 300);
+  if ( !game.settings.get(ID, "voiceLines") ) return;
+  const run = soundRun;
+  const path = `systems/${ID}/assets/sounds/`;
+  const keep = sound => { if ( !sound ) return; if ( run === soundRun ) sounds.push(sound); else sound.stop?.(); };
+  if ( !resume ) playVoice(`${path}pressure.ogg`).then(keep);
+  if ( !hold ) return;
+  // The endless rumbling takes over before the first sound has faded
+  if ( !resume ) await new Promise(r => setTimeout(r, 6200));
+  if ( run !== soundRun ) return;
+  const loop = await playVoice(`${path}pressure-loop.ogg`, { loop: true, volume: 0.01 });
+  keep(loop);
+  if ( run === soundRun ) loop?.fade?.(LOOP_VOLUME, { duration: 2600 });
+}
+
+/* -------------------------------------------- */
+
+let current = null;
+const LET_GO = 1600;
+
+/** The held scene fades. */
+function letGo() {
+  if ( !current?.hold ) return;
+  current.ending = performance.now();
+  silence(LET_GO);
+  if ( !current.el.isConnected ) return;
+  current.el.classList.add("ending");
+  document.body.classList.add("bns-pressed-ending");
+}
+
+export async function pressureFx(data, { hold=false, resume=false }={}) {
+  rumble({ hold, resume });
   document.querySelectorAll(".bns-pressure").forEach(el => el.remove());
+  document.body.classList.remove("bns-pressed", "bns-pressed-held", "bns-pressed-ending");
   const tier = Math.clamp(Number(data.tier) || 1, 1, 8);
   const fx = { ...data, hits: data.hits ?? [], power: Math.clamp(0.4 + (tier * 0.1), 0.5, 1) };
   const length = 8000 + (tier * 250);
   const el = document.createElement("div");
-  el.className = "bns-pressure";
+  const run = current = { el, hold, ending: 0 };
+  if ( !game.settings.get(ID, "releaseFx") ) return;
+  el.className = `bns-pressure${hold ? " held" : ""}${resume ? " calm" : ""}`;
   el.style.setProperty("--all", `${length}ms`);
   el.style.setProperty("--power", fx.power);
   el.innerHTML = `<div class="veil"></div><div class="face"></div><canvas></canvas>`;
-  if ( fx.img && (tier >= 4) ) {
+  if ( fx.img && (tier >= 4) && !resume ) {
     const img = document.createElement("img");
     Object.assign(img, { src: fx.img, alt: "" });
     el.querySelector(".face").append(img);
@@ -137,14 +240,18 @@ export async function pressureFx(data) {
     if ( spots.filter(p => p.x < middle).length > spots.filter(p => p.x >= middle).length ) el.classList.add("right");
   }
   const sheet = el.querySelector("canvas");
-  const w = sheet.width = window.innerWidth;
-  const h = sheet.height = window.innerHeight;
   const g = sheet.getContext("2d");
-  const streaks = Array.from({ length: 70 }, (_, i) => ({
-    dark: i % 3 === 0, x: rnd(0, w), y: rnd(-h * 0.3, h * 0.6), width: rnd(1, i % 9 ? 3 : 14), length: rnd(h * 0.3, h), alpha: i % 9 ? rnd(0.04, 0.16) : 0.05
-  }));
+  let w, h, streaks;
+  const measure = () => {
+    w = sheet.width = window.innerWidth;
+    h = sheet.height = window.innerHeight;
+    streaks = Array.from({ length: 70 }, (_, i) => ({
+      dark: i % 3 === 0, x: rnd(0, w), y: rnd(-h * 0.3, h * 0.6), width: rnd(1, i % 9 ? 3 : 14), length: rnd(h * 0.3, h), alpha: i % 9 ? rnd(0.04, 0.16) : 0.05
+    }));
+  };
+  measure();
   document.body.append(el);
-  document.body.classList.add("bns-pressed");
+  document.body.classList.add(hold ? "bns-pressed-held" : "bns-pressed");
   document.body.style.setProperty("--bns-pressed", `${length}ms`);
   document.body.style.setProperty("--bns-sway", `${length / 12}ms`);
   const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -153,13 +260,17 @@ export async function pressureFx(data) {
     let last = -STEP;
     const frame = now => {
       const t = now - start;
-      if ( !el.isConnected || (t >= length) ) return resolve();
-      if ( (t - last >= STEP) && !(still && (last >= 700)) ) {
+      const left = hold ? (run.ending ? run.ending + LET_GO - now : Infinity) : length - t;
+      if ( !el.isConnected || (left <= 0) ) return resolve();
+      // After the first moment the sheets and the chat can be read again
+      if ( hold && (t >= length) ) el.classList.add("calm");
+      if ( (t - last >= STEP) && !(still && (last >= 900) && (t - last < 1000)) ) {
         last = t;
+        if ( (w !== window.innerWidth) || (h !== window.innerHeight) ) measure();
         // It comes in quickly, stays, and lets go slowly
-        const strength = Math.clamp(Math.min(t / 800, (length - t) / 1600), 0, 1);
+        const strength = Math.clamp(Math.min(t / 800, left / 1600), 0, 1);
         if ( Math.random() < 0.3 ) for ( const s of streaks ) if ( Math.random() < 0.15 ) s.x = rnd(0, w);
-        draw(g, w, h, fx, still ? 1 : strength, streaks);
+        draw(g, w, h, fx, strength, streaks);
       }
       requestAnimationFrame(frame);
     };
@@ -167,5 +278,14 @@ export async function pressureFx(data) {
   });
   if ( !el.isConnected ) return; // A newer one has taken over
   el.remove();
-  document.body.classList.remove("bns-pressed");
+  document.body.classList.remove("bns-pressed", "bns-pressed-held", "bns-pressed-ending");
+  // Somebody else has shown their power in between
+  const held = hold ? null : heldPressure();
+  if ( held ) pressureFx(held, { hold: true, resume: true });
+}
+
+export function registerPressure() {
+  Hooks.on("deleteCombat", combat => { if ( game.users.activeGM?.isSelf ) expirePressure(combat); });
+  const held = heldPressure();
+  if ( held ) onHeldPressure(held, { resume: true });
 }

@@ -88,10 +88,10 @@ export function defaultPicture(item) {
 }
 
 /** Play a voice line on this computer. Returns the sound, or null if it does not work. */
-export async function playVoice(src) {
+export async function playVoice(src, { volume=0.9, loop=false }={}) {
   if ( !src ) return null;
   try {
-    return await foundry.audio.AudioHelper.play({ src, channel: "interface", volume: 0.9, autoplay: true, loop: false }, false) ?? null;
+    return await foundry.audio.AudioHelper.play({ src, channel: "interface", volume, autoplay: true, loop }, false) ?? null;
   } catch ( error ) {
     console.warn("Blades and Souls | The voice line could not be played", error);
     return null;

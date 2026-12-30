@@ -20138,6 +20138,103 @@ body.bns-pressed #board {
     transform: translate(3px, 4px);
   }
 }
+/* The GM holds it: the scene stays, but the sheets and the chat lie above it again */
+.bns-pressure.held .veil {
+  animation: bns-veil-in 1s ease both;
+}
+.bns-pressure.held.calm {
+  z-index: 1;
+}
+.bns-pressure.held.calm .veil {
+  opacity: calc(0.4 + var(--power) * 0.3);
+  transition: opacity 2s;
+}
+.bns-pressure.held.calm .face {
+  display: none;
+}
+.bns-pressure.held.ending {
+  opacity: 0;
+  transition: opacity 1.6s ease;
+}
+body.bns-pressed-held #board {
+  filter: grayscale(0.92) sepia(0.22) contrast(1.4) brightness(0.55);
+  animation: bns-pressed-in 1s ease both, bns-sway 1.1s ease-in-out infinite;
+}
+body.bns-pressed-held.bns-pressed-ending #board {
+  animation: bns-pressed-out 1.6s ease both;
+}
+.bns-pressure-end {
+  appearance: none;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  line-height: 1.2;
+  font: 600 12px "Roboto", Arial, sans-serif;
+  color: var(--bns-text);
+  background: #2a242d;
+  border: 1px solid var(--bns-line-2);
+  border-radius: 0;
+  padding: 7px 9px;
+  cursor: pointer;
+  box-shadow: none;
+  text-shadow: none;
+  text-transform: none;
+  white-space: nowrap;
+  position: fixed;
+  z-index: 9100;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 16px;
+  font-size: 14px;
+  background: #7d1119;
+  border-color: #ff5a64;
+  color: #fff;
+  box-shadow: 0 4px 18px #000;
+}
+.bns-pressure-end:hover {
+  border-color: var(--ac2);
+  background: #362e39;
+}
+.bns-pressure-end:focus-visible {
+  outline: 2px solid var(--ac2);
+  outline-offset: 1px;
+}
+.bns-pressure-end.go,
+.bns-pressure-end.on {
+  background: var(--ac);
+  border-color: var(--ac2);
+  color: #fff;
+}
+.bns-pressure-end.go:hover {
+  filter: brightness(1.15);
+}
+.bns-pressure-end:hover {
+  background: #a51a24;
+}
+@keyframes bns-veil-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes bns-pressed-in {
+  from {
+    filter: none;
+  }
+}
+@keyframes bns-pressed-out {
+  from {
+    filter: grayscale(0.92) sepia(0.22) contrast(1.4) brightness(0.55);
+  }
+  to {
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.bns-pressed-held #board {
+    animation: bns-pressed-in 1s ease both;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .bns-pressure .face {
     animation-name: bns-lost-all;

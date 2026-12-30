@@ -1,4 +1,4 @@
-import { pressureScene } from "./pressure-fx.mjs";
+import { endPressure, heldPressure, holdPressure, pressureScene } from "./pressure-fx.mjs";
 import * as R from "./rules.mjs";
 import {
   activeEffects, aspectOf, BOND_NAMES, choiceFor, CONTROL_NAMES, DATA, findForge, flawsOf, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES,
@@ -747,7 +747,31 @@ export async function useResolve(actor) {
   return postCard(actor, { title: game.i18n.localize("BNS.Resolve"), big: true, body: `<p>${game.i18n.localize(`BNS.ResolveUse.${pick.use}`)}</p>` });
 }
 
+/** The conditions of a Pressure. They end with the next turn of the source, or when the GM lets go. */
+async function crush(actor, conditions, source, held="") {
+  if ( !actor ) return;
+  const fresh = conditions.filter(c => !actor.statuses.has(c));
+  await applyConditions(actor, conditions);
+  const before = actor.getFlag(ID, "pressed")?.conditions ?? [];
+  await actor.setFlag(ID, "pressed", { by: source?.uuid ?? "", held: held && (held === heldPressure()?.id) ? held : "", conditions: Array.from(new Set([...fresh, ...before])) });
+}
+
 export async function exertPressure(actor) {
+  // Only the GM can hold it. The same button ends it again.
+  let hold = false, awake = false, sure = false;
+  if ( game.user.isGM ) {
+    if ( heldPressure()?.actor === actor.uuid ) return endPressure();
+    const pick = await ask({
+      title: `${game.i18n.localize("BNS.ExertPressure")}: ${actor.name}`, content: `<p>${game.i18n.localize("BNS.PressureHoldText")}</p>
+        <div class="checks"><label><input type="checkbox" name="awake" checked> ${game.i18n.localize("BNS.PressureAwake")}</label>
+        <label><input type="checkbox" name="sure"> ${game.i18n.localize("BNS.PressureSure")}</label></div>`,
+      buttons: [{ action: "once", label: game.i18n.localize("BNS.PressureOnce"), icon: "fa-solid fa-burst" }, { action: "hold", label: game.i18n.localize("BNS.PressureHold"), icon: "fa-solid fa-infinity" }]
+    });
+    if ( !pick ) return;
+    hold = pick.action === "hold";
+    awake = hold && !!pick.awake;
+    sure = !!pick.sure;
+  }
   const a = A(actor);
   const presence = hasFeature(actor, "soul-reaper-evolution-4") && game.combat && (actor.getFlag(ID, "pressureCombat") !== game.combat.id);
   const quiet = !presence && hasFeature(actor, "overwhelming-presence") && combatFree(actor, "pressure");
@@ -766,15 +790,19 @@ export async function exertPressure(actor) {
   for ( const t of tokens ) {
     const other = t.actor?.system?.attributes?.tier?.current ?? 0;
     const gap = a.tier.current - other;
-    const conditions = gap > 0 ? R.pressureEffect(gap) : (fear && gap === 0) ? ["pressured"] : [];
+    const conditions = gap > 0 ? R.pressureEffect(awake ? Math.min(gap, 3) : gap) : (fear && gap === 0) ? ["pressured"] : [];
     if ( conditions.length ) hit.push({ uuid: t.document.uuid, name: t.name, conditions, gap });
     else stand.push(t.name);
   }
+  const scene = pressureScene(actor, self, hit);
+  if ( hold ) await holdPressure(scene, actor);
+  const heldId = hold ? heldPressure()?.id ?? "" : "";
+  if ( sure ) for ( const h of hit ) await crush((await fromUuid(h.uuid))?.actor, h.conditions, actor, heldId);
   return postCard(actor, {
-    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", `DC ${dc}`],
+    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", sure ? game.i18n.localize("BNS.PressureNoSave") : `DC ${dc}`],
     body: (hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`)
       + (stand.length ? `<p>${game.i18n.localize("BNS.PressureStand")} ${stand.map(esc).join(", ")}</p>` : ""),
-    buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, pressureFx: pressureScene(actor, self, hit) }
+    buttons: hit.length && !sure ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, ...(hold ? { heldPressure: heldId } : { pressureFx: scene }) }
   });
 }
 
@@ -936,7 +964,8 @@ export async function onCardAction(message, el) {
     for ( const h of message.getFlag(ID, "pressure") ?? [] ) {
       const actor = (await fromUuid(h.uuid))?.actor;
       if ( !actor?.isOwner ) continue;
-      if ( !(await rollSave(actor, "con", Number(d.dc), source, message, h.conditions)) ) await applyConditions(actor, h.conditions);
+      if ( await rollSave(actor, "con", Number(d.dc), source, message, h.conditions) ) continue;
+      await crush(actor, h.conditions, source, message.getFlag(ID, "heldPressure"));
     }
     return;
   }

@@ -460,6 +460,17 @@ body.bns-pressed #board { animation: bns-pressed var(--bns-pressed, 9s) ease bot
 @keyframes bns-face { 0%, 34% { opacity: 0; transform: translateX(-5vw) scale(1.16); } 42% { opacity: .95; } 86% { opacity: .95; } 100% { opacity: 0; transform: translateX(1vw) scale(1.02); } }
 @keyframes bns-pressed { 0%, 100% { filter: none; } 8%, 84% { filter: grayscale(.92) sepia(.22) contrast(1.55) brightness(.42); } }
 @keyframes bns-sway { 0%, 100% { transform: none; } 20% { transform: translate(-4px, 3px); } 45% { transform: translate(4px, 5px); } 65% { transform: translate(-3px, 2px); } 85% { transform: translate(3px, 4px); } }
+/* The GM holds it: the scene stays, but the sheets and the chat lie above it again */
+.bns-pressure.held { .veil { animation: bns-veil-in 1s ease both; }
+  &.calm { z-index: 1; .veil { opacity: calc(.4 + var(--power) * .3); transition: opacity 2s; } .face { display: none; } }
+  &.ending { opacity: 0; transition: opacity 1.6s ease; } }
+body.bns-pressed-held #board { filter: grayscale(.92) sepia(.22) contrast(1.4) brightness(.55); animation: bns-pressed-in 1s ease both, bns-sway 1.1s ease-in-out infinite; }
+body.bns-pressed-held.bns-pressed-ending #board { animation: bns-pressed-out 1.6s ease both; }
+.bns-pressure-end { .bns-buttons(); position: fixed; z-index: 9100; top: 14px; left: 50%; transform: translateX(-50%); padding: 10px 16px; font-size: 14px; background: #7d1119; border-color: #ff5a64; color: #fff; box-shadow: 0 4px 18px #000; &:hover { background: #a51a24; } }
+@keyframes bns-veil-in { from { opacity: 0; } }
+@keyframes bns-pressed-in { from { filter: none; } }
+@keyframes bns-pressed-out { from { filter: grayscale(.92) sepia(.22) contrast(1.4) brightness(.55); } to { filter: none; } }
+@media (prefers-reduced-motion: reduce) { body.bns-pressed-held #board { animation: bns-pressed-in 1s ease both; } }
 @media (prefers-reduced-motion: reduce) { .bns-pressure .face { animation-name: bns-lost-all; } body.bns-pressed #board { animation: bns-pressed var(--bns-pressed, 9s) ease both; } }
 @media (prefers-reduced-motion: reduce) { body.bns-shaken #board, .bns-lost .slices img, .bns-lost .scan, .bns-lost p { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .bns-fx, .bns-fx * { animation-duration: .01s; } .bns-fx { animation: none; } }

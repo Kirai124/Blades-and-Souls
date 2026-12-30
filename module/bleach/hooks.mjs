@@ -1,4 +1,4 @@
-import { pressureFx } from "./pressure-fx.mjs";
+import { expirePressure, onHeldPressure, pressureFx, registerPressure } from "./pressure-fx.mjs";
 import * as R from "./rules.mjs";
 import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, isLost, RACES, raceOf } from "./state.mjs";
 import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
@@ -209,6 +209,7 @@ async function onRolledDamage(rolls, { subject }={}) {
 export async function startTurn(actor, combat) {
   const a = actor.system.attributes;
   if ( !a?.release ) return;
+  await expirePressure(combat, actor);
   const u = {};
   const r = a.release;
   const lines = [];
@@ -300,6 +301,7 @@ export function registerSettings() {
   game.settings.register(ID, "releaseFx", { name: "BNS.SettingFx", hint: "BNS.SettingFxHint", scope: "client", config: true, type: Boolean, default: true });
   game.settings.register(ID, "voiceLines", { name: "BNS.SettingVoice", hint: "BNS.SettingVoiceHint", scope: "client", config: true, type: Boolean, default: true });
   game.settings.register(ID, "autoTurns", { name: "BNS.SettingTurns", hint: "BNS.SettingTurnsHint", scope: "world", config: true, type: Boolean, default: true });
+  game.settings.register(ID, "heldPressure", { scope: "world", config: false, type: Object, default: {}, onChange: value => onHeldPressure(value) });
   game.settings.register(ID, "artVersion", { scope: "world", config: false, type: Number, default: 0 });
 }
 
@@ -387,6 +389,7 @@ export function registerHooks() {
   });
   registerLost();
   registerBoss();
+  registerPressure();
   // Finished characters from a file
   Hooks.on("renderActorDirectory", addImportButton);
   // Own blades: a button above the list of items
