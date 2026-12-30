@@ -9,6 +9,7 @@ import { renderFollowUps } from "./followups.mjs";
 import { createWeapon } from "./create.mjs";
 import { addImportButton } from "./importer.mjs";
 import { lostCatches, lostTurn, registerLost } from "./lost-form.mjs";
+import { bossHolds, registerBoss } from "./boss.mjs";
 import { isOwnPicture, pictureStage, playVoice, refreshArt, showPicture } from "./media.mjs";
 
 const isLeader = () => game.users.activeGM?.isSelf ?? false;
@@ -216,8 +217,8 @@ export async function startTurn(actor, combat) {
   if ( r.stage ) u[`${p}turns`] = r.turns + 1;
   if ( !foundry.utils.isEmpty(u) ) await actor.update(u);
 
-  // Upkeep and duration of the Release
-  if ( r.stage ) {
+  // Upkeep and duration of the Release. A boss in its last form stays there
+  if ( r.stage && !bossHolds(actor) ) {
     const id = R.STAGES[r.stage];
     const turns = r.turns + 1;
     const rounds = r.rounds - 1;
@@ -382,6 +383,7 @@ export function registerHooks() {
     for ( const i of actor.items ) if ( i.getFlag(ID, "earlyUsed") ) await i.unsetFlag(ID, "earlyUsed");
   });
   registerLost();
+  registerBoss();
   // Finished characters from a file
   Hooks.on("renderActorDirectory", addImportButton);
   // Own blades: a button above the list of items

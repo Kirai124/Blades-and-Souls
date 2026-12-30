@@ -69,14 +69,14 @@ async function sceneOf(lost, fragment=false) {
   };
 }
 
-const tokensOf = actor => actor.isToken ? [actor.token]
+export const tokensOf = actor => actor.isToken ? [actor.token]
   : Array.from(game.scenes).flatMap(s => Array.from(s.tokens).filter(t => t.actorLink && (t.actorId === actor.id)));
 /** Foundry can change a token picture with a glitch. */
 function tokenAnimation() {
   const type = foundry.canvas?.rendering?.filters?.TextureTransitionFilter?.TYPES?.GLITCH;
   return { animation: { duration: 1500, ...(type ? { transition: type } : {}) } };
 }
-async function paintToken(token, src, ring) {
+export async function paintToken(token, src, ring) {
   const update = { "texture.src": src };
   if ( token.ring?.enabled && (token.ring.subject?.texture || ring) ) update["ring.subject.texture"] = ring ?? src;
   try { await token.update(update, tokenAnimation()); }

@@ -10,6 +10,7 @@ import * as TR from "./training.mjs";
 import { chooseFor, openChoices } from "./features.mjs";
 import { createWeapon } from "./create.mjs";
 import { isOwnPicture, pickFile, showPicture } from "./media.mjs";
+import { bossOf, riseBoss } from "./boss.mjs";
 
 const T = `systems/${ID}/templates/bleach/`;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
@@ -108,6 +109,8 @@ export function releasesContext(sheet, context) {
   const peek = game.user.isGM && !!sheet._bnsAsleep;
   const hiddenOverlay = !!s.soul && !s.awake;
   context.canCreateBlade = game.user.isGM && !s.blade;
+  const boss = game.user.isGM ? bossOf(actor) : null;
+  context.boss = boss?.ready ? { ...boss, name: s.forge?.names?.second || RACES[s.race]?.releases.second, waiting: boss.on && !boss.used && (s.release.stage < 2) } : null;
   context.asleep = game.user.isGM && (asleep.length || hiddenOverlay) ? { open: peek, count: asleep.length + (hiddenOverlay ? 1 : 0) } : null;
   context.noRelease = asleep.length === 3 ? game.i18n.format("BNS.FirstReleaseAt", { name: s.race ? RACES[s.race].releases.first : "Release", tier: R.STAGE_NEEDS.first.tier }) : "";
   context.stages = [1, 2, 3].filter(stage => peek || !asleep.includes(stage)).map(stage => {
@@ -250,6 +253,10 @@ export const BLEACH_ACTIONS = {
     });
     if ( pick ) return this.actor.update({ "system.attributes.tier.value": pick.tier === "auto" ? null : Number(pick.tier), ...(t.held ? { "system.attributes.tier.held": 0 } : {}) });
   },
+  bnsBoss: own(function(event, target, actor) { return game.user.isGM && actor.update({ [`flags.${ID}.boss.on`]: !bossOf(actor)?.on, [`flags.${ID}.boss.used`]: false }); }),
+  bnsBossAt: own(function(event, target, actor) { return game.user.isGM && actor.update({ [`flags.${ID}.boss.at`]: Math.clamp((bossOf(actor)?.at ?? 50) + Number(target.dataset.delta), 5, 95) }); }),
+  bnsBossPicture: own(function(event, target, actor) { const key = target.dataset.key; return game.user.isGM && pickFile("image", bossOf(actor)?.[key], src => actor.update({ [`flags.${ID}.boss.${key}`]: src })); }),
+  bnsBossNow: own(function(event, target, actor) { return game.user.isGM && riseBoss(actor); }),
   bnsAsleep(event, target) { this._bnsAsleep = !this._bnsAsleep; this.render({ parts: ["releases"] }); },
   bnsUnlock: own(function(event, target) {
     const item = itemOf(this, target);

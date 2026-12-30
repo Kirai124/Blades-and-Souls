@@ -418,7 +418,7 @@ export function releaseInfo(actor, stage) {
   };
 }
 
-export async function activateRelease(actor, stage) {
+export async function activateRelease(actor, stage, { quick=false }={}) {
   const a = A(actor);
   if ( a.release.stage === stage ) return endRelease(actor);
   if ( actor.statuses.has("drained") ) return warn(game.i18n.localize("BNS.DrainedBlocks"));
@@ -427,7 +427,7 @@ export async function activateRelease(actor, stage) {
   if ( !weapon ) return warn(game.i18n.localize("BNS.NoSpiritWeapon"));
   const forge = forgeOf(weapon);
   const firstPossible = !info.done;
-  const pick = await ask({
+  const pick = quick ? { cost: 0 } : await ask({
     title: `${info.label}${info.name ? `: ${info.name}` : ""}`, icon: "fa-solid fa-fire",
     content: `
       ${info.problems.length ? `<p class="problem"><i class="fa-solid fa-triangle-exclamation"></i> ${info.problems.map(esc).join(" · ")}. ${game.i18n.localize("BNS.ReleaseAnyway")}</p>` : ""}

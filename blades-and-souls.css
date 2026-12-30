@@ -17613,6 +17613,62 @@ document-embed.spells ul li {
   border-bottom: 2px solid var(--ac);
   cursor: pointer;
 }
+.bns-sheet .bns-boss {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 7px 11px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--bns-line, #3a3a40);
+  border-left: 3px solid var(--bns-dim);
+  font-size: 12.5px;
+}
+.bns-sheet .bns-boss.on {
+  border-left-color: var(--ac);
+}
+.bns-sheet .bns-boss label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.bns-sheet .bns-boss label i {
+  color: var(--ac2);
+  font-size: 16px;
+}
+.bns-sheet .bns-boss label b {
+  display: block;
+  color: #fff;
+}
+.bns-sheet .bns-boss label small {
+  color: var(--bns-dim);
+}
+.bns-sheet .bns-boss .at {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.bns-sheet .bns-boss .at a {
+  padding: 0 6px;
+  font-weight: 700;
+}
+.bns-sheet .bns-boss .at b {
+  color: #fff;
+  min-width: 38px;
+  text-align: center;
+}
+.bns-sheet .bns-boss button {
+  width: auto;
+}
+.bns-sheet .bns-boss button img {
+  width: 18px;
+  height: 18px;
+  object-fit: cover;
+  border: 0;
+  vertical-align: middle;
+}
 .bns-sheet .bns-asleep {
   margin: 4px 0 0;
   text-align: right;

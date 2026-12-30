@@ -9,6 +9,18 @@
   {{else}}<p class="bns-empty">{{localize "BNS.NoSpiritWeaponHint"}}</p>{{/if}}
   {{#if automated}}<p class="bns-auto"><i class="fa-solid fa-gears" inert></i> {{localize "BNS.WorksNow"}}: {{automated}}</p>{{/if}}
 
+  {{#with boss}}
+  <div class="bns-boss {{#if on}}on{{/if}}">
+    <label data-action="bnsBoss"><i class="fa-solid {{#if on}}fa-toggle-on{{else}}fa-toggle-off{{/if}}" inert></i> <span><b>GM: second phase</b><small>{{#if on}}{{#if waiting}}{{name}} starts on its own{{else}}{{name}} has been used{{/if}}{{else}}Does not start on its own{{/if}}</small></span></label>
+    {{#if on}}
+    <span class="at"><a data-action="bnsBossAt" data-delta="-5">−</a><b>{{at}} %</b><a data-action="bnsBossAt" data-delta="5">+</a></span>
+    <button type="button" data-action="bnsBossPicture" data-key="token">{{#if token}}<img src="{{token}}" alt="">{{/if}} Token</button>
+    <button type="button" data-action="bnsBossPicture" data-key="portrait">{{#if portrait}}<img src="{{portrait}}" alt="">{{/if}} Portrait</button>
+    <button type="button" class="go" data-action="bnsBossNow">Now</button>
+    {{/if}}
+  </div>
+  {{/with}}
+
   {{#if noRelease}}<p class="bns-empty">{{noRelease}}</p>{{/if}}
   {{#each stages}}
   <article class="bns-stage {{#if active}}active{{/if}} {{#if running}}running{{/if}} {{#if off}}off{{/if}}">
