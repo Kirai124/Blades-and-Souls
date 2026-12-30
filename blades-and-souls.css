@@ -20047,6 +20047,110 @@ body.bns-shaken #board {
     opacity: 0;
   }
 }
+/* Exert Pressure: the world loses its color, streaks run through the picture, torn white shadows. */
+.bns-pressure {
+  position: fixed;
+  inset: 0;
+  z-index: 8990;
+  pointer-events: none;
+  overflow: hidden;
+}
+.bns-pressure canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.bns-pressure .veil {
+  position: absolute;
+  inset: 0;
+  opacity: calc(0.55 + var(--power) * 0.45);
+  animation: bns-lost-all var(--all) ease both;
+  background: repeating-linear-gradient(92deg, rgba(0, 0, 0, 0.22) 0 3px, transparent 3px 11px, rgba(0, 0, 0, 0.12) 11px 17px, transparent 17px 41px), radial-gradient(ellipse at 50% 55%, rgba(10, 6, 6, 0.12) 20%, rgba(8, 5, 5, 0.9) 100%);
+}
+.bns-pressure .face {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 44vw;
+  animation: bns-face var(--all) ease-out both;
+  mask-image: linear-gradient(90deg, #000 45%, transparent 96%);
+}
+.bns-pressure .face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  border: 0;
+  filter: grayscale(1) sepia(0.18) contrast(1.35) brightness(0.62);
+}
+.bns-pressure.right .face {
+  left: auto;
+  right: 0;
+  mask-image: linear-gradient(270deg, #000 45%, transparent 96%);
+}
+body.bns-pressed #board {
+  animation: bns-pressed var(--bns-pressed, 4s) ease both;
+}
+@keyframes bns-face {
+  0%,
+  48% {
+    opacity: 0;
+    transform: translateX(-5vw) scale(1.12);
+  }
+  60% {
+    opacity: 0.95;
+  }
+  86% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(1vw) scale(1.04);
+  }
+}
+@keyframes bns-pressed {
+  0%,
+  100% {
+    filter: none;
+    transform: none;
+  }
+  13%,
+  80% {
+    filter: grayscale(0.92) sepia(0.22) contrast(1.55) brightness(0.42);
+  }
+  22% {
+    transform: translate(-3px, 2px);
+  }
+  34% {
+    transform: translate(3px, 3px);
+  }
+  46% {
+    transform: translate(-2px, 4px);
+  }
+  58% {
+    transform: translate(3px, 1px);
+  }
+  70% {
+    transform: translate(-3px, 3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bns-pressure .face {
+    animation-name: bns-lost-all;
+  }
+  @keyframes bns-pressed {
+    0%,
+    100% {
+      filter: none;
+    }
+    13%,
+    80% {
+      filter: grayscale(0.92) sepia(0.22) contrast(1.55) brightness(0.42);
+    }
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   body.bns-shaken #board,
   .bns-lost .slices img,

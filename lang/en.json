@@ -73,6 +73,8 @@
   "BNS.EnemyTier": "Their Tier",
   "BNS.Equal": "equally strong",
   "BNS.ExertPressure": "Exert Pressure",
+  "BNS.ExertPressureHint": "Bonus Action, 1 Stamina. Weaker souls near you make a Constitution saving throw. Target tokens first to choose who feels it.",
+  "BNS.Pressure": "Pressure",
   "BNS.ExtraBonus": "Extra bonus",
   "BNS.ExtraDice": "Extra dice",
   "BNS.FillUp": "Fill up all resources",

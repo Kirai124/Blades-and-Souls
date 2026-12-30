@@ -3,7 +3,7 @@
 Ein Bleach-System für Foundry VTT auf Basis von D&D 5e. Fanprojekt, nicht offiziell.
 Regeln und Zahlen kommen aus dem Spielerhandbuch „Blades and Souls“.
 
-**Foundry:** Version 14 · **Stand:** 0.4.6 (Testversion)
+**Foundry:** Version 14 · **Stand:** 0.4.7 (Testversion)
 
 ## Installieren
 

@@ -1,3 +1,4 @@
+import { pressureFx } from "./pressure-fx.mjs";
 import * as R from "./rules.mjs";
 import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, isLost, RACES, raceOf } from "./state.mjs";
 import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
@@ -346,6 +347,8 @@ export function registerHooks() {
   Hooks.on("createChatMessage", message => {
     const fx = message.getFlag(ID, "releaseFx");
     if ( fx ) releaseFx(fx);
+    const pressure = message.getFlag(ID, "pressureFx");
+    if ( pressure ) pressureFx(pressure);
     if ( message.getFlag(ID, "technique") && isLeader() ) collectLight(message);
   });
 

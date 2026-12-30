@@ -47,7 +47,7 @@
 
     <div class="bns-acts">
       <button type="button" data-action="bnsManeuver" data-id="step">{{bns.step}}</button>
-      <button type="button" data-action="bnsPressure">{{localize "BNS.ExertPressure"}}</button>
+      <button type="button" data-action="bnsPressure" data-tooltip="BNS.ExertPressureHint"><i class="fa-solid fa-burst" inert></i> {{localize "BNS.ExertPressure"}}</button>
       <button type="button" data-action="bnsBreath">{{localize "BNS.DrawBreath"}} {{bns.breath.value}}/{{bns.breath.max}}</button>
       <button type="button" data-action="bnsClash">{{localize "BNS.Clash"}}</button>
       <button type="button" data-action="bnsSense">{{localize "BNS.Sense"}}</button>

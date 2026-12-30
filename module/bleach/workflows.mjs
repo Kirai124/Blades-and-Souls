@@ -1,3 +1,4 @@
+import { pressureScene } from "./pressure-fx.mjs";
 import * as R from "./rules.mjs";
 import {
   activeEffects, aspectOf, BOND_NAMES, choiceFor, CONTROL_NAMES, DATA, findForge, flawsOf, forgeOf, hasFeature, ID, LOYALTY_NAMES, pointsFor, priceFor, RACES,
@@ -770,7 +771,7 @@ export async function exertPressure(actor) {
   return postCard(actor, {
     title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", `DC ${dc}`],
     body: hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`,
-    buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit }
+    buttons: hit.length ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, pressureFx: pressureScene(actor, self, hit) }
   });
 }
 
