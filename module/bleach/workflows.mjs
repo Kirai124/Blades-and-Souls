@@ -747,8 +747,16 @@ export async function useResolve(actor) {
   return postCard(actor, { title: game.i18n.localize("BNS.Resolve"), big: true, body: `<p>${game.i18n.localize(`BNS.ResolveUse.${pick.use}`)}</p>` });
 }
 
+/** From a Gap of 4 on, nobody stays on their feet. Runs on the computer of the GM, because players cannot change others. */
+export async function crushAtOnce(message) {
+  const source = await fromUuid(message.getFlag(ID, "actorUuid"));
+  for ( const h of message.getFlag(ID, "pressure") ?? [] ) {
+    if ( h.always?.length ) await crush((await fromUuid(h.uuid))?.actor, h.always, source, message.getFlag(ID, "heldPressure"));
+  }
+}
+
 /** The conditions of a Pressure. They end with the next turn of the source, or when the GM lets go. */
-async function crush(actor, conditions, source, held="") {
+export async function crush(actor, conditions, source, held="") {
   if ( !actor ) return;
   const fresh = conditions.filter(c => !actor.statuses.has(c));
   await applyConditions(actor, conditions);
@@ -790,19 +798,23 @@ export async function exertPressure(actor) {
   for ( const t of tokens ) {
     const other = t.actor?.system?.attributes?.tier?.current ?? 0;
     const gap = a.tier.current - other;
-    const conditions = gap > 0 ? R.pressureEffect(awake ? Math.min(gap, 3) : gap) : (fear && gap === 0) ? ["pressured"] : [];
-    if ( conditions.length ) hit.push({ uuid: t.document.uuid, name: t.name, conditions, gap });
+    const effect = (gap > 0) || !fear || (gap < 0) ? R.pressureEffect(gap) : { sure: [], save: ["pressured"] };
+    let conditions = awake ? effect.save.filter(c => c !== "unconscious") : effect.save;
+    let always = effect.sure;
+    if ( sure ) { always = [...always, ...conditions]; conditions = []; }
+    if ( conditions.length || always.length ) hit.push({ uuid: t.document.uuid, name: t.name, conditions, always, gap });
     else stand.push(t.name);
   }
   const scene = pressureScene(actor, self, hit);
   if ( hold ) await holdPressure(scene, actor);
   const heldId = hold ? heldPressure()?.id ?? "" : "";
-  if ( sure ) for ( const h of hit ) await crush((await fromUuid(h.uuid))?.actor, h.conditions, actor, heldId);
+  const roll = hit.some(h => h.conditions.length);
+  const line = h => [h.always.map(conditionLabel).join(", "), h.conditions.length ? `${h.always.length ? `${game.i18n.localize("BNS.PressureFailed")} ` : ""}${h.conditions.map(conditionLabel).join(", ")}` : ""].filter(Boolean).join(". ");
   return postCard(actor, {
-    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", sure ? game.i18n.localize("BNS.PressureNoSave") : `DC ${dc}`],
-    body: (hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${h.conditions.map(conditionLabel).join(", ")}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`)
+    title: game.i18n.localize("BNS.ExertPressure"), kicker: `Tier ${a.tier.current} · ${range} ft.`, chips: [presence ? "Captain's Presence" : quiet ? "Overwhelming Presence" : "1 Stamina", hit.length && !roll ? game.i18n.localize("BNS.PressureNoSave") : `DC ${dc}`],
+    body: (hit.length ? `<ul>${hit.map(h => `<li><b>${esc(h.name)}</b>: ${line(h)}</li>`).join("")}</ul>` : `<p>${game.i18n.localize("BNS.PressureNobody")}</p>`)
       + (stand.length ? `<p>${game.i18n.localize("BNS.PressureStand")} ${stand.map(esc).join(", ")}</p>` : ""),
-    buttons: hit.length && !sure ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, ...(hold ? { heldPressure: heldId } : { pressureFx: scene }) }
+    buttons: roll ? [{ bns: "pressure", label: `Constitution DC ${dc}`, dc }] : [], flags: { pressure: hit, ...(hold ? { heldPressure: heldId } : { pressureFx: scene }) }
   });
 }
 
@@ -963,7 +975,7 @@ export async function onCardAction(message, el) {
   if ( d.bns === "pressure" ) {
     for ( const h of message.getFlag(ID, "pressure") ?? [] ) {
       const actor = (await fromUuid(h.uuid))?.actor;
-      if ( !actor?.isOwner ) continue;
+      if ( !actor?.isOwner || !h.conditions.length ) continue;
       if ( await rollSave(actor, "con", Number(d.dc), source, message, h.conditions) ) continue;
       await crush(actor, h.conditions, source, message.getFlag(ID, "heldPressure"));
     }

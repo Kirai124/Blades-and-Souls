@@ -156,6 +156,7 @@
   "BNS.PressureHoldText": "How long does it last? You can hold it while somebody speaks. A button at the top of your screen ends it.",
   "BNS.PressureAwake": "While you hold it, nobody faints: Crushed at most, so they can still hear you",
   "BNS.PressureSure": "No saving throw: it simply happens",
+  "BNS.PressureFailed": "On a failed save:",
   "BNS.PressureNoSave": "No saving throw",
   "BNS.PressureOnce": "One moment",
   "BNS.PressureHold": "Until I end it",

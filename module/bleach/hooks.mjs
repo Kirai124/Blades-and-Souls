@@ -1,7 +1,7 @@
 import { expirePressure, onHeldPressure, pressureFx, registerPressure } from "./pressure-fx.mjs";
 import * as R from "./rules.mjs";
 import { activeEffects, findForge, flawsOf, forgeOf, hasFeature, ID, isLost, RACES, raceOf } from "./state.mjs";
-import { combatFree, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
+import { combatFree, crushAtOnce, endRelease, gain, markCombat, markTurn, onCardAction, setHunger, spend, turnState } from "./workflows.mjs";
 import { syncWeapons } from "./forge-sync.mjs";
 import { postCard } from "./chat.mjs";
 import { SoulForge } from "./soul-forge.mjs";
@@ -351,6 +351,7 @@ export function registerHooks() {
     if ( fx ) releaseFx(fx);
     const pressure = message.getFlag(ID, "pressureFx");
     if ( pressure ) pressureFx(pressure);
+    if ( message.getFlag(ID, "pressure")?.length && isLeader() ) crushAtOnce(message);
     if ( message.getFlag(ID, "technique") && isLeader() ) collectLight(message);
   });
 

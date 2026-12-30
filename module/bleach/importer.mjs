@@ -20,6 +20,17 @@ export function readHero(json) {
   return data;
 }
 
+/** A file can say in which folder its character belongs. It is only used if this folder exists already. */
+function folderOf(data) {
+  const own = data.flags?.["blades-and-souls"];
+  const wish = String(own?.folder ?? "").trim().toLowerCase();
+  if ( own ) delete own.folder;
+  if ( !wish ) return null;
+  const folders = Array.from(game.folders ?? []).filter(f => f.type === "Actor");
+  const name = f => f.name.trim().toLowerCase();
+  return (folders.find(f => name(f) === wish) ?? folders.find(f => name(f).split(/[^\p{L}\p{N}]+/u).join(" ").includes(wish) && !/\d$/.test(wish)))?.id ?? null;
+}
+
 /** Try the whole package first. If something in it is broken, only the broken parts are left out. */
 async function addItems(actor, items, problems) {
   const options = { keepId: true, render: false, bnsImport: true };
@@ -65,6 +76,7 @@ export async function importHero(json, { actor=null }={}) {
   const data = readHero(json);
   if ( actor && (actor.type !== data.type) ) throw new Error(`The file contains a ${data.type}, but this actor is a ${actor.type}.`);
   const problems = [];
+  const folder = folderOf(data);
   const items = data.items ?? [];
   for ( const i of items ) delete i.folder;
 
@@ -74,7 +86,7 @@ export async function importHero(json, { actor=null }={}) {
     if ( old("effects").length ) await actor.deleteEmbeddedDocuments("ActiveEffect", old("effects"), { render: false });
     await actor.update({ name: data.name }, { render: false });
   }
-  else actor = await Actor.implementation.create({ name: data.name, type: data.type }, { renderSheet: false });
+  else actor = await Actor.implementation.create({ name: data.name, type: data.type, ...(folder ? { folder } : {}) }, { renderSheet: false });
   if ( !actor ) throw new Error("Foundry did not create the actor. Are you allowed to create actors?");
 
   // The scores first, so that everything after this is calculated with them. What refers to an item comes after the items.

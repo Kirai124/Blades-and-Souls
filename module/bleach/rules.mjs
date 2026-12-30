@@ -72,9 +72,11 @@ export function gapDamage(attacker, defender, { opening=false, attackerHelp=0, d
   return { gap, multiplier };
 }
 
+/** What Pressure does to a weaker creature: `sure` happens without a saving throw, `save` only on a failed one. */
 export function pressureEffect(gap) {
-  if ( gap <= 0 ) return [];
-  return [["pressured"], ["pressured", "prone"], ["crushed", "prone"], ["unconscious", "prone"]][Math.min(4, gap) - 1];
+  if ( gap <= 0 ) return { sure: [], save: [] };
+  if ( gap >= 4 ) return { sure: ["crushed", "prone"], save: ["unconscious"] };
+  return { sure: [], save: [["pressured"], ["pressured", "prone"], ["crushed", "prone"]][gap - 1] };
 }
 
 /** Soul Points of one Release. */
